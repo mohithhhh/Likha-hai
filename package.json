@@ -1,0 +1,18 @@
+{
+  "name": "likha-hai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks what a seller promised against what the policy says.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "hear": "node --env-file-if-exists=.env scripts/hear.mjs",
+    "say": "node --env-file-if-exists=.env scripts/say.mjs"
+  },
+  "dependencies": {
+    "sarvamai": "^1.1.25"
+  }
+}

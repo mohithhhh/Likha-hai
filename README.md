@@ -4,7 +4,7 @@
 
 Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), Save More Money track.
 
-> **Status: day 1, just started.** The app below is what is being built, not what works today.
+> **Status: day 1.** Working today: turning a spoken promise into text with Saaras. The rest of the app described below is still being built.
 
 ## The problem
 
@@ -34,6 +34,26 @@ The rule behind it: **no exact quote from the paper, no verdict.**
 | Sarvam 105B | Turns the promise into one clear claim and finds the relevant lines |
 | Sarvam Prism | Decides whether a line supports or contradicts the claim |
 | Bulbul | Speaks the answer |
+
+## Try what works today
+
+You need Node.js 22.9 or later and a [Sarvam API key](https://indus.sarvam.ai/key-management).
+
+```bash
+npm install
+cp .env.example .env    # then add your key to .env
+npm run hear -- samples/audio/pay-once-hi.wav
+```
+
+This sends the clip to Saaras and prints what it heard. Use your own recording of up to 30 seconds by changing the file name.
+
+To make a new test clip with Bulbul:
+
+```bash
+npm run say -- "बस एक बार पैसा देना है।" my-clip.wav hi-IN
+```
+
+The clips in `samples/audio` are computer-generated voices, not real sellers.
 
 ## Good to know
 
