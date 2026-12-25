@@ -1,0 +1,106 @@
+/* Stamp-pad violet, highlighter and office paper: the colours of a form being signed. */
+:root {
+  --desk: #dfe3ee; --panel: #f7f8fc; --ink: #1d1a38; --soft: #575472; --line: #c5cadb;
+  --violet: #4a2c9b; --violet-dark: #371f78;
+  --red: #b81d2c; --amber: #8a5200; --green: #146c43; --grey: #4d5468;
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { background: var(--desk); color: var(--ink); font: 400 16px/1.45 "Anek Devanagari Variable", system-ui, sans-serif; overscroll-behavior: none; }
+button, input { font: inherit; color: inherit; }
+/* This font sits high in its line, so labels need a nudge to look centred. */
+.switch button, .tries button, .replay, .ask form button, .ask input { padding-top: 5px !important; }
+h2 { text-wrap: balance; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+ul { list-style: none; padding: 0; }
+
+.app { height: 100dvh; display: grid; grid-template: "head" auto "papers" auto "desk" minmax(0, 1fr) "dock" auto / minmax(0, 1fr); }
+header { grid-area: head; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: max(10px, env(safe-area-inset-top)) 16px 8px; }
+h1 { font-size: 27px; font-weight: 800; line-height: 1.1; color: var(--violet); white-space: nowrap; }
+h1 small { font-size: 14px; font-weight: 500; color: var(--soft); }
+.switch { display: flex; border: 1.5px solid var(--violet); border-radius: 8px; overflow: hidden; }
+.switch button { min-height: 40px; padding: 0 12px; border: 0; background: none; font-size: 15px; font-weight: 600; color: var(--violet); }
+.switch button[aria-pressed="true"] { background: var(--violet); color: #fff; }
+
+.papers { grid-area: papers; display: flex; gap: 4px; padding: 0 12px; }
+.papers button { flex: 1; min-height: 48px; padding: 8px 10px 4px; text-align: left; line-height: 1.2; border: 0; border-radius: 8px 8px 0 0; background: #cdd3e3; color: var(--soft); }
+.papers button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.papers b { display: block; font-size: 15px; font-weight: 700; }
+.papers span { font-size: 13px; }
+
+.desk { grid-area: desk; position: relative; overflow-y: auto; overscroll-behavior: contain; padding: 0 12px 12px; }
+.sheet { position: relative; background: #fff; overflow: hidden; }
+.sheet + .sheet { margin-top: 10px; }
+/* On a phone, hide most of the white margin so the words are bigger. */
+.print { position: relative; width: 114%; margin: -5% 0 -7% -7%; }
+.sheet img { display: block; width: 100%; height: auto; }
+.mark { position: absolute; margin: -3px -5px; padding: 3px 5px; box-sizing: content-box; mix-blend-mode: multiply; border-radius: 3px; transform-origin: left; animation: sweep 0.55s 0.35s cubic-bezier(0.3, 0, 0.2, 1) both; }
+.mark.conflict { background: #ff9d9d; } .mark.conditional { background: #ffd34d; } .mark.agree { background: #8be8a8; }
+@keyframes sweep { from { transform: scaleX(0); } }
+
+.dock { grid-area: dock; display: flex; flex-direction: column; min-height: 0; max-height: 62dvh; background: var(--panel); border-top: 1px solid var(--line); }
+.talkback { overflow-y: auto; padding: 14px 16px 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-content: start; }
+.intro h2 { font-size: 22px; line-height: 1.15; font-weight: 750; }
+.intro p { color: var(--soft); }
+h3 { font-size: 14px; font-weight: 600; color: var(--soft); margin-bottom: 6px; }
+.tries ul { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 4px; scrollbar-width: none; }
+.tries button { min-height: 44px; padding: 6px 14px; white-space: nowrap; background: #fff; border: 1.5px solid var(--line); border-radius: 8px; }
+.tries button:hover { border-color: var(--violet); }
+.problem { padding: 10px 12px; background: #fff; border: 1.5px solid var(--red); border-radius: 8px; }
+.checking { font-size: 20px; font-weight: 650; animation: breathe 1.2s ease-in-out infinite alternate; }
+@keyframes breathe { from { opacity: 0.5; } }
+.note { font-size: 13px; line-height: 1.4; color: var(--soft); }
+
+.answer { --tone: var(--grey); display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; justify-items: start; }
+.answer.conflict { --tone: var(--red); } .answer.conditional { --tone: var(--amber); } .answer.agree { --tone: var(--green); }
+.top { width: 100%; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.said { padding-top: 6px; overflow-wrap: anywhere; color: var(--soft); } .said span { font-weight: 650; }
+.said span::after { content: ":"; }
+.answer h2 { font-size: 29px; line-height: 1.15; font-weight: 800; color: var(--tone); }
+.sub { margin-top: -6px; font-weight: 600; color: var(--tone); }
+.stamp { margin: 6px 0 6px 4px; padding: 6px 14px 5px; color: var(--violet); border: 3px solid currentColor; border-radius: 6px; transform: rotate(-3deg); animation: stamp 0.28s 0.95s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+.stamp dl { display: flex; gap: 20px; }
+.stamp dt { font-size: 14px; font-weight: 650; line-height: 1.2; }
+.stamp dd { margin: 0; font-size: 25px; font-weight: 800; line-height: 1.15; white-space: nowrap; }
+.stamp p { font-size: 13px; font-weight: 550; }
+@keyframes stamp { from { transform: rotate(-9deg) scale(1.7); opacity: 0; } }
+blockquote { width: 100%; padding: 10px 12px; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+blockquote p { font-weight: 600; } blockquote .hindi { font-weight: 400; margin-top: 4px; }
+cite { font-style: normal; font-size: 14px; color: var(--soft); }
+.replay { flex: none; min-height: 44px; padding: 0 14px; background: none; border: 1.5px solid var(--violet); border-radius: 8px; color: var(--violet); font-weight: 650; }
+.earlier button { width: 100%; min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 6px 0; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); }
+.earlier span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.earlier em { font-style: normal; font-size: 14px; color: var(--soft); }
+.earlier i { flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--grey); }
+.earlier i.conflict { background: var(--red); } .earlier i.conditional { background: #d98a00; } .earlier i.agree { background: var(--green); }
+
+.ask { flex: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 10px 16px max(12px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
+.talk { display: flex; align-items: center; justify-content: center; gap: 14px; min-height: 68px; border: 0; border-radius: 12px; background: var(--violet); color: #fff; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+.talk:hover { background: var(--violet-dark); }
+.talk span { text-align: left; padding-top: 5px; }
+.talk b { display: block; font-size: 21px; font-weight: 750; line-height: 1.2; }
+.talk small { font-size: 14px; }
+.talk.recording { background: var(--red); animation: listen 1s ease-in-out infinite alternate; }
+@keyframes listen { to { box-shadow: 0 0 0 7px rgb(184 29 44 / 0.22); } }
+.ask form { display: flex; gap: 8px; }
+.ask input { flex: 1; min-width: 0; min-height: 44px; padding: 0 12px; background: #fff; border: 1.5px solid var(--line); border-radius: 8px; }
+.ask input::placeholder { color: #6a6883; opacity: 1; }
+.ask form button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--violet); border-radius: 8px; background: #fff; color: var(--violet); font-weight: 650; }
+.ask form button:disabled { border-color: var(--line); color: #6a6883; cursor: default; }
+
+@media (min-width: 860px) {
+  .app { grid-template: "head dock" auto "papers dock" auto "desk dock" minmax(0, 1fr) / minmax(0, 1fr) minmax(380px, 460px); }
+  header { padding: 18px 28px 14px; }
+  .papers { padding: 0 28px; } .papers button { flex: 0 1 220px; }
+  .desk { padding: 0 28px 28px; }
+  .sheet { max-width: 900px; } .print { width: 100%; margin: 0; }
+  .dock { max-height: none; border-top: 0; border-left: 1px solid var(--line); }
+  .talkback { flex: 1; padding: 28px 24px 16px; gap: 22px; }
+  .intro h2 { font-size: 30px; } .answer h2 { font-size: 36px; }
+  .tries ul { flex-wrap: wrap; margin: 0; padding: 0; }
+  .tries button { white-space: normal; text-align: left; }
+  .ask { padding: 16px 24px 24px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; } }

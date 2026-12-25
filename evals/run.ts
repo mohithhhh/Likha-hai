@@ -1,7 +1,8 @@
 // Runs a set of promises through the whole chain, as real audio, and reports accuracy and speed.
 // Usage: npm run eval -- practice   or   npm run eval -- test
 import fs from "node:fs";
-import { checkPromise, listen, loadPaper, say } from "../lib/check.ts";
+import { checkPromise, listen, say } from "../lib/check.ts";
+import { loadPaper } from "../lib/load.ts";
 import { sarvam } from "../lib/sarvam.ts";
 import type { Kind } from "../lib/verdict.ts";
 

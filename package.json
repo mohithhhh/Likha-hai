@@ -9,19 +9,29 @@
     "node": ">=22.18"
   },
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "hear": "node --env-file-if-exists=.env scripts/hear.mjs",
     "say": "node --env-file-if-exists=.env scripts/say.mjs",
     "prepare-paper": "node --env-file-if-exists=.env scripts/prepare.ts",
     "check": "node --env-file-if-exists=.env scripts/check.ts",
     "eval": "node --env-file-if-exists=.env evals/run.ts",
     "test": "node --test tests/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "save-answers": "node --env-file-if-exists=.env scripts/save-answers.ts"
   },
   "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "sarvamai": "^1.1.25"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^7.1.2"
   }
 }

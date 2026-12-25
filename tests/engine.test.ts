@@ -5,7 +5,7 @@ import { parseClaim, type Claim } from "../lib/claim.ts";
 import { keepProven, parseRows } from "../lib/facts.ts";
 import { numbersIn, rupees, shortRupees } from "../lib/numbers.ts";
 import { toLines } from "../lib/paper.ts";
-import { loadPaper } from "../lib/check.ts";
+import { loadPaper } from "../lib/load.ts";
 import { keepsNumbers } from "../lib/translate.ts";
 import { decide, type Opinion } from "../lib/verdict.ts";
 

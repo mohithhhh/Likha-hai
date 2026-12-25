@@ -4,7 +4,9 @@
 
 Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), Save More Money track.
 
-> **Status: day 1.** The engine works from the command line: it hears a promise, checks it against a sample policy, shows the line and speaks the answer. The app itself is next.
+![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
+
+> **Status: day 1.** The app works with two sample policies, by voice or typing, in Hindi and English. A public link and checking your own policy come next.
 
 ## The problem
 
@@ -68,22 +70,20 @@ You need Node.js 22.18 or later and a [Sarvam API key](https://indus.sarvam.ai/k
 ```bash
 npm install
 cp .env.example .env    # then add your key to .env
-npm run check -- suraksha-bachat samples/audio/pay-once-hi.wav
+npm run dev
 ```
 
-You can also type a promise:
+Open http://localhost:3000, hold the button and say what an agent might promise. The ready-made promises use saved answers, so they work without a key. Anything you say or type is checked live.
 
-```bash
-npm run check -- ek-nivesh "You can take the money out after one year"
-```
-
-The spoken answer is saved as `answer.mp3`.
+On a phone, the microphone only works over HTTPS.
 
 | Command | What it does |
 |---|---|
+| `npm run check -- ek-nivesh "You can take the money out after one year"` | Checks one promise in the terminal and saves `answer.mp3` |
 | `npm test` | Tests the rules. No key needed |
 | `npm run eval -- test` | Runs the 30 promises as audio |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
+| `npm run save-answers` | Refreshes the saved answers |
 | `npm run hear -- clip.wav` | Only turns a clip into text |
 | `npm run say -- "text" out.wav` | Makes a test clip |
 

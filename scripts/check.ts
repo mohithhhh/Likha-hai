@@ -2,7 +2,8 @@
 // Usage: npm run check -- suraksha-bachat "बस एक बार पैसा देना है"
 //        npm run check -- suraksha-bachat samples/audio/pay-once-hi.wav
 import fs from "node:fs";
-import { checkPromise, listen, loadPaper, say } from "../lib/check.ts";
+import { checkPromise, listen, say } from "../lib/check.ts";
+import { loadPaper } from "../lib/load.ts";
 import { shortRupees } from "../lib/numbers.ts";
 
 const [name, input] = process.argv.slice(2);

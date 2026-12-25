@@ -227,3 +227,5 @@ node_modules/
 .next/
 answer.mp3
 evals/audio/
+next-env.d.ts
+*.tsbuildinfo
