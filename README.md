@@ -6,7 +6,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 ![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
 
-> **Status: day 1.** The app works with two sample policies, by voice or typing, in Hindi and English. A public link and checking your own policy come next.
+> **Status: day 1.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in Hindi and English. A public link comes next.
 
 ## The problem
 
@@ -38,11 +38,15 @@ The rule behind it: **no exact quote from the paper, no verdict.**
 | | Sarvam Prism | Says how the paper relates to the claim, and which line decides it |
 | | Bulbul v4 Flash | Speaks the answer |
 
+For your own policy, each page is read separately and nothing is checked until every page is read. For long papers, Prism first picks the lines that matter from each part, then gives the verdict on those.
+
 Rules that protect people from a wrong answer:
 
 - **Quotes come from the paper, never from a model.** The model only names a line.
 - **Plain code compares the numbers.** A fact is dropped if its number isn't printed on its line.
 - **Red needs Prism to be at least 90% sure.** If the code and Prism disagree, the answer is "I can't confirm this".
+- **Descriptions of pictures are thrown away.** Document AI describes images in words, and those words aren't on the paper.
+- **If a paper shows several values for one fact**, such as a brochure with sample premiums, the code doesn't pick one.
 - **Translations must keep every number**, or they aren't used.
 
 These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
@@ -61,7 +65,9 @@ These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
 
 All three misses said "I can't confirm this". Every answer is in [`evals/results/test-first-run.json`](evals/results/test-first-run.json).
 
-**Limits of this test:** the voices are computer-generated and clean, both policies are fictional samples made for this project, and 30 promises is a small set. Real voices, noisy rooms and real policies still need testing. A borderline promise can get a different answer on another run.
+We also read three public documents from LIC and HDFC Life (32 pages) and tried 17 promises on them. None got a red answer that we judged wrong, but several got "I can't confirm this". Brochures are harder than a benefit illustration made for one customer.
+
+**Limits of this test:** the voices are computer-generated and clean, both policies in the 30-promise test are fictional samples made for this project, and 30 promises is a small set. Real voices, noisy rooms and real customers' illustrations still need testing. A borderline promise can get a different answer on another run.
 
 ## Try it
 
@@ -76,6 +82,12 @@ npm run dev
 Open http://localhost:3000, hold the button and say what an agent might promise. The ready-made promises use saved answers, so they work without a key. Anything you say or type is checked live.
 
 On a phone, the microphone only works over HTTPS.
+
+## Your policy and your privacy
+
+- The app doesn't store recordings or policies. A policy stays in your browser tab, and its text is sent along with each check.
+- Pages and recordings go to Sarvam AI to be processed. Its documentation says Document AI keeps files for 8 days.
+- Up to 20 pages at a time. English papers work best for now.
 
 | Command | What it does |
 |---|---|

@@ -5,6 +5,8 @@ import { parseClaim, type Claim } from "../lib/claim.ts";
 import { keepProven, parseRows } from "../lib/facts.ts";
 import { numbersIn, rupees, shortRupees } from "../lib/numbers.ts";
 import { toLines } from "../lib/paper.ts";
+import { rowsOf } from "../lib/table.ts";
+import { sentences } from "../lib/text.ts";
 import { loadPaper } from "../lib/load.ts";
 import { keepsNumbers } from "../lib/translate.ts";
 import { decide, type Opinion } from "../lib/verdict.ts";
@@ -121,4 +123,55 @@ test("speaks the answer in the listener's language", () => {
   const red = ask(yearly, { frequency: "single" }, { conflict: 0.94 });
   assert.equal(speak(red, yearly.facts, "en"), 'Page 1 says you pay every year, for 10 years. Where is "only once" written?');
   assert.equal(speak(red, yearly.facts, "hi"), "पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है?");
+});
+
+test("table columns keep their headings, and a title is not repeated", () => {
+  const [title, , , row] = rowsOf(
+    '<table><tr><th colspan="3">Loans</th></tr><tr><th rowspan="2">Option</th><th colspan="2">Term</th></tr><tr><th>10 years</th><th>15 years</th></tr><tr><th>Option 1</th><td>70%</td><td>60%</td></tr></table>',
+  );
+  assert.deepEqual([title.text, title.heading], ["Loans", true]);
+  assert.deepEqual([row.text, row.heading], ["Option: Option 1; Term, 10 years: 70%; Term, 15 years: 60%", false]);
+});
+
+test("a taller table row takes a taller slice", () => {
+  const rows = rowsOf("<table><tr><td>a</td><td>1<br>2<br>3</td></tr><tr><td>b</td><td>4</td></tr></table>");
+  assert.deepEqual(rows.map((row) => row.slice), [[0, 0.75], [0.75, 1]]);
+});
+
+test("AI descriptions of pictures are never treated as words on the paper", () => {
+  assert.deepEqual(toLines(1, [{ layout_tag: "image", text: "The image shows a guaranteed return" }]), []);
+});
+
+test("long paragraphs become sentences without breaking amounts", () => {
+  const long = `The premium is Rs. 5,000 a month for this plan. ${"Many other words are here to make it long. ".repeat(7)}`;
+  const parts = sentences(long);
+  assert.ok(parts.length > 1);
+  assert.ok(parts[0].startsWith("The premium is Rs. 5,000 a month"));
+  assert.equal(parts.join(" "), long.trim());
+});
+
+test("several values or a menu of frequencies are left to Prism", () => {
+  const lines = ["Premium: 5,000", "Premium: 9,000", "Pay yearly, half-yearly or monthly", "Death benefit: 7,000"].map((text, i) => ({ id: `L${i + 1}`, page: 1, text, box: [] }));
+  const rows = "premium | 5000 | L1\npremium | 9000 | L2\nguaranteed_maturity | 7000 | L4\nfrequency | yearly | L3";
+  assert.deepEqual(keepProven(parseRows(rows), lines), { numbers: [], frequency: null });
+});
+
+test("says 'not written' only when sure of it", () => {
+  assert.equal(ask(yearly, {}, { not_found: 0.95 }).reason, "silent");
+  assert.equal(ask(yearly, {}, { not_found: 0.45, conflict: 0.4 }).reason, "unsure");
+});
+
+test("a very long line is pointed to, not half read out", () => {
+  const line = { id: "L1", page: 4, text: "word ".repeat(100), box: [] };
+  assert.equal(speak({ kind: "conditional", reason: "prism", line, comparison: null, stamp: null }, yearly.facts, "en"), "There's a catch. Read the marked line on page 4.");
+});
+
+test("one right number does not make the whole promise true", () => {
+  const promise = { numbers: [{ field: "policy_years" as const, value: 10 }, { field: "sum_assured" as const, value: 940000 }] };
+  assert.equal(ask(single, promise, { conditional: 0.62, conflict: 0.34, line: "L18" }).kind, "conditional");
+});
+
+test("items of a numbered list are quoted one at a time", () => {
+  const list = `i. Policy Term : 10 years ii. Maximum Age : 50 years iii. Mode of Premium payment : Single premium ${"iv. Another item that says something else here ".repeat(5)}`;
+  assert.ok(sentences(list).includes("iii. Mode of Premium payment : Single premium"));
 });

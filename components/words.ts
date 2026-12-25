@@ -20,5 +20,10 @@ export const PROBLEMS: Record<string, Both> = {
   busy: { hi: "बहुत सारे सवाल आ गए। एक मिनट बाद फिर कोशिश कीजिए।", en: "Too many checks at once. Try again in a minute." },
   too_long: { hi: "रिकॉर्डिंग लंबी है। एक बार में एक ही बात बोलिए।", en: "That recording is too long. Say one promise at a time." },
   offline: { hi: "अभी नई बात जाँच नहीं सकते। नीचे दिए गए वादे चुनकर देखिए।", en: "Live checking is off right now. The ready-made promises below still work." },
+  unreadable: { hi: "एक पन्ना पढ़ा नहीं जा सका। फिर से कोशिश कीजिए, या उसकी साफ़ फ़ोटो लीजिए।", en: "One page couldn't be read. Try again, or take a sharper photo of it." },
+  no_text: { hi: "इन पन्नों में पढ़ने लायक लिखावट नहीं मिली। रोशनी में साफ़ फ़ोटो लीजिए।", en: "We couldn't find readable text on these pages. Take a sharper photo in good light." },
+  cannot_open: { hi: "यह फ़ाइल नहीं खुली। PDF, JPG या PNG चुनिए।", en: "That file didn't open. Choose a PDF, JPG or PNG." },
+  wrong_password: { hi: "पासवर्ड सही नहीं है। फिर से डालिए।", en: "That password didn't work. Check it and try again." },
+  many_pages: { hi: "अभी के लिए बहुत पन्ने हो गए। दस मिनट बाद फिर कोशिश कीजिए।", en: "That's a lot of pages for now. Try again in ten minutes." },
   failed: { hi: "जाँच पूरी नहीं हुई। फिर से कोशिश कीजिए।", en: "The check didn't finish. Try again." },
 };

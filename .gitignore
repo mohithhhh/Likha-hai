@@ -229,3 +229,4 @@ answer.mp3
 evals/audio/
 next-env.d.ts
 *.tsbuildinfo
+public/pdfjs/

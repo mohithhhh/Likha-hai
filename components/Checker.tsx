@@ -4,8 +4,10 @@ import type { Language } from "@/lib/answer.ts";
 import type { Reply } from "@/lib/reply.ts";
 import { SAMPLES, type PaperId, type Suggestion } from "@/lib/samples.ts";
 import savedAnswers from "@/lib/saved.json";
+import { AddPaper } from "./AddPaper.tsx";
 import { Answer } from "./Answer.tsx";
 import { PaperView } from "./PaperView.tsx";
+import { useOwnPaper } from "./useOwnPaper.ts";
 import { useRecorder } from "./useRecorder.ts";
 import { useVoice } from "./useVoice.ts";
 import { PROBLEMS, verdictOf } from "./words.ts";
@@ -13,8 +15,16 @@ import { PROBLEMS, verdictOf } from "./words.ts";
 const SAVED = savedAnswers as unknown as Record<string, Reply>;
 const TIMEOUT = 25_000;
 
+// Checked live, because we don't know what the visitor's paper says.
+const ANY_PAPER: Suggestion[] = [
+  { id: "own-once", text: "बस एक बार पैसा देना है।" },
+  { id: "own-fd", text: "It's just like a fixed deposit." },
+  { id: "own-anytime", text: "पैसा कभी भी निकाल सकते हैं।" },
+  { id: "own-guaranteed", text: "The full amount is guaranteed." },
+];
+
 export function Checker() {
-  const [paperId, setPaperId] = useState<PaperId>("suraksha-bachat");
+  const [paperId, setPaperId] = useState<PaperId | "own">("suraksha-bachat");
   const [language, setLanguage] = useState<Language>("hi");
   const [reply, setReply] = useState<Reply | null>(null);
   const [history, setHistory] = useState<Reply[]>([]);
@@ -23,7 +33,10 @@ export function Checker() {
   const [typed, setTyped] = useState("");
   const voice = useVoice();
   const request = useRef<AbortController | null>(null);
-  const paper = SAMPLES.find((sample) => sample.id === paperId)!;
+  const own = useOwnPaper();
+  const sample = SAMPLES.find((item) => item.id === paperId);
+  const ready = Boolean(sample) || own.stage === "ready";
+  const ownBody = own.body;
 
   const { play, stop, unlock } = voice;
   const cancel = useCallback(() => {
@@ -49,6 +62,7 @@ export function Checker() {
     const timer = setTimeout(() => mine.abort("timeout"), TIMEOUT);
     const form = new FormData();
     form.set("paper", paperId);
+    if (paperId === "own" && ownBody) form.set("own", ownBody);
     form.set("language", language);
     if ("text" in input) form.set("text", input.text);
     else form.set("audio", input.clip, `promise.${input.clip.type.includes("mp4") ? "m4a" : input.clip.type.includes("ogg") ? "ogg" : "webm"}`);
@@ -64,7 +78,7 @@ export function Checker() {
       clearTimeout(timer);
       if (request.current === mine) cancel();
     }
-  }, [cancel, language, paperId, show]);
+  }, [cancel, language, ownBody, paperId, show]);
 
   const onClip = useCallback((clip: Blob) => void check({ clip }), [check]);
   const recorder = useRecorder(onClip, setProblem);
@@ -78,6 +92,10 @@ export function Checker() {
     void recorder.press();
   };
   const tryPromise = (suggestion: Suggestion) => {
+    if (!sample) {
+      unlock();
+      return void check({ text: suggestion.text });
+    }
     cancel();
     setProblem(null);
     show(SAVED[`${suggestion.id}-${language}`]);
@@ -88,7 +106,7 @@ export function Checker() {
     setReply(null);
     setProblem(null);
   };
-  const choosePaper = (id: PaperId) => {
+  const choosePaper = (id: PaperId | "own") => {
     if (id === paperId) return;
     reset();
     setHistory([]);
@@ -114,17 +132,29 @@ export function Checker() {
         </div>
       </header>
 
-      <div className="papers" role="group" aria-label="Sample policy">
-        {SAMPLES.map((sample) => (
-          <button key={sample.id} type="button" aria-pressed={sample.id === paperId} onClick={() => choosePaper(sample.id)}>
-            <b>{sample.name}</b> <span>{sample.kind}</span>
+      <div className="papers" role="group" aria-label="Policy">
+        {SAMPLES.map(({ id, name, kind }) => (
+          <button key={id} type="button" aria-pressed={id === paperId} onClick={() => choosePaper(id)}>
+            <b>{name}</b> <span>{kind}</span>
           </button>
         ))}
+        <button type="button" aria-pressed={!sample} onClick={() => choosePaper("own")}>
+          <b>Your policy</b> <span>{own.stage === "ready" ? `${own.pages.length} ${own.pages.length === 1 ? "page" : "pages"}` : own.stage === "reading" ? "Reading…" : "Add yours"}</span>
+        </button>
       </div>
 
-      <PaperView paper={paper.id} name={paper.name} pages={paper.pages} reply={reply} />
+      {sample ? (
+        <PaperView
+          paper={sample.id} name={`${sample.name}, sample policy`} trim reply={reply}
+          pages={Array.from({ length: sample.pages }, (_, index) => ({ src: `/papers/${sample.id}-${index + 1}.webp`, width: 1240, height: 1754 }))}
+        />
+      ) : own.stage === "ready" ? (
+        <PaperView paper="own" name="Your policy" trim={false} pages={own.pages} reply={reply} />
+      ) : (
+        <AddPaper own={own} language={language} />
+      )}
 
-      <div className="dock">
+      {ready && <div className="dock">
         <div className="talkback">
           {problem && <p className="problem" role="alert" lang={language}>{PROBLEMS[problem][language]}</p>}
           {checking && <p className="checking" role="status">Checking the paper…</p>}
@@ -133,15 +163,21 @@ export function Checker() {
           )}
           {!reply && !checking && (
             <div className="intro">
-              <h2>You be the agent. Get a lie past it.</h2>
-              <p>Say anything you like about this policy. The paper answers.</p>
+              <h2>{sample ? "You be the agent. Get a lie past it." : "What were you told about this policy?"}</h2>
+              <p>{sample ? "Say anything you like about this policy. The paper answers." : "Say it the way the agent said it. Your paper answers."}</p>
             </div>
+          )}
+          {!sample && !reply && !checking && own.noFacts && (
+            <p className="caution">We couldn&apos;t find a premium or a payment period in these pages. Make sure this is the benefit illustration.</p>
+          )}
+          {!sample && !checking && own.left > 0 && (
+            <p className="caution">{own.left} {own.left === 1 ? "page was" : "pages were"} left out, so an answer can miss what {own.left === 1 ? "it says" : "they say"}.</p>
           )}
           {!checking && (
             <div className="tries">
               <h3>{reply ? "Try another" : "Or tap something agents say"}</h3>
               <ul>
-                {paper.suggestions.filter((item) => item.text !== reply?.said).map((suggestion) => (
+                {(sample?.suggestions ?? ANY_PAPER).filter((item) => item.text !== reply?.said).map((suggestion) => (
                   <li key={suggestion.id}><button type="button" onClick={() => tryPromise(suggestion)}>{suggestion.text}</button></li>
                 ))}
               </ul>
@@ -161,8 +197,9 @@ export function Checker() {
               </ul>
             </div>
           )}
+          {!sample && !checking && <button type="button" className="quiet" onClick={() => { reset(); setHistory([]); own.clear(); }}>Use a different policy</button>}
           <p className="note">
-            Fictional sample policies. This checks what the paper says; it isn&apos;t financial advice. We don&apos;t keep your recording. Sarvam AI turns it into text.
+            {sample ? "Fictional sample policies. " : ""}This checks what the paper says; it isn&apos;t financial advice. We don&apos;t keep your recording. Sarvam AI turns it into text.
           </p>
         </div>
 
@@ -189,7 +226,7 @@ export function Checker() {
             <button type="submit" disabled={!typed.trim() || checking}>Check</button>
           </form>
         </div>
-      </div>
+      </div>}
     </main>
   );
 }

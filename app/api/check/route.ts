@@ -3,6 +3,7 @@ import type { Language } from "@/lib/answer.ts";
 import { toReply } from "@/lib/reply.ts";
 import { isPaperId, type PaperId } from "@/lib/samples.ts";
 import { makeTicket } from "@/lib/ticket.ts";
+import { paperFrom } from "@/lib/shape.ts";
 import { tooMany, visitorOf } from "@/lib/limit.ts";
 import ekNivesh from "@/samples/policies/ek-nivesh.json";
 import surakshaBachat from "@/samples/policies/suraksha-bachat.json";
@@ -17,6 +18,8 @@ const PAPERS: Record<PaperId, Paper> = {
 const MAX_AUDIO = 3 * 1024 * 1024;
 const MAX_TEXT = 300;
 
+const MAX_PAPER = 1024 * 1024;
+
 const problem = (code: string, status: number) => Response.json({ error: code }, { status });
 
 export async function POST(request: Request) {
@@ -27,11 +30,14 @@ export async function POST(request: Request) {
   } catch {
     return problem("bad_request", 400);
   }
-  const paper = form.get("paper");
+  const paperId = form.get("paper");
+  // A visitor's own paper is never stored here, so the browser sends its text along with each check.
+  const own = form.get("own");
+  const paper = isPaperId(paperId) ? PAPERS[paperId] : typeof own === "string" && own.length <= MAX_PAPER ? paperFrom(own) : null;
   const language: Language = form.get("language") === "en" ? "en" : "hi";
   const text = form.get("text");
   const audio = form.get("audio");
-  if (!isPaperId(paper)) return problem("bad_request", 400);
+  if (!paper) return problem("bad_request", 400);
 
   try {
     let said: string;
@@ -43,7 +49,7 @@ export async function POST(request: Request) {
       said = typeof text === "string" ? text.trim().slice(0, MAX_TEXT) : "";
     }
     if (!said) return problem("no_speech", 422);
-    const result = await checkPromise(said, PAPERS[paper], language);
+    const result = await checkPromise(said, paper, language);
     return Response.json(toReply(result, `/api/speak?t=${makeTicket(result.answer, language)}`));
   } catch (error) {
     const status = (error as { statusCode?: number }).statusCode;

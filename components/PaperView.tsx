@@ -2,9 +2,10 @@
 import { useEffect, useRef } from "react";
 import type { Reply } from "@/lib/reply.ts";
 
-type Props = { paper: string; name: string; pages: number; reply: Reply | null };
+export type PagePicture = { src: string; width: number; height: number };
+type Props = { paper: string; name: string; pages: PagePicture[]; trim: boolean; reply: Reply | null };
 
-export function PaperView({ paper, name, pages, reply }: Props) {
+export function PaperView({ paper, name, pages, trim, reply }: Props) {
   const desk = useRef<HTMLDivElement>(null);
   const mark = useRef<HTMLDivElement>(null);
   const line = reply?.line ?? null;
@@ -30,11 +31,13 @@ export function PaperView({ paper, name, pages, reply }: Props) {
   }, [paper]);
 
   return (
-    <div className="desk" ref={desk} tabIndex={0} role="region" aria-label={`${name}, sample policy, ${pages} pages`}>
-      {Array.from({ length: pages }, (_, index) => index + 1).map((page) => (
+    <div className="desk" ref={desk} tabIndex={0} role="region" aria-label={`${name}, ${pages.length} pages`}>
+      {pages.map(({ src, width, height }, index) => {
+        const page = index + 1;
+        return (
         <figure className="sheet" key={`${paper}-${page}`}>
-          <div className="print">
-            <img src={`/papers/${paper}-${page}.webp`} width={1240} height={1754} alt={`${name}, page ${page}`} loading={page === 1 ? "eager" : "lazy"} />
+          <div className={trim ? "print trim" : "print"}>
+            <img src={src} width={width} height={height} alt={`${name}, page ${page}`} loading={page === 1 ? "eager" : "lazy"} />
             {line?.page === page && line.area && (
               <div
                 key={`${reply!.said}-${line.id}`}
@@ -50,7 +53,8 @@ export function PaperView({ paper, name, pages, reply }: Props) {
             )}
           </div>
         </figure>
-      ))}
+        );
+      })}
     </div>
   );
 }

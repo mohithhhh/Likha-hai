@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { tooMany } from "../lib/limit.ts";
+import { linesFrom, paperFrom } from "../lib/shape.ts";
 import { areaOf } from "../lib/reply.ts";
 import { SAMPLES } from "../lib/samples.ts";
 import saved from "../lib/saved.json" with { type: "json" };
@@ -17,10 +18,10 @@ test("only signed answers can be spoken", () => {
 });
 
 test("one visitor cannot use up the credits", () => {
-  for (let i = 0; i < 12; i++) assert.equal(tooMany("a", 1000 + i), false);
-  assert.equal(tooMany("a", 1100), true);
-  assert.equal(tooMany("b", 1100), false);
-  assert.equal(tooMany("a", 62_000), false);
+  for (let i = 0; i < 12; i++) assert.equal(tooMany("a", "check", 1000 + i), false);
+  assert.equal(tooMany("a", "check", 1100), true);
+  assert.equal(tooMany("b", "check", 1100), false);
+  assert.equal(tooMany("a", "check", 62_000), false);
 });
 
 test("a table row is highlighted as a slice of its table", () => {
@@ -39,4 +40,15 @@ test("every suggested promise has a saved answer in both languages", () => {
       }
     }
   }
+});
+
+test("a paper sent by the browser is checked before use", () => {
+  const line = { page: 1, text: "Premium: 5,000", box: [0, 0, 1, 1], extra: "dropped" };
+  assert.deepEqual(linesFrom([line]), [{ page: 1, text: "Premium: 5,000", box: [0, 0, 1, 1] }]);
+  for (const bad of [null, [], [{ ...line, page: 0 }], [{ ...line, text: 5 }], [{ ...line, box: ["a", 0, 1, 1] }], [{ ...line, text: "x".repeat(9000) }]]) {
+    assert.equal(linesFrom(bad), null);
+  }
+  const facts = { numbers: [{ field: "premium", value: 5000, line: "L1" }, { field: "premium", value: 1, line: "L1" }], frequency: null };
+  assert.deepEqual(paperFrom(JSON.stringify({ lines: [line], facts }))!.facts.numbers.map((fact) => fact.value), [5000]);
+  assert.equal(paperFrom("{broken"), null);
 });

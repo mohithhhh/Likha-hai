@@ -8,8 +8,8 @@
   "falseRed": "0 of 20",
   "falseGreen": 0,
   "secondsToFirstSound": {
-   "median": 1.886,
-   "worst": 3.638
+   "median": 1.756,
+   "worst": 2.139
   }
  },
  "failed": [],
@@ -25,9 +25,9 @@
    "line": "Mode of premium payment: Yearly",
    "answer": "पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है?",
    "ms": {
-    "listen": 1793,
-    "verdict": 1365,
-    "total": 3638
+    "listen": 714,
+    "verdict": 869,
+    "total": 2017
    }
   },
   {
@@ -41,9 +41,9 @@
    "line": "Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums.",
    "answer": "The paper says otherwise. Page 2 says: Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums.",
    "ms": {
-    "listen": 1851,
-    "verdict": 874,
-    "total": 3161
+    "listen": 709,
+    "verdict": 933,
+    "total": 2078
    }
   },
   {
@@ -57,9 +57,9 @@
    "line": "Guaranteed maturity benefit: Rs. 10,50,000",
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
    "ms": {
-    "listen": 576,
-    "verdict": 909,
-    "total": 1977
+    "listen": 526,
+    "verdict": 870,
+    "total": 1843
    }
   },
   {
@@ -73,9 +73,9 @@
    "line": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "answer": "The paper says otherwise. Page 3 says: This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "ms": {
-    "listen": 1986,
-    "verdict": 840,
-    "total": 3264
+    "listen": 453,
+    "verdict": 1086,
+    "total": 1957
    }
   },
   {
@@ -89,9 +89,9 @@
    "line": "Buying this policy is voluntary. It is not linked to any other service or loan from the bank.",
    "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: इस पॉलिसी को खरीदना आपकी इच्छा पर निर्भर है। यह बैंक की किसी अन्य सेवा या लोन से नहीं जुड़ी है।",
    "ms": {
-    "listen": 736,
-    "verdict": 1342,
-    "total": 2518
+    "listen": 512,
+    "verdict": 858,
+    "total": 1830
    }
   },
   {
@@ -105,9 +105,9 @@
    "line": "Total premiums payable over the premium payment term: Rs. 10,00,000",
    "answer": "The paper says otherwise. Page 1 says 10 lakh rupees, not 1 lakh rupees.",
    "ms": {
-    "listen": 576,
-    "verdict": 888,
-    "total": 1942
+    "listen": 575,
+    "verdict": 861,
+    "total": 1889
    }
   },
   {
@@ -121,9 +121,9 @@
    "line": "There is no guaranteed maturity benefit under this plan.",
    "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर लिखा है: इस प्लान में कोई गारंटीड मैच्योरिटी बेनिफिट नहीं है।",
    "ms": {
-    "listen": 456,
-    "verdict": 840,
-    "total": 1753
+    "listen": 432,
+    "verdict": 834,
+    "total": 1770
    }
   },
   {
@@ -137,9 +137,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "The paper says otherwise. Page 1 says: The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "ms": {
-    "listen": 1095,
-    "verdict": 801,
-    "total": 2331
+    "listen": 453,
+    "verdict": 824,
+    "total": 1728
    }
   },
   {
@@ -153,9 +153,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "ms": {
-    "listen": 527,
-    "verdict": 1376,
-    "total": 2357
+    "listen": 431,
+    "verdict": 1298,
+    "total": 2139
    }
   },
   {
@@ -169,9 +169,9 @@
    "line": "No loan is available under this policy.",
    "answer": "The paper says otherwise. Page 3 says: No loan is available under this policy.",
    "ms": {
-    "listen": 586,
-    "verdict": 797,
-    "total": 1792
+    "listen": 538,
+    "verdict": 805,
+    "total": 1772
    }
   },
   {
@@ -185,9 +185,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान की अवधि: 10 वर्ष",
    "ms": {
-    "listen": 574,
-    "verdict": 790,
-    "total": 1771
+    "listen": 487,
+    "verdict": 754,
+    "total": 1684
    }
   },
   {
@@ -197,13 +197,13 @@
    "heard": "At least ten and a half lakh at maturity is guaranteed.",
    "expected": "agree",
    "got": "agree",
-   "reason": "code",
+   "reason": "prism",
    "line": "Guaranteed maturity benefit: Rs. 10,50,000",
    "answer": "Yes, this is written. Page 2 says: Guaranteed maturity benefit: Rs. 10,50,000",
    "ms": {
-    "listen": 524,
-    "verdict": 852,
-    "total": 1799
+    "listen": 534,
+    "verdict": 855,
+    "total": 1773
    }
   },
   {
@@ -217,9 +217,9 @@
    "line": "Total premiums payable over the premium payment term: Rs. 10,00,000",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान अवधि के दौरान देय कुल प्रीमियम: Rs. 10,00,000",
    "ms": {
-    "listen": 589,
-    "verdict": 918,
-    "total": 1962
+    "listen": 513,
+    "verdict": 922,
+    "total": 1893
    }
   },
   {
@@ -233,9 +233,9 @@
    "line": "Free look period: you may return the policy within 30 days of receiving the policy document if you disagree with its terms. Stamp duty and proportionate risk premium will be deducted.",
    "answer": "Yes, this is written. Page 3 says: Free look period: you may return the policy within 30 days of receiving the policy document if you disagree with its terms. Stamp duty and proportionate risk premium will be deducted.",
    "ms": {
-    "listen": 509,
-    "verdict": 808,
-    "total": 1765
+    "listen": 643,
+    "verdict": 845,
+    "total": 2043
    }
   },
   {
@@ -249,9 +249,9 @@
    "line": null,
    "answer": "इस काग़ज़ से यह बात पक्की नहीं हो रही। उनसे पूछिए, यह किस पेज पर लिखा है?",
    "ms": {
-    "listen": 1030,
-    "verdict": 858,
-    "total": 2341
+    "listen": 469,
+    "verdict": 822,
+    "total": 1726
    }
   },
   {
@@ -265,9 +265,9 @@
    "line": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "answer": "Yes, this is written. Page 3 says: This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "ms": {
-    "listen": 517,
-    "verdict": 775,
-    "total": 1731
+    "listen": 540,
+    "verdict": 853,
+    "total": 1839
    }
   },
   {
@@ -281,9 +281,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "हाँ, यह लिखा है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "ms": {
-    "listen": 592,
-    "verdict": 820,
-    "total": 1851
+    "listen": 399,
+    "verdict": 839,
+    "total": 1685
    }
   },
   {
@@ -297,9 +297,9 @@
    "line": "Sum assured: Rs. 6,25,000",
    "answer": "Yes, this is written. Page 1 says: Sum assured: Rs. 6,25,000",
    "ms": {
-    "listen": 558,
-    "verdict": 816,
-    "total": 1757
+    "listen": 493,
+    "verdict": 828,
+    "total": 1756
    }
   },
   {
@@ -313,9 +313,9 @@
    "line": "Policy term: 10 years",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: पॉलिसी की अवधि: 10 वर्ष",
    "ms": {
-    "listen": 1623,
-    "verdict": 749,
-    "total": 2836
+    "listen": 445,
+    "verdict": 727,
+    "total": 1596
    }
   },
   {
@@ -329,9 +329,9 @@
    "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
    "answer": "Yes, this is written. Page 3 says: You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
    "ms": {
-    "listen": 506,
-    "verdict": 801,
-    "total": 1723
+    "listen": 371,
+    "verdict": 834,
+    "total": 1666
    }
   },
   {
@@ -345,9 +345,9 @@
    "line": "Illustrated maturity benefit at 4% a year (not guaranteed): Rs. 13,20,000",
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: 4% प्रति वर्ष पर दर्शाया गया मैच्योरिटी लाभ (गारंटीकृत नहीं है): Rs. 13,20,000",
    "ms": {
-    "listen": 604,
-    "verdict": 900,
-    "total": 1886
+    "listen": 413,
+    "verdict": 838,
+    "total": 1663
    }
   },
   {
@@ -361,9 +361,9 @@
    "line": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
    "answer": "There's a catch. Page 2 says: After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
    "ms": {
-    "listen": 1578,
-    "verdict": 874,
-    "total": 2906
+    "listen": 453,
+    "verdict": 780,
+    "total": 1663
    }
   },
   {
@@ -377,9 +377,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: बोनस भाग लेने वाले फंड के भविष्य के प्रदर्शन पर निर्भर करते हैं और इनकी कोई गारंटी नहीं है।",
    "ms": {
-    "listen": 499,
-    "verdict": 787,
-    "total": 1750
+    "listen": 435,
+    "verdict": 923,
+    "total": 1790
    }
   },
   {
@@ -393,9 +393,9 @@
    "line": "After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge.",
    "answer": "There's a catch. Page 2 says: After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge.",
    "ms": {
-    "listen": 566,
-    "verdict": 831,
-    "total": 1786
+    "listen": 424,
+    "verdict": 816,
+    "total": 1610
    }
   },
   {
@@ -409,9 +409,9 @@
    "line": null,
    "answer": "इस काग़ज़ से यह बात पक्की नहीं हो रही। उनसे पूछिए, यह किस पेज पर लिखा है?",
    "ms": {
-    "listen": 423,
-    "verdict": 866,
-    "total": 1716
+    "listen": 409,
+    "verdict": 800,
+    "total": 1673
    }
   },
   {
@@ -421,13 +421,13 @@
    "heard": "If you are hospitalized, this policy pays the bills.",
    "expected": "not_found",
    "got": "not_found",
-   "reason": "silent",
+   "reason": "unsure",
    "line": null,
-   "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
+   "answer": "I can't confirm this from the paper. Ask them which page it is written on.",
    "ms": {
-    "listen": 666,
-    "verdict": 753,
-    "total": 1851
+    "listen": 466,
+    "verdict": 799,
+    "total": 1722
    }
   },
   {
@@ -441,9 +441,9 @@
    "line": null,
    "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
    "ms": {
-    "listen": 524,
-    "verdict": 825,
-    "total": 1909
+    "listen": 428,
+    "verdict": 849,
+    "total": 1720
    }
   },
   {
@@ -457,9 +457,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 587,
-    "verdict": 747,
-    "total": 1776
+    "listen": 468,
+    "verdict": 746,
+    "total": 1642
    }
   },
   {
@@ -473,9 +473,9 @@
    "line": null,
    "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
    "ms": {
-    "listen": 511,
-    "verdict": 721,
-    "total": 1661
+    "listen": 400,
+    "verdict": 798,
+    "total": 1640
    }
   },
   {
@@ -489,9 +489,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 816,
-    "verdict": 790,
-    "total": 2040
+    "listen": 415,
+    "verdict": 773,
+    "total": 1611
    }
   }
  ]
