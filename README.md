@@ -6,6 +6,8 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 **Try it: [likha-hai-delta.vercel.app](https://likha-hai-delta.vercel.app)**
 
+**Watch it: [68-second demo video](https://likha-hai-delta.vercel.app/demo.mp4)** (sound on)
+
 ![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
 
 > **Status: day 1.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in Hindi and English.
