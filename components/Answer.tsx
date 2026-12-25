@@ -2,42 +2,53 @@
 import type { Language } from "@/lib/answer.ts";
 import { shortRupees } from "@/lib/numbers.ts";
 import type { Reply } from "@/lib/reply.ts";
-import { verdictOf } from "./words.ts";
+import type { PagePicture } from "./PaperView.tsx";
+import { Snippet } from "./Snippet.tsx";
+import { aboutIn, rupeesIn, UI, verdictOf } from "./words.ts";
 
-type Props = { reply: Reply; language: Language; playing: boolean; blocked: boolean; onPlay: () => void; onStop: () => void };
+type Props = {
+  reply: Reply; language: Language; playing: boolean; blocked: boolean; picture?: PagePicture;
+  onPlay: () => void; onStop: () => void; onOpen: () => void;
+};
 
-export function Answer({ reply, language, playing, blocked, onPlay, onStop }: Props) {
-  const words = verdictOf(reply);
-  const other: Language = language === "hi" ? "en" : "hi";
+export function Answer({ reply, language, playing, blocked, picture, onPlay, onStop, onOpen }: Props) {
+  const ui = UI[language];
+  const { line, stamp } = reply;
+  const verdict = verdictOf(reply)[language];
   return (
-    <section className={`answer ${reply.kind}`} aria-live="polite">
+    <section className="answer" aria-live="polite">
       <div className="top">
-        <p className="said">
-          <span>They said</span> {reply.said}
-        </p>
+        <p className="said"><span>{ui.theySaid}</span> {reply.said}</p>
         <button className="replay" type="button" onClick={playing ? onStop : onPlay}>
-          {playing ? "Stop" : blocked ? "Play answer" : "Play again"}
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden fill="currentColor">{playing ? <rect x="6" y="6" width="12" height="12" rx="2" /> : <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />}</svg>
+          {playing ? ui.stop : blocked ? ui.listen : ui.again}
         </button>
       </div>
-      <h2 lang={language}>{words[language]}</h2>
-      <p className="sub" lang={other}>{words[other]}</p>
-      {reply.stamp && (
-        <div className="stamp">
+      <h2 aria-label={verdict}>
+        {verdict.split(" ").map((word, index) => <span key={index} aria-hidden style={{ animationDelay: `${120 + index * 80}ms` }}>{word}</span>)}
+      </h2>
+      {stamp && (
+        <div className="versus">
           <dl>
-            <div><dt>Said</dt><dd>{shortRupees(reply.stamp.said)}</dd></div>
-            <div><dt>Written</dt><dd>{shortRupees(reply.stamp.written)}</dd></div>
+            <div className="told"><dt>{ui.said}</dt><dd>{rupeesIn(shortRupees(stamp.said), language)}</dd></div>
+            <div className="fact"><dt>{ui.written}</dt><dd>
+              {rupeesIn(shortRupees(stamp.written), language)}
+              <svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden><path pathLength="1" d="M128 7C72 1 9 14 6 41c-3 27 58 34 104 32 50-2 86-15 84-38C192 11 128 3 62 13" /></svg>
+            </dd></div>
           </dl>
-          {reply.stamp.about && <p>{reply.stamp.about}</p>}
+          {stamp.about && <p>{aboutIn(stamp.about, language)}</p>}
         </div>
       )}
-      {reply.line ? (
-        <blockquote>
-          <p>{reply.line.text}</p>
-          {language === "hi" && reply.line.hindi && <p lang="hi" className="hindi">{reply.line.hindi}</p>}
-          <cite>Page {reply.line.page}</cite>
-        </blockquote>
+      {line ? (
+        <figure className="proof">
+          <blockquote>
+            <p><mark lang={language === "hi" && line.hindi ? "hi" : "en"}>{(language === "hi" && line.hindi) || line.text}</mark></p>
+          </blockquote>
+          {picture && line.area && <Snippet picture={picture} area={line.area} alt={line.text} />}
+          <figcaption><span>{ui.page(line.page)}</span> <button type="button" className="open" onClick={onOpen}>{ui.open}</button></figcaption>
+        </figure>
       ) : (
-        <p className="spoken" lang={language}>{reply.answer}</p>
+        <p className="spoken">{reply.answer}</p>
       )}
     </section>
   );

@@ -18,7 +18,7 @@ await Promise.all(
     for (let job = jobs.shift(); job; job = jobs.shift()) {
       const { sample, suggestion, language } = job;
       const key = `${suggestion.id}-${language}`;
-      const result = await checkPromise(suggestion.text, loadPaper(sample.id), language);
+      const result = await checkPromise(suggestion.text[language], loadPaper(sample.id), language);
       fs.writeFileSync(new URL(`${key}.mp3`, folder), Buffer.from(await new Response(await say(result.answer, language)).arrayBuffer()));
       saved[key] = toReply(result, `/saved/${key}.mp3`);
       console.log(`${key}: ${result.verdict.kind} | ${result.answer}`);

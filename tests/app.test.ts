@@ -35,7 +35,7 @@ test("every suggested promise has a saved answer in both languages", () => {
     for (const { id, text } of suggestions) {
       for (const language of ["hi", "en"]) {
         const reply = (saved as Record<string, { said: string; audio: string }>)[`${id}-${language}`];
-        assert.equal(reply?.said, text);
+        assert.equal(reply?.said, text[language as "hi" | "en"]);
         assert.equal(reply.audio, `/saved/${id}-${language}.mp3`);
       }
     }

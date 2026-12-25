@@ -1,0 +1,19 @@
+/* The look of the fictional sample policies. Each .page is one A4 page. */
+@font-face { font-family: Figtree; src: url(../../node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2); font-weight: 300 900; }
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-print-color-adjust: exact; }
+body { --brand: #0b5563; --tint: #e4f2f1; font: 450 15pt/1.42 Figtree, sans-serif; color: #1c2426; }
+body.neelgiri { --brand: #7a2e4f; --tint: #f8e9ee; }
+.page { position: relative; width: 210mm; height: 297mm; overflow: hidden; break-after: page; padding: 13mm 14mm; }
+h1 { margin: -13mm -14mm 0; padding: 11mm 14mm 0; background: var(--brand); color: #fff; font-size: 23pt; font-weight: 750; letter-spacing: -0.02em; line-height: 1.2; }
+h1 + p { margin: 0 -14mm; padding: 1.5mm 14mm 8mm; background: var(--brand); color: #fff; font-size: 12pt; }
+.s { margin-top: 4mm; font-size: 10.5pt; color: #566164; }
+h2 { margin: 8mm 0 2.5mm; font-size: 19pt; font-weight: 700; letter-spacing: -0.01em; color: var(--brand); }
+.page > h2:first-child { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: 2.7mm 3mm; text-align: left; border-bottom: 0.3mm solid #d9e0e0; }
+td:last-child { font-weight: 650; }
+th { background: var(--tint); color: var(--brand); font-size: 13pt; font-weight: 650; border: 0; }
+p { margin: 0 0 3mm; }
+table + p { margin-top: 4mm; }

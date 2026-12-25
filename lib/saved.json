@@ -9,7 +9,7 @@
   "audio": "/saved/en-gift-en.mp3"
  },
  "en-gift-hi": {
-  "said": "You get a free health check-up.",
+  "said": "फ्री हेल्थ चेक-अप मिलेगा।",
   "kind": "not_found",
   "unsure": false,
   "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
@@ -18,7 +18,7 @@
   "audio": "/saved/en-gift-hi.mp3"
  },
  "en-once-en": {
-  "said": "बस एक बार पैसा देना है।",
+  "said": "You only pay once.",
   "kind": "agree",
   "unsure": false,
   "answer": "Yes, this is written. Page 1 says: Premium payment: Single premium, paid once at the start of the policy",
@@ -28,10 +28,10 @@
    "text": "Premium payment: Single premium, paid once at the start of the policy",
    "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
    "area": [
-    0.09519967728922953,
-    0.2702394526795895,
-    0.9035901573215006,
-    0.2974154313949069
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
    ]
   },
   "stamp": null,
@@ -48,17 +48,17 @@
    "text": "Premium payment: Single premium, paid once at the start of the policy",
    "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
    "area": [
-    0.09519967728922953,
-    0.2702394526795895,
-    0.9035901573215006,
-    0.2974154313949069
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
    ]
   },
   "stamp": null,
   "audio": "/saved/en-once-hi.mp3"
  },
  "en-risk-en": {
-  "said": "इसमें कोई risk नहीं है।",
+  "said": "There is no risk in this.",
   "kind": "conflict",
   "unsure": false,
   "answer": "The paper says otherwise. Page 1 says: IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
@@ -68,10 +68,10 @@
    "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
    "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
    "area": [
-    0.09197256958450989,
-    0.40250855188141393,
-    0.8592174263816055,
-    0.4361459521094641
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
    ]
   },
   "stamp": null,
@@ -88,10 +88,10 @@
    "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
    "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
    "area": [
-    0.09197256958450989,
-    0.40250855188141393,
-    0.8592174263816055,
-    0.4361459521094641
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
    ]
   },
   "stamp": null,
@@ -108,17 +108,17 @@
    "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "area": [
-    0.09116579265832997,
-    0.3959521094640821,
-    0.8834207341670028,
-    0.43101482326111745
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
    ]
   },
   "stamp": null,
   "audio": "/saved/en-year-en.mp3"
  },
  "en-year-hi": {
-  "said": "You can take the money out after one year.",
+  "said": "एक साल बाद पैसा निकाल सकते हैं।",
   "kind": "conflict",
   "unsure": false,
   "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
@@ -128,17 +128,17 @@
    "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "area": [
-    0.09116579265832997,
-    0.3959521094640821,
-    0.8834207341670028,
-    0.43101482326111745
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
    ]
   },
   "stamp": null,
   "audio": "/saved/en-year-hi.mp3"
  },
  "sb-anytime-en": {
-  "said": "पैसा कभी भी निकाल सकते हैं।",
+  "said": "You can withdraw your money anytime.",
   "kind": "conditional",
   "unsure": false,
   "answer": "There's a catch. Page 2 says: After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
@@ -148,10 +148,10 @@
    "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
    "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
    "area": [
-    0.09197256958450989,
-    0.403363740022805,
-    0.8705123033481242,
-    0.43842645381984036
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
    ]
   },
   "stamp": null,
@@ -168,10 +168,10 @@
    "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
    "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
    "area": [
-    0.09197256958450989,
-    0.403363740022805,
-    0.8705123033481242,
-    0.43842645381984036
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
    ]
   },
   "stamp": null,
@@ -188,17 +188,17 @@
    "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
    "area": [
-    0.09116579265832997,
-    0.22120866590649943,
-    0.6744655102864058,
-    0.23688711516533636
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
    ]
   },
   "stamp": null,
   "audio": "/saved/sb-fd-en.mp3"
  },
  "sb-fd-hi": {
-  "said": "It's just like a fixed deposit.",
+  "said": "यह बिल्कुल FD जैसा है।",
   "kind": "conflict",
   "unsure": false,
   "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
@@ -208,17 +208,17 @@
    "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
    "area": [
-    0.09116579265832997,
-    0.22120866590649943,
-    0.6744655102864058,
-    0.23688711516533636
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
    ]
   },
   "stamp": null,
   "audio": "/saved/sb-fd-hi.mp3"
  },
  "sb-once-en": {
-  "said": "बस एक बार पैसा देना है।",
+  "said": "You only pay once.",
   "kind": "conflict",
   "unsure": false,
   "answer": "Page 1 says you pay every year, for 10 years. Where is \"only once\" written?",
@@ -228,10 +228,10 @@
    "text": "Mode of premium payment: Yearly",
    "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
    "area": [
-    0.09479628882613957,
-    0.37404300374653854,
-    0.9035901573215006,
-    0.4007167291089754
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
    ]
   },
   "stamp": {
@@ -252,10 +252,10 @@
    "text": "Mode of premium payment: Yearly",
    "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
    "area": [
-    0.09479628882613957,
-    0.37404300374653854,
-    0.9035901573215006,
-    0.4007167291089754
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
    ]
   },
   "stamp": {
@@ -276,17 +276,17 @@
    "text": "Premium payment term: 10 years",
    "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
    "area": [
-    0.09479628882613957,
-    0.4007167291089754,
-    0.9035901573215006,
-    0.42739045447141233
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
    ]
   },
   "stamp": null,
   "audio": "/saved/sb-years-en.mp3"
  },
  "sb-years-hi": {
-  "said": "You pay for ten years.",
+  "said": "दस साल तक पैसा देना है।",
   "kind": "agree",
   "unsure": false,
   "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान की अवधि: 10 वर्ष",
@@ -296,10 +296,10 @@
    "text": "Premium payment term: 10 years",
    "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
    "area": [
-    0.09479628882613957,
-    0.4007167291089754,
-    0.9035901573215006,
-    0.42739045447141233
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
    ]
   },
   "stamp": null,

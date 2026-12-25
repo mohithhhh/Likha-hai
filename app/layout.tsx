@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   title: "Likha Hai? Check a promise before you sign",
   description: "Say what the insurance agent promised. See the line in the policy that agrees, or says otherwise.",
 };
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#dfe3ee" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#ffe14d" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="hi">
       <body>{children}</body>
     </html>
   );
