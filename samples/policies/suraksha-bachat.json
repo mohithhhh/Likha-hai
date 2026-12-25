@@ -1,0 +1,630 @@
+{
+ "name": "suraksha-bachat",
+ "lines": [
+  {
+   "id": "L1",
+   "page": 1,
+   "text": "Udaan Jeevan Life Insurance",
+   "box": [
+    0.09318273497377975,
+    0.07326111744583809,
+    0.4554255748285599,
+    0.09236031927023945
+   ],
+   "heading": true
+  },
+  {
+   "id": "L2",
+   "page": 1,
+   "text": "Benefit Illustration: Suraksha Bachat Plan (Non-Linked, Participating Life Insurance Savings Plan)",
+   "box": [
+    0.09156918112141993,
+    0.10604332953249715,
+    0.7983057684550222,
+    0.1217217787913341
+   ],
+   "translations": {
+    "hi": "लाभ का विवरण: सुरक्षा बचत योजना (नॉन-लिंक्ड, पार्टिसिपेटिंग लाइफ इंश्योरेंस सेविंग्स प्लान)"
+   }
+  },
+  {
+   "id": "L3",
+   "page": 1,
+   "text": "SAMPLE DOCUMENT. This company, plan and customer are fictional. Created for the Likha Hai? demo.",
+   "box": [
+    0.09076240419524001,
+    0.12884834663625996,
+    0.709560306575232,
+    0.14253135689851767
+   ],
+   "translations": {
+    "hi": "सैंपल डॉक्यूमेंट। यह कंपनी, योजना और ग्राहक काल्पनिक हैं। Likha Hai? डेमो के लिए बनाया गया है।"
+   }
+  },
+  {
+   "id": "L4",
+   "page": 1,
+   "text": "1. Your details",
+   "box": [
+    0.09398951189995966,
+    0.16647662485746864,
+    0.22710770471964503,
+    0.18244013683010263
+   ],
+   "heading": true
+  },
+  {
+   "id": "L5",
+   "page": 1,
+   "text": "Proposer: Ramesh Kulkarni",
+   "box": [
+    0.09479628882613957,
+    0.18985176738882553,
+    0.9035901573215006,
+    0.2728050171037628
+   ],
+   "row": {
+    "index": 0,
+    "count": 3
+   },
+   "translations": {
+    "hi": "प्रस्तावक: रमेश कुलकर्णी"
+   }
+  },
+  {
+   "id": "L6",
+   "page": 1,
+   "text": "Age of life assured: 58 years",
+   "box": [
+    0.09479628882613957,
+    0.18985176738882553,
+    0.9035901573215006,
+    0.2728050171037628
+   ],
+   "row": {
+    "index": 1,
+    "count": 3
+   },
+   "translations": {
+    "hi": "बीमित व्यक्ति की आयु: 58 वर्ष"
+   }
+  },
+  {
+   "id": "L7",
+   "page": 1,
+   "text": "Sold through: Bank branch (corporate agent)",
+   "box": [
+    0.09479628882613957,
+    0.18985176738882553,
+    0.9035901573215006,
+    0.2728050171037628
+   ],
+   "row": {
+    "index": 2,
+    "count": 3
+   },
+   "translations": {
+    "hi": "बिक्री का माध्यम: बैंक शाखा (कॉर्पोरेट एजेंट)"
+   }
+  },
+  {
+   "id": "L8",
+   "page": 1,
+   "text": "2. Plan summary",
+   "box": [
+    0.09237595804759983,
+    0.29618015963511973,
+    0.2509076240419524,
+    0.3121436716077537
+   ],
+   "heading": true
+  },
+  {
+   "id": "L9",
+   "page": 1,
+   "text": "Particulars: Value",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 0,
+    "count": 7
+   },
+   "translations": {
+    "hi": "विवरण: मूल्य"
+   }
+  },
+  {
+   "id": "L10",
+   "page": 1,
+   "text": "Annualised premium: Rs. 1,00,000",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 1,
+    "count": 7
+   },
+   "translations": {
+    "hi": "वार्षिक प्रीमियम: रु. 1,00,000"
+   }
+  },
+  {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 2,
+    "count": 7
+   },
+   "translations": {
+    "hi": "प्रीमियम भुगतान का तरीका: वार्षिक"
+   }
+  },
+  {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 3,
+    "count": 7
+   },
+   "translations": {
+    "hi": "प्रीमियम भुगतान की अवधि: 10 वर्ष"
+   }
+  },
+  {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 4,
+    "count": 7
+   },
+   "translations": {
+    "hi": "पॉलिसी की अवधि: 20 वर्ष"
+   }
+  },
+  {
+   "id": "L14",
+   "page": 1,
+   "text": "Sum assured on death: Rs. 11,00,000",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 5,
+    "count": 7
+   },
+   "translations": {
+    "hi": "मृत्यु पर सुनिश्चित राशि: Rs. 11,00,000"
+   }
+  },
+  {
+   "id": "L15",
+   "page": 1,
+   "text": "Total premiums payable over the premium payment term: Rs. 10,00,000",
+   "box": [
+    0.09479628882613957,
+    0.32069555302166475,
+    0.9035901573215006,
+    0.507411630558723
+   ],
+   "row": {
+    "index": 6,
+    "count": 7
+   },
+   "translations": {
+    "hi": "प्रीमियम भुगतान अवधि के दौरान देय कुल प्रीमियम: Rs. 10,00,000"
+   }
+  },
+  {
+   "id": "L16",
+   "page": 1,
+   "text": "Applicable taxes are payable in addition to the premium.",
+   "box": [
+    0.09318273497377975,
+    0.5176738882554162,
+    0.49858814037918514,
+    0.5342075256556442
+   ],
+   "translations": {
+    "hi": "प्रीमियम के अलावा लागू टैक्स भी देने होंगे।"
+   }
+  },
+  {
+   "id": "L17",
+   "page": 2,
+   "text": "3. Maturity benefit at the end of 20 years",
+   "box": [
+    0.09237595804759983,
+    0.08238312428734322,
+    0.4647035094796289,
+    0.09948688711516533
+   ],
+   "heading": true
+  },
+  {
+   "id": "L18",
+   "page": 2,
+   "text": "Benefit: Amount",
+   "box": [
+    0.09479628882613957,
+    0.10632839224629419,
+    0.9035901573215006,
+    0.21465222348916763
+   ],
+   "row": {
+    "index": 0,
+    "count": 4
+   },
+   "heading": true
+  },
+  {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "box": [
+    0.09479628882613957,
+    0.10632839224629419,
+    0.9035901573215006,
+    0.21465222348916763
+   ],
+   "row": {
+    "index": 1,
+    "count": 4
+   },
+   "translations": {
+    "hi": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000"
+   }
+  },
+  {
+   "id": "L20",
+   "page": 2,
+   "text": "Illustrated maturity benefit at 4% a year (not guaranteed): Rs. 13,20,000",
+   "box": [
+    0.09479628882613957,
+    0.10632839224629419,
+    0.9035901573215006,
+    0.21465222348916763
+   ],
+   "row": {
+    "index": 2,
+    "count": 4
+   },
+   "translations": {
+    "hi": "4% प्रति वर्ष पर दर्शाया गया मैच्योरिटी लाभ (गारंटीकृत नहीं है): Rs. 13,20,000"
+   }
+  },
+  {
+   "id": "L21",
+   "page": 2,
+   "text": "Illustrated maturity benefit at 8% a year (not guaranteed): Rs. 19,60,000",
+   "box": [
+    0.09479628882613957,
+    0.10632839224629419,
+    0.9035901573215006,
+    0.21465222348916763
+   ],
+   "row": {
+    "index": 3,
+    "count": 4
+   },
+   "translations": {
+    "hi": "8% प्रति वर्ष पर दर्शाया गया मैच्योरिटी लाभ (गारंटीकृत नहीं है): Rs. 19,60,000"
+   }
+  },
+  {
+   "id": "L22",
+   "page": 2,
+   "text": "The 4% and 8% rates are assumed rates of return used only for illustration. They are not guaranteed and are not the upper or lower limits of what you may receive.",
+   "box": [
+    0.09156918112141993,
+    0.22548460661345496,
+    0.8842275110931828,
+    0.2611174458380844
+   ],
+   "translations": {
+    "hi": "4% और 8% की दरें केवल समझाने के लिए मानी गई रिटर्न दरें हैं। ये गारंटीकृत नहीं हैं और न ही ये इस बात की ऊपरी या निचली सीमा हैं कि आपको कितना मिलेगा।"
+   }
+  },
+  {
+   "id": "L23",
+   "page": 2,
+   "text": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "box": [
+    0.09076240419524001,
+    0.2688141391106043,
+    0.745865268253328,
+    0.2859179019384265
+   ],
+   "translations": {
+    "hi": "बोनस भाग लेने वाले फंड के भविष्य के प्रदर्शन पर निर्भर करते हैं और इनकी कोई गारंटी नहीं है।"
+   }
+  },
+  {
+   "id": "L24",
+   "page": 2,
+   "text": "4. If you stop paying or want to leave early",
+   "box": [
+    0.09116579265832997,
+    0.3081527936145952,
+    0.4800322710770472,
+    0.32525655644241735
+   ],
+   "heading": true
+  },
+  {
+   "id": "L25",
+   "page": 2,
+   "text": "Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums.",
+   "box": [
+    0.09076240419524001,
+    0.3363740022805017,
+    0.8842275110931828,
+    0.37115165336374
+   ],
+   "translations": {
+    "hi": "पूरी प्रीमियम भुगतान अवधि के लिए हर साल प्रीमियम का भुगतान करना अनिवार्य है। वार्षिक प्रीमियम के लिए 30 दिनों की मोहलत (ग्रेस पीरियड) दी जाती है।"
+   }
+  },
+  {
+   "id": "L26",
+   "page": 2,
+   "text": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "box": [
+    0.09116579265832997,
+    0.3782782212086659,
+    0.8293666801129488,
+    0.39538198403648805
+   ],
+   "translations": {
+    "hi": "यदि पहले 2 पूरे वर्षों का प्रीमियम नहीं दिया जाता है, तो पॉलिसी लैप्स हो जाएगी और कोई सरेंडर वैल्यू नहीं दी जाएगी।"
+   }
+  },
+  {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "box": [
+    0.09197256958450989,
+    0.403363740022805,
+    0.8705123033481242,
+    0.43842645381984036
+   ],
+   "translations": {
+    "hi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।"
+   }
+  },
+  {
+   "id": "L28",
+   "page": 2,
+   "text": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "box": [
+    0.09116579265832997,
+    0.44726339794754844,
+    0.9052037111738604,
+    0.4809007981755986
+   ],
+   "translations": {
+    "hi": "एक बार जब पॉलिसी की सरेंडर वैल्यू बन जाती है, तो सरेंडर वैल्यू के 80% तक का लोन लिया जा सकता है। लोन पर ब्याज लगाया जाता है।"
+   }
+  },
+  {
+   "id": "L29",
+   "page": 3,
+   "text": "5. Death benefit",
+   "box": [
+    0.09237595804759983,
+    0.08266818700114024,
+    0.2400161355385236,
+    0.09863169897377423
+   ],
+   "heading": true
+  },
+  {
+   "id": "L30",
+   "page": 3,
+   "text": "If the life assured dies during the policy term while the policy is in force, the nominee receives the sum assured on death plus any bonuses already declared.",
+   "box": [
+    0.09076240419524001,
+    0.11060433295324971,
+    0.9052037111738604,
+    0.14538198403648803
+   ],
+   "translations": {
+    "hi": "अगर पॉलिसी के दौरान, जब पॉलिसी लागू हो, बीमित व्यक्ति की मृत्यु हो जाती है, तो नॉमिनी को मृत्यु पर मिलने वाली राशि (सम एश्योर्ड) और पहले से घोषित कोई भी बोनस मिलता है।"
+   }
+  },
+  {
+   "id": "L31",
+   "page": 3,
+   "text": "If death is due to suicide within 12 months from the start of risk, only 80% of the premiums paid is refunded.",
+   "box": [
+    0.09076240419524001,
+    0.15450399087799316,
+    0.8680919725695845,
+    0.17046750285062715
+   ],
+   "translations": {
+    "hi": "अगर जोखिम शुरू होने के 12 महीनों के भीतर आत्महत्या के कारण मृत्यु होती है, तो केवल चुकाए गए प्रीमियम का 80% ही वापस किया जाता है।"
+   }
+  },
+  {
+   "id": "L32",
+   "page": 3,
+   "text": "6. Important notes",
+   "box": [
+    0.09237595804759983,
+    0.19384264538198404,
+    0.2654296087131908,
+    0.21009122006841505
+   ],
+   "heading": true
+  },
+  {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "box": [
+    0.09116579265832997,
+    0.22120866590649943,
+    0.6744655102864058,
+    0.23688711516533636
+   ],
+   "translations": {
+    "hi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।"
+   }
+  },
+  {
+   "id": "L34",
+   "page": 3,
+   "text": "The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk.",
+   "box": [
+    0.09237595804759983,
+    0.2451539338654504,
+    0.8350141185962081,
+    0.26083238312428736
+   ],
+   "translations": {
+    "hi": "बैंक केवल एक कॉर्पोरेट एजेंट के रूप में काम करता है। बैंक लाभ की गारंटी नहीं देता है और न ही जोखिम को अंडरराइट करता है।"
+   }
+  },
+  {
+   "id": "L35",
+   "page": 3,
+   "text": "Buying this policy is voluntary. It is not linked to any other service or loan from the bank.",
+   "box": [
+    0.09197256958450989,
+    0.2708095781071836,
+    0.7321500605082695,
+    0.2862029646522235
+   ],
+   "translations": {
+    "hi": "इस पॉलिसी को खरीदना आपकी इच्छा पर निर्भर है। यह बैंक की किसी अन्य सेवा या लोन से नहीं जुड़ी है।"
+   }
+  },
+  {
+   "id": "L36",
+   "page": 3,
+   "text": "Free look period: you may return the policy within 30 days of receiving the policy document if you disagree with its terms. Stamp duty and proportionate risk premium will be deducted.",
+   "box": [
+    0.09116579265832997,
+    0.2950399087799316,
+    0.8979427188382412,
+    0.3295324971493729
+   ],
+   "translations": {
+    "hi": "फ्री लुक पीरियड: अगर आप इसकी शर्तों से सहमत नहीं हैं, तो पॉलिसी दस्तावेज़ मिलने के 30 दिनों के भीतर पॉलिसी वापस की जा सकती है। स्टाम्प ड्यूटी और आनुपातिक जोखिम प्रीमियम काट लिया जाएगा।"
+   }
+  },
+  {
+   "id": "L37",
+   "page": 3,
+   "text": "Tax benefits depend on the tax laws in force and may change.",
+   "box": [
+    0.09156918112141993,
+    0.3377993158494869,
+    0.5324727712787414,
+    0.35347776510832385
+   ],
+   "translations": {
+    "hi": "टैक्स लाभ लागू टैक्स कानूनों पर निर्भर करते हैं और बदल सकते हैं।"
+   }
+  },
+  {
+   "id": "L38",
+   "page": 3,
+   "text": "SAMPLE DOCUMENT. This company, plan and customer are fictional. Created for the Likha Hai? demo.",
+   "box": [
+    0.09116579265832997,
+    0.3614595210946408,
+    0.709156918112142,
+    0.37542759407069554
+   ],
+   "translations": {
+    "hi": "सैंपल डॉक्यूमेंट। यह कंपनी, योजना और ग्राहक काल्पनिक हैं। Likha Hai? डेमो के लिए बनाया गया।"
+   }
+  }
+ ],
+ "facts": {
+  "numbers": [
+   {
+    "field": "premium",
+    "value": 100000,
+    "line": "L10"
+   },
+   {
+    "field": "payment_years",
+    "value": 10,
+    "line": "L12"
+   },
+   {
+    "field": "policy_years",
+    "value": 20,
+    "line": "L13"
+   },
+   {
+    "field": "total_premium",
+    "value": 1000000,
+    "line": "L15"
+   },
+   {
+    "field": "sum_assured",
+    "value": 1100000,
+    "line": "L14"
+   },
+   {
+    "field": "guaranteed_maturity",
+    "value": 1050000,
+    "line": "L19"
+   },
+   {
+    "field": "illustrated_maturity",
+    "value": 1320000,
+    "line": "L20"
+   },
+   {
+    "field": "illustrated_maturity",
+    "value": 1960000,
+    "line": "L21"
+   },
+   {
+    "field": "free_look_days",
+    "value": 30,
+    "line": "L36"
+   }
+  ],
+  "frequency": {
+   "value": "yearly",
+   "line": "L11"
+  }
+ }
+}

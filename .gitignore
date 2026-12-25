@@ -225,3 +225,5 @@ __marimo__/
 # Node
 node_modules/
 .next/
+answer.mp3
+evals/audio/

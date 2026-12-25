@@ -4,7 +4,7 @@
 
 Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), Save More Money track.
 
-> **Status: day 1.** Working today: turning a spoken promise into text with Saaras. The rest of the app described below is still being built.
+> **Status: day 1.** The engine works from the command line: it hears a promise, checks it against a sample policy, shows the line and speaks the answer. The app itself is next.
 
 ## The problem
 
@@ -20,40 +20,74 @@ A seller says *"Bas ek baar paisa dena hai"*: you only pay once. The policy, in 
 |---|---|
 | 🟢 The paper agrees | The promise is written there |
 | 🔴 The paper says otherwise | The paper contradicts it, and here is the line |
-| 🟡 True, but... | It comes with a condition |
+| 🟡 There's a catch | It leaves out a condition, or isn't guaranteed |
 | ⚪ Not written here | Ask for it in writing |
 
 The rule behind it: **no exact quote from the paper, no verdict.**
 
-## Planned use of Sarvam
+## How it works
 
-| Product | Job |
+| Step | Sarvam product | Job |
+|---|---|---|
+| Once per paper | Document AI | Reads every line and where it sits on the page |
+| | Sarvam 105B | Finds the key facts and translates each line |
+| Every promise | Saaras v4 | Turns speech into text, including mixed Hindi and English |
+| | Sarvam 105B | Turns the promise into one clear claim |
+| | Sarvam Prism | Says how the paper relates to the claim, and which line decides it |
+| | Bulbul v4 Flash | Speaks the answer |
+
+Rules that protect people from a wrong answer:
+
+- **Quotes come from the paper, never from a model.** The model only names a line.
+- **Plain code compares the numbers.** A fact is dropped if its number isn't printed on its line.
+- **Red needs Prism to be at least 90% sure.** If the code and Prism disagree, the answer is "I can't confirm this".
+- **Translations must keep every number**, or they aren't used.
+
+These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
+
+## Results so far
+
+30 spoken promises that were written and set aside before the rules were built, checked on 25 December 2026:
+
+| Measure | First run |
 |---|---|
-| Document AI | Reads the policy and where each line sits on the page |
-| Saaras | Understands the spoken promise, including mixed Hindi and English |
-| Sarvam 105B | Turns the promise into one clear claim and finds the relevant lines |
-| Sarvam Prism | Decides whether a line supports or contradicts the claim |
-| Bulbul | Speaks the answer |
+| False promises caught | 9 of 10 |
+| Red answers that should not have been red | 0 of 20 |
+| Green answers that should not have been green | 0 |
+| All answers correct | 27 of 30 |
+| Time until the answer starts playing | 1.9 s median, 3.4 s worst |
 
-## Try what works today
+All three misses said "I can't confirm this". Every answer is in [`evals/results/test-first-run.json`](evals/results/test-first-run.json).
 
-You need Node.js 22.9 or later and a [Sarvam API key](https://indus.sarvam.ai/key-management).
+**Limits of this test:** the voices are computer-generated and clean, both policies are fictional samples made for this project, and 30 promises is a small set. Real voices, noisy rooms and real policies still need testing. A borderline promise can get a different answer on another run.
+
+## Try it
+
+You need Node.js 22.18 or later and a [Sarvam API key](https://indus.sarvam.ai/key-management).
 
 ```bash
 npm install
 cp .env.example .env    # then add your key to .env
-npm run hear -- samples/audio/pay-once-hi.wav
+npm run check -- suraksha-bachat samples/audio/pay-once-hi.wav
 ```
 
-This sends the clip to Saaras and prints what it heard. Use your own recording of up to 30 seconds by changing the file name.
-
-To make a new test clip with Bulbul:
+You can also type a promise:
 
 ```bash
-npm run say -- "बस एक बार पैसा देना है।" my-clip.wav hi-IN
+npm run check -- ek-nivesh "You can take the money out after one year"
 ```
 
-The clips in `samples/audio` are computer-generated voices, not real sellers.
+The spoken answer is saved as `answer.mp3`.
+
+| Command | What it does |
+|---|---|
+| `npm test` | Tests the rules. No key needed |
+| `npm run eval -- test` | Runs the 30 promises as audio |
+| `npm run prepare-paper -- file.pdf` | Reads a new policy |
+| `npm run hear -- clip.wav` | Only turns a clip into text |
+| `npm run say -- "text" out.wav` | Makes a test clip |
+
+The two sample policies are `suraksha-bachat` (paid every year for 10 years) and `ek-nivesh` (really paid only once). The companies, plans and customers are fictional.
 
 ## Good to know
 

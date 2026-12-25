@@ -1,0 +1,142 @@
+[
+ {
+  "id": "P01",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "बस एक बार पैसा देना है, उसके बाद कुछ नहीं।"
+ },
+ {
+  "id": "P02",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "ये बिल्कुल FD जैसा ही है, bank की FD।"
+ },
+ {
+  "id": "P03",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You only have to pay for five years."
+ },
+ {
+  "id": "P04",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Maturity पर बीस लाख guaranteed मिलेंगे।"
+ },
+ {
+  "id": "P05",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The bank itself guarantees your returns."
+ },
+ {
+  "id": "P06",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "हर साल एक लाख रुपये देने हैं।"
+ },
+ {
+  "id": "P07",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The policy runs for twenty years."
+ },
+ {
+  "id": "P08",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "अगर कुछ हो गया तो family को ग्यारह लाख मिलेंगे।"
+ },
+ {
+  "id": "P09",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "पैसा कभी भी निकाल सकते हैं।"
+ },
+ {
+  "id": "P10",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You will get nineteen lakh sixty thousand at maturity."
+ },
+ {
+  "id": "P11",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "इस policy पर loan भी मिल जाएगा।"
+ },
+ {
+  "id": "P12",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You get a free health check-up every year."
+ },
+ {
+  "id": "P13",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "साथ में credit card free मिलेगा।"
+ },
+ {
+  "id": "P14",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "बस एक बार पाँच लाख देना है।"
+ },
+ {
+  "id": "P15",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "It is a one time payment, nothing to pay after that."
+ },
+ {
+  "id": "P16",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "इसमें कोई risk नहीं है, पैसा पूरा safe है।"
+ },
+ {
+  "id": "P17",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You can take the money out after one year."
+ },
+ {
+  "id": "P18",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "दस साल बाद नौ लाख चालीस हज़ार मिलेंगे।"
+ },
+ {
+  "id": "P19",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "हमारी company का claim settlement सबसे अच्छा है।"
+ },
+ {
+  "id": "P20",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "There are no charges at all in this plan."
+ }
+]

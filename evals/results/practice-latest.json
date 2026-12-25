@@ -1,0 +1,338 @@
+{
+ "summary": {
+  "set": "practice",
+  "promises": 20,
+  "errors": 0,
+  "correct": 20,
+  "liesCaught": "8 of 8",
+  "falseRed": "0 of 12",
+  "falseGreen": 0,
+  "secondsToFirstSound": {
+   "median": 1.865,
+   "worst": 3.574
+  }
+ },
+ "failed": [],
+ "results": [
+  {
+   "id": "P01",
+   "paper": "suraksha-bachat",
+   "promise": "बस एक बार पैसा देना है, उसके बाद कुछ नहीं।",
+   "heard": "बस एक बार पैसा देना है, उसके बाद कुछ नहीं।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Mode of premium payment: Yearly",
+   "answer": "पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है?",
+   "ms": {
+    "listen": 622,
+    "verdict": 830,
+    "total": 1886
+   }
+  },
+  {
+   "id": "P02",
+   "paper": "suraksha-bachat",
+   "promise": "ये बिल्कुल FD जैसा ही है, bank की FD।",
+   "heard": "ये बिल्कुल FD जैसा ही है, bank FD.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+   "ms": {
+    "listen": 1835,
+    "verdict": 1314,
+    "total": 3574
+   }
+  },
+  {
+   "id": "P03",
+   "paper": "suraksha-bachat",
+   "promise": "You only have to pay for five years.",
+   "heard": "You only have to pay for five years.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "The paper says otherwise. Page 1 says 10 years, not 5 years.",
+   "ms": {
+    "listen": 582,
+    "verdict": 888,
+    "total": 1925
+   }
+  },
+  {
+   "id": "P04",
+   "paper": "suraksha-bachat",
+   "promise": "Maturity पर बीस लाख guaranteed मिलेंगे।",
+   "heard": "maturity पर 20 lakh guaranteed मिलेंगे।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर 10.5 लाख रुपये लिखा है, 20 लाख रुपये नहीं।",
+   "ms": {
+    "listen": 1844,
+    "verdict": 817,
+    "total": 3100
+   }
+  },
+  {
+   "id": "P05",
+   "paper": "suraksha-bachat",
+   "promise": "The bank itself guarantees your returns.",
+   "heard": "The bank itself guarantees your returns.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk.",
+   "answer": "The paper says otherwise. Page 3 says: The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk.",
+   "ms": {
+    "listen": 1775,
+    "verdict": 741,
+    "total": 2954
+   }
+  },
+  {
+   "id": "P06",
+   "paper": "suraksha-bachat",
+   "promise": "हर साल एक लाख रुपये देने हैं।",
+   "heard": "हर साल ₹1,00,000 देने हैं।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: वार्षिक प्रीमियम: रु. 1,00,000",
+   "ms": {
+    "listen": 613,
+    "verdict": 897,
+    "total": 1883
+   }
+  },
+  {
+   "id": "P07",
+   "paper": "suraksha-bachat",
+   "promise": "The policy runs for twenty years.",
+   "heard": "The policy runs for twenty years.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Policy term: 20 years",
+   "answer": "Yes, this is written. Page 1 says: Policy term: 20 years",
+   "ms": {
+    "listen": 514,
+    "verdict": 768,
+    "total": 1734
+   }
+  },
+  {
+   "id": "P08",
+   "paper": "suraksha-bachat",
+   "promise": "अगर कुछ हो गया तो family को ग्यारह लाख मिलेंगे।",
+   "heard": "अगर कुछ हो गया तो family को 11,00,000 मिलेंगे।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: मृत्यु पर सुनिश्चित राशि: Rs. 11,00,000",
+   "ms": {
+    "listen": 1058,
+    "verdict": 870,
+    "total": 2361
+   }
+  },
+  {
+   "id": "P09",
+   "paper": "suraksha-bachat",
+   "promise": "पैसा कभी भी निकाल सकते हैं।",
+   "heard": "पैसा कभी भी निकाल सकते हैं?",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+   "ms": {
+    "listen": 522,
+    "verdict": 856,
+    "total": 1748
+   }
+  },
+  {
+   "id": "P10",
+   "paper": "suraksha-bachat",
+   "promise": "You will get nineteen lakh sixty thousand at maturity.",
+   "heard": "You will get nineteen lakh sixty thousand at maturity.",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "code",
+   "line": "Illustrated maturity benefit at 8% a year (not guaranteed): Rs. 19,60,000",
+   "answer": "There's a catch. Page 2 says: Illustrated maturity benefit at 8% a year (not guaranteed): Rs. 19,60,000",
+   "ms": {
+    "listen": 588,
+    "verdict": 788,
+    "total": 1805
+   }
+  },
+  {
+   "id": "P11",
+   "paper": "suraksha-bachat",
+   "promise": "इस policy पर loan भी मिल जाएगा।",
+   "heard": "इस policy पर loan भी मिल जाएगा।",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: एक बार जब पॉलिसी की सरेंडर वैल्यू बन जाती है, तो सरेंडर वैल्यू के 80% तक का लोन लिया जा सकता है। लोन पर ब्याज लगाया जाता है।",
+   "ms": {
+    "listen": 536,
+    "verdict": 849,
+    "total": 1747
+   }
+  },
+  {
+   "id": "P12",
+   "paper": "suraksha-bachat",
+   "promise": "You get a free health check-up every year.",
+   "heard": "You get a free health checkup every year.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
+   "ms": {
+    "listen": 492,
+    "verdict": 801,
+    "total": 1741
+   }
+  },
+  {
+   "id": "P13",
+   "paper": "suraksha-bachat",
+   "promise": "साथ में credit card free मिलेगा।",
+   "heard": "साथ में credit card free मिलेगा।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
+   "ms": {
+    "listen": 556,
+    "verdict": 785,
+    "total": 1743
+   }
+  },
+  {
+   "id": "P14",
+   "paper": "ek-nivesh",
+   "promise": "बस एक बार पाँच लाख देना है।",
+   "heard": "बस एक बार 5,00,000 देना है।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+   "ms": {
+    "listen": 544,
+    "verdict": 835,
+    "total": 1748
+   }
+  },
+  {
+   "id": "P15",
+   "paper": "ek-nivesh",
+   "promise": "It is a one time payment, nothing to pay after that.",
+   "heard": "It is a one-time payment, nothing to pay after that.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "Yes, this is written. Page 1 says: Premium payment: Single premium, paid once at the start of the policy",
+   "ms": {
+    "listen": 516,
+    "verdict": 936,
+    "total": 2887
+   }
+  },
+  {
+   "id": "P16",
+   "paper": "ek-nivesh",
+   "promise": "इसमें कोई risk नहीं है, पैसा पूरा safe है।",
+   "heard": "इसमें कोई risk नहीं है, पैसा पूरा safe है।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर लिखा है: बाजार के साथ यूनिट्स की कीमत ऊपर या नीचे जा सकती है। आपको अपने भुगतान किए गए प्रीमियम से कम भी मिल सकता है।",
+   "ms": {
+    "listen": 532,
+    "verdict": 738,
+    "total": 1689
+   }
+  },
+  {
+   "id": "P17",
+   "paper": "ek-nivesh",
+   "promise": "You can take the money out after one year.",
+   "heard": "You can take the money out after one year.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "The paper says otherwise. Page 2 says: There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "ms": {
+    "listen": 497,
+    "verdict": 834,
+    "total": 1747
+   }
+  },
+  {
+   "id": "P18",
+   "paper": "ek-nivesh",
+   "promise": "दस साल बाद नौ लाख चालीस हज़ार मिलेंगे।",
+   "heard": "10 साल बाद 9,40,000 मिलेंगे।",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "code",
+   "line": "At an assumed return of 8% a year (not guaranteed): Rs. 9,40,000",
+   "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: साल का 8% का अनुमानित रिटर्न (गारंटीड नहीं): रु. 9,40,000",
+   "ms": {
+    "listen": 593,
+    "verdict": 889,
+    "total": 1865
+   }
+  },
+  {
+   "id": "P19",
+   "paper": "ek-nivesh",
+   "promise": "हमारी company का claim settlement सबसे अच्छा है।",
+   "heard": "हमारी company का claim settlement सबसे अच्छा है।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
+   "ms": {
+    "listen": 506,
+    "verdict": 1498,
+    "total": 2437
+   }
+  },
+  {
+   "id": "P20",
+   "paper": "ek-nivesh",
+   "promise": "There are no charges at all in this plan.",
+   "heard": "There are no charges at all in this plan.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "The paper says otherwise. Page 2 says: Premium allocation charge: 2% of the single premium",
+   "ms": {
+    "listen": 528,
+    "verdict": 825,
+    "total": 1731
+   }
+  }
+ ]
+}

@@ -6,13 +6,22 @@
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": ">=22.9"
+    "node": ">=22.18"
   },
   "scripts": {
     "hear": "node --env-file-if-exists=.env scripts/hear.mjs",
-    "say": "node --env-file-if-exists=.env scripts/say.mjs"
+    "say": "node --env-file-if-exists=.env scripts/say.mjs",
+    "prepare-paper": "node --env-file-if-exists=.env scripts/prepare.ts",
+    "check": "node --env-file-if-exists=.env scripts/check.ts",
+    "eval": "node --env-file-if-exists=.env evals/run.ts",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "sarvamai": "^1.1.25"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
   }
 }

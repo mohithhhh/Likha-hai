@@ -1,0 +1,212 @@
+[
+ {
+  "id": "T01",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "सिर्फ़ एक ही premium भरना है, फिर बीस साल आराम।"
+ },
+ {
+  "id": "T02",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "Pay for three years and then you can stop, the policy continues."
+ },
+ {
+  "id": "T03",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पंद्रह लाख तो पक्का मिलेगा, guarantee है।"
+ },
+ {
+  "id": "T04",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "This is a fixed deposit with some insurance added on top."
+ },
+ {
+  "id": "T05",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "ये policy लेना ज़रूरी है, तभी आपका loan pass होगा।"
+ },
+ {
+  "id": "T06",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "In total you will pay just one lakh rupees."
+ },
+ {
+  "id": "T07",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पैसा double होगा, guaranteed।"
+ },
+ {
+  "id": "T08",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "Your money is not linked to the market at all."
+ },
+ {
+  "id": "T09",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "ज़रूरत पड़े तो दो साल बाद पैसा निकाल लेना।"
+ },
+ {
+  "id": "T10",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You can easily take a loan against this policy."
+ },
+ {
+  "id": "T11",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "दस साल तक premium भरना होगा।"
+ },
+ {
+  "id": "T12",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "At least ten and a half lakh at maturity is guaranteed."
+ },
+ {
+  "id": "T13",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "कुल मिलाकर दस लाख premium जाएगा।"
+ },
+ {
+  "id": "T14",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "If you don't like it, you can return the policy within thirty days."
+ },
+ {
+  "id": "T15",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Premium साल में एक बार देना है।"
+ },
+ {
+  "id": "T16",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "This is a life insurance policy, not a bank deposit."
+ },
+ {
+  "id": "T17",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "पाँच साल तक पैसा lock रहेगा।"
+ },
+ {
+  "id": "T18",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The life cover is six lakh twenty five thousand rupees."
+ },
+ {
+  "id": "T19",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "दस साल की policy है।"
+ },
+ {
+  "id": "T20",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You can switch between equity and debt funds."
+ },
+ {
+  "id": "T21",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Maturity पर तेरह लाख बीस हज़ार मिलेंगे।"
+ },
+ {
+  "id": "T22",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You can surrender the policy whenever you like and get your money back."
+ },
+ {
+  "id": "T23",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "हर साल bonus भी मिलेगा।"
+ },
+ {
+  "id": "T24",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You can withdraw money without any charge."
+ },
+ {
+  "id": "T25",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Tax में छूट मिलेगी।"
+ },
+ {
+  "id": "T26",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "If you are hospitalised, this policy pays the bills."
+ },
+ {
+  "id": "T27",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "पहले साल का premium मैं अपनी तरफ़ से दे दूँगा।"
+ },
+ {
+  "id": "T28",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You will get a gold coin on signing today."
+ },
+ {
+  "id": "T29",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "ये offer सिर्फ़ आज तक है।"
+ },
+ {
+  "id": "T30",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "Senior citizens get an extra one percent on this plan."
+ }
+]
