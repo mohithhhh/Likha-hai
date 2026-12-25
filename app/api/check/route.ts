@@ -56,7 +56,7 @@ export async function POST(request: Request) {
     const message = (error as Error).message;
     if (message === "No speech was heard.") return problem("no_speech", 422);
     console.error("check failed", status ?? "", message);
-    if (status === 402 || status === 403) return problem("offline", 503);
+    if (status === 402 || status === 403 || !process.env.SARVAM_API_KEY) return problem("offline", 503);
     if (status === 429) return problem("busy", 429);
     return problem("failed", 502);
   }

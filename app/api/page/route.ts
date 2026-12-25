@@ -25,7 +25,7 @@ export async function POST(request: Request) {
     const status = (error as { statusCode?: number }).statusCode;
     // Only the kind of error is logged, never anything from the paper.
     console.error("page failed", status ?? (error as Error).name);
-    if (status === 402 || status === 403) return problem("offline", 503);
+    if (status === 402 || status === 403 || !process.env.SARVAM_API_KEY) return problem("offline", 503);
     if (status === 429) return problem("busy", 429);
     return problem("unreadable", 502);
   }
