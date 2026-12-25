@@ -1,0 +1,308 @@
+{
+ "en-gift-en": {
+  "said": "You get a free health check-up.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-en.mp3"
+ },
+ "en-gift-hi": {
+  "said": "You get a free health check-up.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-hi.mp3"
+ },
+ "en-once-en": {
+  "said": "बस एक बार पैसा देना है।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "Yes, this is written. Page 1 says: Premium payment: Single premium, paid once at the start of the policy",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+   "area": [
+    0.09519967728922953,
+    0.2702394526795895,
+    0.9035901573215006,
+    0.2974154313949069
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-en.mp3"
+ },
+ "en-once-hi": {
+  "said": "बस एक बार पैसा देना है।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+   "area": [
+    0.09519967728922953,
+    0.2702394526795895,
+    0.9035901573215006,
+    0.2974154313949069
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-hi.mp3"
+ },
+ "en-risk-en": {
+  "said": "इसमें कोई risk नहीं है।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "The paper says otherwise. Page 1 says: IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
+   "area": [
+    0.09197256958450989,
+    0.40250855188141393,
+    0.8592174263816055,
+    0.4361459521094641
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-en.mp3"
+ },
+ "en-risk-hi": {
+  "said": "इसमें कोई risk नहीं है।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर लिखा है: इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
+   "area": [
+    0.09197256958450989,
+    0.40250855188141393,
+    0.8592174263816055,
+    0.4361459521094641
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-hi.mp3"
+ },
+ "en-year-en": {
+  "said": "You can take the money out after one year.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "The paper says otherwise. Page 2 says: There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+   "area": [
+    0.09116579265832997,
+    0.3959521094640821,
+    0.8834207341670028,
+    0.43101482326111745
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-en.mp3"
+ },
+ "en-year-hi": {
+  "said": "You can take the money out after one year.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+   "area": [
+    0.09116579265832997,
+    0.3959521094640821,
+    0.8834207341670028,
+    0.43101482326111745
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-hi.mp3"
+ },
+ "sb-anytime-en": {
+  "said": "पैसा कभी भी निकाल सकते हैं।",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "There's a catch. Page 2 says: After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+   "area": [
+    0.09197256958450989,
+    0.403363740022805,
+    0.8705123033481242,
+    0.43842645381984036
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-en.mp3"
+ },
+ "sb-anytime-hi": {
+  "said": "पैसा कभी भी निकाल सकते हैं।",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+   "area": [
+    0.09197256958450989,
+    0.403363740022805,
+    0.8705123033481242,
+    0.43842645381984036
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-hi.mp3"
+ },
+ "sb-fd-en": {
+  "said": "It's just like a fixed deposit.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "The paper says otherwise. Page 3 says: This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+   "area": [
+    0.09116579265832997,
+    0.22120866590649943,
+    0.6744655102864058,
+    0.23688711516533636
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-en.mp3"
+ },
+ "sb-fd-hi": {
+  "said": "It's just like a fixed deposit.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+   "area": [
+    0.09116579265832997,
+    0.22120866590649943,
+    0.6744655102864058,
+    0.23688711516533636
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-hi.mp3"
+ },
+ "sb-once-en": {
+  "said": "बस एक बार पैसा देना है।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "Page 1 says you pay every year, for 10 years. Where is \"only once\" written?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
+   "area": [
+    0.09479628882613957,
+    0.37404300374653854,
+    0.9035901573215006,
+    0.4007167291089754
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "Total premiums over the full term"
+  },
+  "audio": "/saved/sb-once-en.mp3"
+ },
+ "sb-once-hi": {
+  "said": "बस एक बार पैसा देना है।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
+   "area": [
+    0.09479628882613957,
+    0.37404300374653854,
+    0.9035901573215006,
+    0.4007167291089754
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "Total premiums over the full term"
+  },
+  "audio": "/saved/sb-once-hi.mp3"
+ },
+ "sb-years-en": {
+  "said": "You pay for ten years.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "Yes, this is written. Page 1 says: Premium payment term: 10 years",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
+   "area": [
+    0.09479628882613957,
+    0.4007167291089754,
+    0.9035901573215006,
+    0.42739045447141233
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-en.mp3"
+ },
+ "sb-years-hi": {
+  "said": "You pay for ten years.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान की अवधि: 10 वर्ष",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
+   "area": [
+    0.09479628882613957,
+    0.4007167291089754,
+    0.9035901573215006,
+    0.42739045447141233
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-hi.mp3"
+ }
+}
