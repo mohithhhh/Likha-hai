@@ -35,7 +35,7 @@ export function Scorecard({ pitch, language, playing, blocked, onPlay, onStop, o
           <li key={index} className={reply?.kind ?? (failed ? "failed" : "pending")}>
             <button type="button" disabled={!reply && !failed} onClick={() => onPick(index)}>
               <span>{reply?.said ?? text}</span>
-              <b>{reply ? verdictOf(reply)[language] : failed ? ui.retryOne : "…"}</b>
+              <b>{reply ? verdictOf(reply, language) : failed ? ui.retryOne : "…"}</b>
               {reply?.stamp && (
                 <em>{ui.said} {rupeesIn(shortRupees(reply.stamp.said), language)}, {ui.written} {rupeesIn(shortRupees(reply.stamp.written), language)}</em>
               )}

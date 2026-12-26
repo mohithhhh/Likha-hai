@@ -10,7 +10,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 ![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
 
-> **Status: working and live.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in Hindi and English.
+> **Status: working and live.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in seven languages: Hindi, English, Bengali, Marathi, Telugu, Tamil and Kannada.
 
 ## The problem
 
@@ -37,7 +37,7 @@ The rule behind it: **no exact quote from the paper, no verdict.**
 |---|---|---|
 | Once per paper | Document AI | Reads every line and where it sits on the page |
 | | Sarvam 105B | Finds the key facts and translates each line |
-| Every promise | Saaras v4 | Turns speech into text, including mixed Hindi and English |
+| Every promise | Saaras v4 | Turns speech into text, including Hindi mixed with English |
 | | Sarvam 105B | Turns the promise into one clear claim |
 | | Sarvam Prism | Says how the paper relates to the claim, and which line decides it |
 | | Bulbul v4 Flash | Speaks the answer |
@@ -54,6 +54,7 @@ Rules that protect people from a wrong answer:
 - **A pitch is split using only the seller's own words.** Language model output that adds a number or invents a promise is thrown out.
 - **The message to the seller only asks.** Its wording is fixed, it quotes the policy's own line, and the app never sends it. The customer does.
 - **Translations must keep every number**, or they aren't used.
+- **The language never changes the verdict.** The paper is checked in its original English. Only the wording of the answer is different.
 
 These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
 
@@ -103,6 +104,19 @@ What the score didn't show: **four answers had the right colour but highlighted 
 
 We built the splitting using [16 earlier pitches](evals/results/pitches-latest.json), where it now finds 52 of 53 promises and answers 45 correctly. Of 190 single promises, it splits one, which does hold two claims.
 
+**Five more languages.** 12 promises in each of Bengali, Marathi, Telugu, Tamil and Kannada, spoken by computer voices the app doesn't use itself, and [set aside before the run](https://github.com/mohithhhh/Likha-hai/commit/b69a6e8):
+
+| 60 promises | [First run](evals/results/languages-first-run.json) | [Now](evals/results/languages-latest.json) |
+|---|---|---|
+| All answers correct | 56 of 60 | 56 of 60 |
+| False promises caught | 21 of 25 | 22 of 25 |
+| Wrongly red | 0 of 35 | 0 of 35 |
+| Wrongly green | 0 | 0 |
+
+"No charges are cut" is the promise it misses most: it answers "I can't confirm this" or "there's a catch" instead of red. The ten ready-made promises get the same answer, from the same line, in all seven languages.
+
+**No native speaker has checked the wording in these five languages yet.** We had every phrase and every translated policy line turned back into English by a model to look for wrong meanings, and fixed what that found.
+
 We also read three public documents from LIC and HDFC Life (32 pages) and tried 17 promises on them. None got a red answer that we judged wrong, but several got "I can't confirm this". Brochures are harder than a benefit illustration made for one customer.
 
 **Limits of these tests:** the voices and the noise are computer-made, all four policies are fictional and were made for this project, and we wrote the promises and decided the right answers ourselves. Real voices, real rooms and real customers' illustrations still need testing. A borderline promise can get a different answer on another run.
@@ -146,13 +160,21 @@ The daily total is kept in Vercel's Runtime Cache. It is a close estimate, not e
 | `npm run eval -- test` | Runs the 30 promises as audio |
 | `npm run eval -- test100` | Runs the 100 promises as audio |
 | `npm run eval -- test40` | Runs the 40 promises, and checks the highlighted line |
+| `npm run eval -- languages` | Runs 60 promises in the five newer languages |
 | `npm run eval-pitch -- pitches2` | Runs 8 whole sales pitches as audio |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
+| `npm run add-languages -- samples/policies/ek-nivesh.json` | Adds missing translations to a policy that is already read |
 | `npm run save-answers` | Refreshes the saved answers |
 | `npm run hear -- clip.wav` | Only turns a clip into text |
 | `npm run say -- "text" out.wav` | Makes a test clip |
 
 The two sample policies are `suraksha-bachat` (paid every year for 10 years) and `ek-nivesh` (really paid only once). The companies, plans and customers are fictional.
+
+## Adding a language
+
+1. Copy [`lib/lang/en.ts`](lib/lang/en.ts), translate it, and list it in [`lib/lang/index.ts`](lib/lang/index.ts) with a Bulbul voice. TypeScript points out anything missing.
+2. Add the promises to [`lib/samples.ts`](lib/samples.ts), the script name to [`lib/translate.ts`](lib/translate.ts) and the font to [`app/layout.tsx`](app/layout.tsx).
+3. Run `npm run add-languages`, `npm run save-answers` and `npm test`.
 
 ## Good to know
 

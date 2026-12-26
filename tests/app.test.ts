@@ -6,6 +6,7 @@ import { areaOf } from "../lib/reply.ts";
 import { readyMade, SAMPLES } from "../lib/samples.ts";
 import saved from "../lib/saved.json" with { type: "json" };
 import savedPitches from "../lib/saved-pitches.json" with { type: "json" };
+import { ALL_LANGUAGES, LANGUAGES, WORDS } from "../lib/lang/index.ts";
 import { askSeller } from "../lib/message.ts";
 import { dropRepeats, keepOwnWords, maybeSeveral, sumUp } from "../lib/pitch.ts";
 
@@ -95,9 +96,9 @@ test("a table row is highlighted as a slice of its table", () => {
 test("every suggested promise has a saved answer in both languages", () => {
   for (const item of SAMPLES) {
     for (const { id, text } of readyMade(item)) {
-      for (const language of ["hi", "en"]) {
+      for (const language of ALL_LANGUAGES) {
         const reply = (saved as Record<string, { said: string; audio: string }>)[`${id}-${language}`];
-        assert.equal(reply?.said, text[language as "hi" | "en"]);
+        assert.equal(reply?.said, text[language]);
         assert.equal(reply.audio, `/saved/${id}-${language}.mp3`);
       }
     }
@@ -106,7 +107,7 @@ test("every suggested promise has a saved answer in both languages", () => {
 
 test("every ready-made pitch has a saved summary that matches its answers", () => {
   for (const { pitch } of SAMPLES) {
-    for (const language of ["hi", "en"] as const) {
+    for (const language of ALL_LANGUAGES) {
       const replies = pitch.parts.map(({ id }) => (saved as unknown as Record<string, { kind: "agree"; answer: string }>)[`${id}-${language}`]);
       assert.equal((savedPitches as Record<string, { answer: string }>)[`${pitch.id}-${language}`].answer, sumUp(replies, language));
     }
@@ -125,7 +126,7 @@ test("a pitch is only split into the seller's own words", () => {
 });
 
 test("the message to the seller asks about everything the paper doesn't confirm", () => {
-  const line = { id: "L1", page: 1, text: "Mode of premium payment: Yearly", hindi: "वार्षिक", area: null };
+  const line = { id: "L1", page: 1, text: "Mode of premium payment: Yearly", translated: "वार्षिक", area: null };
   const red = { said: "You only pay once.", kind: "conflict", unsure: false, line } as const;
   const green = { said: "It runs for 20 years.", kind: "agree", unsure: false, line } as const;
   const grey = { said: "You get a gift.", kind: "not_found", unsure: false, line: null } as const;
@@ -146,4 +147,24 @@ test("a paper sent by the browser is checked before use", () => {
   const facts = { numbers: [{ field: "premium", value: 5000, line: "L1" }, { field: "premium", value: 1, line: "L1" }], frequency: null };
   assert.deepEqual(paperFrom(JSON.stringify({ lines: [line], facts }))!.facts.numbers.map((fact) => fact.value), [5000]);
   assert.equal(paperFrom("{broken"), null);
+});
+
+test("every language says everything in its own script, with the same numbers", () => {
+  const FREE = new Set(["ui.brand"]);
+  for (const language of ALL_LANGUAGES) {
+    const walk = (words: object, english: object, path: string) => {
+      for (const [key, value] of Object.entries(english)) {
+        const mine = (words as Record<string, unknown>)[key];
+        assert.equal(typeof mine, typeof value, `${language} ${path}${key}`);
+        if (typeof value === "object") walk(mine as object, value, `${path}${key}.`);
+        else {
+          const text = typeof mine === "function" ? String(mine(...(key === "amount" ? ["7", "lakh"] : [7, 9, 9, 9]))) : String(mine);
+          if (!FREE.has(path + key)) assert.match(text, LANGUAGES[language].script, `${language} ${path}${key}: ${text}`);
+          assert.doesNotMatch(text, /undefined|NaN|[^0-9\P{Nd}]/u, `${language} ${path}${key}: ${text}`);
+          if (typeof mine === "function" && !["start", "lakh", "crore"].includes(key)) assert.match(text, /[79]/, `${language} ${path}${key} lost its number: ${text}`);
+        }
+      }
+    };
+    walk(WORDS[language], WORDS.en, "");
+  }
 });

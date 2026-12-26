@@ -1,5 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/anek-devanagari/standard.css";
+import "@fontsource-variable/anek-bangla/standard.css";
+import "@fontsource-variable/anek-telugu/standard.css";
+import "@fontsource-variable/anek-tamil/standard.css";
+import "@fontsource-variable/anek-kannada/standard.css";
 import "./globals.css";
 
 export const metadata: Metadata = {

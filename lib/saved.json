@@ -1,4 +1,13 @@
 {
+ "en-gift-bn": {
+  "said": "ফ্রি হেলথ চেক-আপ পাবেন।",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-bn.mp3"
+ },
  "en-gift-en": {
   "said": "You get a free health check-up.",
   "kind": "not_found",
@@ -17,6 +26,62 @@
   "stamp": null,
   "audio": "/saved/en-gift-hi.mp3"
  },
+ "en-gift-kn": {
+  "said": "ಫ್ರೀ ಹೆಲ್ತ್ ಚೆಕಪ್ ಸಿಗುತ್ತದೆ.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "ಈ ವಿಷಯ ಈ ಪೇಪರ್‌ನಲ್ಲಿ ಎಲ್ಲೂ ಬರೆದಿಲ್ಲ. ಸಹಿ ಮಾಡುವ ಮೊದಲು ಇದನ್ನು ಬರೆದು ಕೊಡಲು ಕೇಳಿ.",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-kn.mp3"
+ },
+ "en-gift-mr": {
+  "said": "फ्री हेल्थ चेक-अप मिळेल.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "ही गोष्ट या कागदात कुठेही लिहिलेली नाही. सही करण्याआधी ती लिहून मागा.",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-mr.mp3"
+ },
+ "en-gift-ta": {
+  "said": "ஃப்ரீ ஹெல்த் செக்-அப் கிடைக்கும்.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "இந்த விஷயம் இந்தப் பேப்பரில் எங்கும் எழுதவில்லை. கையெழுத்துப் போடும் முன் இதை எழுதித் தரச் சொல்லுங்கள்.",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-ta.mp3"
+ },
+ "en-gift-te": {
+  "said": "ఫ్రీ హెల్త్ చెకప్ వస్తుంది.",
+  "kind": "not_found",
+  "unsure": false,
+  "answer": "ఈ విషయం ఈ పేపర్‌లో ఎక్కడా రాసి లేదు. సంతకం చేసే ముందు దీన్ని రాసి ఇవ్వమని అడగండి.",
+  "line": null,
+  "stamp": null,
+  "audio": "/saved/en-gift-te.mp3"
+ },
+ "en-once-bn": {
+  "said": "শুধু একবার টাকা দিতে হবে।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: প্রিমিয়াম পেমেন্ট: সিঙ্গেল প্রিমিয়াম, পলিসির শুরুতে একবার প্রদান করা হয়",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "translated": "প্রিমিয়াম পেমেন্ট: সিঙ্গেল প্রিমিয়াম, পলিসির শুরুতে একবার প্রদান করা হয়",
+   "area": [
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-bn.mp3"
+ },
  "en-once-en": {
   "said": "You only pay once.",
   "kind": "agree",
@@ -26,7 +91,7 @@
    "id": "L8",
    "page": 1,
    "text": "Premium payment: Single premium, paid once at the start of the policy",
-   "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.3531966425857101,
@@ -46,7 +111,7 @@
    "id": "L8",
    "page": 1,
    "text": "Premium payment: Single premium, paid once at the start of the policy",
-   "hindi": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
+   "translated": "प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
    "area": [
     0.06665879203086857,
     0.3531966425857101,
@@ -57,6 +122,106 @@
   "stamp": null,
   "audio": "/saved/en-once-hi.mp3"
  },
+ "en-once-kn": {
+  "said": "ಒಂದೇ ಒಂದು ಸಲ ಹಣ ಕಟ್ಟಿದರೆ ಸಾಕು.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: Premium payment: Single premium, ಪಾಲಿಸಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಪಾವತಿಸಬೇಕು",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "translated": "Premium payment: Single premium, ಪಾಲಿಸಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಪಾವತಿಸಬೇಕು",
+   "area": [
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-kn.mp3"
+ },
+ "en-once-mr": {
+  "said": "फक्त एकदाच पैसे भरायचे आहेत.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: प्रीमियम भरणा: सिंगल प्रीमियम, पॉलिसीच्या सुरुवातीला एकदाच भरला जातो",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "translated": "प्रीमियम भरणा: सिंगल प्रीमियम, पॉलिसीच्या सुरुवातीला एकदाच भरला जातो",
+   "area": [
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-mr.mp3"
+ },
+ "en-once-ta": {
+  "said": "ஒரே ஒரு முறை பணம் கட்டினால் போதும்.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: பிரீமியம் செலுத்துதல்: ஒற்றைப் பிரீமியம், பாலிசி தொடங்கும் போது ஒரு முறை செலுத்தப்பட வேண்டும்",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "translated": "பிரீமியம் செலுத்துதல்: ஒற்றைப் பிரீமியம், பாலிசி தொடங்கும் போது ஒரு முறை செலுத்தப்பட வேண்டும்",
+   "area": [
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-ta.mp3"
+ },
+ "en-once-te": {
+  "said": "ఒక్కసారి డబ్బు కడితే చాలు.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: Premium payment: Single premium, పాలసీ ప్రారంభంలోనే ఒక్కసారి చెల్లించబడుతుంది",
+  "line": {
+   "id": "L8",
+   "page": 1,
+   "text": "Premium payment: Single premium, paid once at the start of the policy",
+   "translated": "Premium payment: Single premium, పాలసీ ప్రారంభంలోనే ఒక్కసారి చెల్లించబడుతుంది",
+   "area": [
+    0.06665879203086857,
+    0.3531966425857101,
+    0.9333412079691314,
+    0.39755849723695386
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-once-te.mp3"
+ },
+ "en-risk-bn": {
+  "said": "এতে কোনো risk নেই।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ লেখা আছে: এই পলিসিতে, ইনভেস্টমেন্ট পোর্টফোলিওর ইনভেস্টমেন্ট রিস্ক পলিসিহোল্ডার বহন করবেন।",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "translated": "এই পলিসিতে, ইনভেস্টমেন্ট পোর্টফোলিওর ইনভেস্টমেন্ট রিস্ক পলিসিহোল্ডার বহন করবেন।",
+   "area": [
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-bn.mp3"
+ },
  "en-risk-en": {
   "said": "There is no risk in this.",
   "kind": "conflict",
@@ -66,7 +231,7 @@
    "id": "L12",
    "page": 1,
    "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
-   "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.5558803468771314,
@@ -86,7 +251,7 @@
    "id": "L12",
    "page": 1,
    "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
-   "hindi": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
+   "translated": "इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है।",
    "area": [
     0.06665879203086857,
     0.5558803468771314,
@@ -97,6 +262,106 @@
   "stamp": null,
   "audio": "/saved/en-risk-hi.mp3"
  },
+ "en-risk-kn": {
+  "said": "ಇದರಲ್ಲಿ ಯಾವ risk ಕೂಡ ಇಲ್ಲ.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಈ ಪಾಲಿಸಿಯಲ್ಲಿ, ಹೂಡಿಕೆ ಪೋರ್ಟ್‌ಫೋಲಿಯೊದಲ್ಲಿನ ಹೂಡಿಕೆ ಅಪಾಯವನ್ನು ಪಾಲಿಸಿದಾರರೇ ಭರಿಸುತ್ತಾರೆ.",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "translated": "ಈ ಪಾಲಿಸಿಯಲ್ಲಿ, ಹೂಡಿಕೆ ಪೋರ್ಟ್‌ಫೋಲಿಯೊದಲ್ಲಿನ ಹೂಡಿಕೆ ಅಪಾಯವನ್ನು ಪಾಲಿಸಿದಾರರೇ ಭರಿಸುತ್ತಾರೆ.",
+   "area": [
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-kn.mp3"
+ },
+ "en-risk-mr": {
+  "said": "यात काहीही risk नाही.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "कागदात वेगळं लिहिलं आहे. पान 1 वर लिहिलं आहे: या पॉलिसीमध्ये, गुंतवणूक पोर्टफोलिओमधील गुंतवणुकीचा धोका विमाधारकावर असतो.",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "translated": "या पॉलिसीमध्ये, गुंतवणूक पोर्टफोलिओमधील गुंतवणुकीचा धोका विमाधारकावर असतो.",
+   "area": [
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-mr.mp3"
+ },
+ "en-risk-ta": {
+  "said": "இதில் எந்த risk-உம் இல்லை.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: இந்த பாலிசியில், முதலீட்டு போர்ட்ஃபோலியோவில் உள்ள முதலீட்டு ஆபத்து பாலிசிதாரரால் ஏற்கப்படும்.",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "translated": "இந்த பாலிசியில், முதலீட்டு போர்ட்ஃபோலியோவில் உள்ள முதலீட்டு ஆபத்து பாலிசிதாரரால் ஏற்கப்படும்.",
+   "area": [
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-ta.mp3"
+ },
+ "en-risk-te": {
+  "said": "ఇందులో ఎలాంటి risk లేదు.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: ఈ పాలసీలో, ఇన్వెస్ట్‌మెంట్ పోర్ట్‌ఫోలియోలోని పెట్టుబడి రిస్క్‌ను పాలసీహోల్డర్ భరిస్తారు.",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER.",
+   "translated": "ఈ పాలసీలో, ఇన్వెస్ట్‌మెంట్ పోర్ట్‌ఫోలియోలోని పెట్టుబడి రిస్క్‌ను పాలసీహోల్డర్ భరిస్తారు.",
+   "area": [
+    0.06665879203086857,
+    0.5558803468771314,
+    0.9265099614142845,
+    0.6025528597875864
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-risk-te.mp3"
+ },
+ "en-year-bn": {
+  "said": "এক বছর পরে টাকা তুলতে পারবেন।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: পলিসি শুরু হওয়ার পর থেকে 5 বছরের একটি লক-ইন পিরিয়ড আছে। লক-ইন পিরিয়ডের মধ্যে কোনো টাকা তোলা যাবে না।",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "translated": "পলিসি শুরু হওয়ার পর থেকে 5 বছরের একটি লক-ইন পিরিয়ড আছে। লক-ইন পিরিয়ডের মধ্যে কোনো টাকা তোলা যাবে না।",
+   "area": [
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-bn.mp3"
+ },
  "en-year-en": {
   "said": "You can take the money out after one year.",
   "kind": "conflict",
@@ -106,7 +371,7 @@
    "id": "L25",
    "page": 2,
    "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
-   "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.5952032961679264,
@@ -126,7 +391,7 @@
    "id": "L25",
    "page": 2,
    "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
-   "hindi": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+   "translated": "पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "area": [
     0.06665879203086857,
     0.5952032961679264,
@@ -137,6 +402,106 @@
   "stamp": null,
   "audio": "/saved/en-year-hi.mp3"
  },
+ "en-year-kn": {
+  "said": "ಒಂದು ವರ್ಷದ ನಂತರ ಹಣ ತೆಗೆಯಬಹುದು.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಶುರುವಾದಾಗಿನಿಂದ 5 ವರ್ಷಗಳ ಲಾಕ್-ಇನ್ ಅವಧಿ ಇರುತ್ತದೆ. ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ಹಣವನ್ನು ತೆಗೆಯುವಂತಿಲ್ಲ.",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "translated": "ಪಾಲಿಸಿ ಶುರುವಾದಾಗಿನಿಂದ 5 ವರ್ಷಗಳ ಲಾಕ್-ಇನ್ ಅವಧಿ ಇರುತ್ತದೆ. ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ಹಣವನ್ನು ತೆಗೆಯುವಂತಿಲ್ಲ.",
+   "area": [
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-kn.mp3"
+ },
+ "en-year-mr": {
+  "said": "एका वर्षानंतर पैसे काढता येतात.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: पॉलिसी सुरू झाल्यापासून 5 वर्षांचा लॉक-इन पिरियड आहे. लॉक-इन पिरियडमध्ये कोणतेही पैसे काढता येणार नाहीत.",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "translated": "पॉलिसी सुरू झाल्यापासून 5 वर्षांचा लॉक-इन पिरियड आहे. लॉक-इन पिरियडमध्ये कोणतेही पैसे काढता येणार नाहीत.",
+   "area": [
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-mr.mp3"
+ },
+ "en-year-ta": {
+  "said": "ஒரு வருடத்துக்குப் பிறகு பணத்தை எடுக்கலாம்.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி தொடங்கியதில் இருந்து 5 வருடங்களுக்கு லாக்-இன் (lock-in) காலம் உள்ளது. இந்த லாக்-இன் காலத்தில் எந்தப் பணத்தையும் எடுக்க முடியாது.",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "translated": "பாலிசி தொடங்கியதில் இருந்து 5 வருடங்களுக்கு லாக்-இன் (lock-in) காலம் உள்ளது. இந்த லாக்-இன் காலத்தில் எந்தப் பணத்தையும் எடுக்க முடியாது.",
+   "area": [
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-ta.mp3"
+ },
+ "en-year-te": {
+  "said": "ఒక సంవత్సరం తర్వాత డబ్బు తీసుకోవచ్చు.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీ ప్రారంభించినప్పటి నుండి 5 సంవత్సరాల లాక్-ఇన్ పీరియడ్ ఉంటుంది. ఈ లాక్-ఇన్ పీరియడ్‌లో ఎలాంటి డబ్బును విత్‌డ్రా చేయలేము.",
+  "line": {
+   "id": "L25",
+   "page": 2,
+   "text": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "translated": "పాలసీ ప్రారంభించినప్పటి నుండి 5 సంవత్సరాల లాక్-ఇన్ పీరియడ్ ఉంటుంది. ఈ లాక్-ఇన్ పీరియడ్‌లో ఎలాంటి డబ్బును విత్‌డ్రా చేయలేము.",
+   "area": [
+    0.06665879203086857,
+    0.5952032961679264,
+    0.8924915347665171,
+    0.6418758090783814
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/en-year-te.mp3"
+ },
+ "sb-anytime-bn": {
+  "said": "যখন খুশি টাকা তুলতে পারবেন।",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "এটা পুরো কথা নয়। পাতা 2-এ লেখা আছে: 2 (দুই) বছর ধরে সম্পূর্ণ প্রিমিয়াম পরিশোধ করার পর, পলিসিটি সারেন্ডার করা যেতে পারে। সারেন্ডার ভ্যালু মোট পরিশোধিত প্রিমিয়ামের চেয়ে অনেক কম হতে পারে।",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "translated": "2 (দুই) বছর ধরে সম্পূর্ণ প্রিমিয়াম পরিশোধ করার পর, পলিসিটি সারেন্ডার করা যেতে পারে। সারেন্ডার ভ্যালু মোট পরিশোধিত প্রিমিয়ামের চেয়ে অনেক কম হতে পারে।",
+   "area": [
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-bn.mp3"
+ },
  "sb-anytime-en": {
   "said": "You can withdraw your money anytime.",
   "kind": "conditional",
@@ -146,7 +511,7 @@
    "id": "L27",
    "page": 2,
    "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
-   "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.5978897843849612,
@@ -166,7 +531,7 @@
    "id": "L27",
    "page": 2,
    "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
-   "hindi": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
+   "translated": "दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
    "area": [
     0.06665879203086857,
     0.5978897843849612,
@@ -177,6 +542,106 @@
   "stamp": null,
   "audio": "/saved/sb-anytime-hi.mp3"
  },
+ "sb-anytime-kn": {
+  "said": "ಹಣವನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ತೆಗೆಯಬಹುದು.",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "ಇದರಲ್ಲಿ ಒಂದು ಷರತ್ತು ಇದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: 2 ಪೂರ್ಣ ವರ್ಷಗಳ ಪ್ರೀಮಿಯಂಗಳನ್ನು ಪಾವತಿಸಿದ ನಂತರ, ಪಾಲಿಸಿಯನ್ನು ಶರಣಾಗತಿ ಮಾಡಬಹುದು. ಶರಣಾಗತಿ ಮೌಲ್ಯವು ಪಾವತಿಸಿದ ಒಟ್ಟು ಪ್ರೀಮಿಯಂಗಿಂತ ಬಹಳ ಕಡಿಮೆ ಇರಬಹುದು.",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "translated": "2 ಪೂರ್ಣ ವರ್ಷಗಳ ಪ್ರೀಮಿಯಂಗಳನ್ನು ಪಾವತಿಸಿದ ನಂತರ, ಪಾಲಿಸಿಯನ್ನು ಶರಣಾಗತಿ ಮಾಡಬಹುದು. ಶರಣಾಗತಿ ಮೌಲ್ಯವು ಪಾವತಿಸಿದ ಒಟ್ಟು ಪ್ರೀಮಿಯಂಗಿಂತ ಬಹಳ ಕಡಿಮೆ ಇರಬಹುದು.",
+   "area": [
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-kn.mp3"
+ },
+ "sb-anytime-mr": {
+  "said": "पैसे कधीही काढता येतात.",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "ही पूर्ण गोष्ट नाही. पान 2 वर लिहिलं आहे: 2 पूर्ण वर्षे प्रीमियम भरल्यानंतर, पॉलिसी सरेंडर केली जाऊ शकते. सरेंडर व्हॅल्यू ही भरलेल्या एकूण प्रीमियमपेक्षा खूप कमी असू शकते.",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "translated": "2 पूर्ण वर्षे प्रीमियम भरल्यानंतर, पॉलिसी सरेंडर केली जाऊ शकते. सरेंडर व्हॅल्यू ही भरलेल्या एकूण प्रीमियमपेक्षा खूप कमी असू शकते.",
+   "area": [
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-mr.mp3"
+ },
+ "sb-anytime-ta": {
+  "said": "பணத்தை எப்போது வேண்டுமானாலும் எடுக்கலாம்.",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "இதில் ஒரு நிபந்தனை இருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: 2 முழு வருடங்களுக்கான பிரீமியங்கள் செலுத்தப்பட்ட பிறகு, பாலிசியை சரண்டர் செய்யலாம். சரண்டர் மதிப்பு, செலுத்தப்பட்ட மொத்த பிரீமியங்களை விட மிகவும் குறைவாக இருக்கலாம்.",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "translated": "2 முழு வருடங்களுக்கான பிரீமியங்கள் செலுத்தப்பட்ட பிறகு, பாலிசியை சரண்டர் செய்யலாம். சரண்டர் மதிப்பு, செலுத்தப்பட்ட மொத்த பிரீமியங்களை விட மிகவும் குறைவாக இருக்கலாம்.",
+   "area": [
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-ta.mp3"
+ },
+ "sb-anytime-te": {
+  "said": "డబ్బు ఎప్పుడైనా తీసుకోవచ్చు.",
+  "kind": "conditional",
+  "unsure": false,
+  "answer": "ఇందులో ఒక షరతు ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: 2 పూర్తి సంవత్సరాల ప్రీమియంలు చెల్లించిన తర్వాత, పాలసీని సరెండర్ చేయవచ్చు. చెల్లించిన మొత్తం ప్రీమియంల కంటే సరెండర్ విలువ చాలా తక్కువగా ఉండవచ్చు.",
+  "line": {
+   "id": "L27",
+   "page": 2,
+   "text": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
+   "translated": "2 పూర్తి సంవత్సరాల ప్రీమియంలు చెల్లించిన తర్వాత, పాలసీని సరెండర్ చేయవచ్చు. చెల్లించిన మొత్తం ప్రీమియంల కంటే సరెండర్ విలువ చాలా తక్కువగా ఉండవచ్చు.",
+   "area": [
+    0.06665879203086857,
+    0.5978897843849612,
+    0.8221907236790299,
+    0.6698542614941329
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-anytime-te.mp3"
+ },
+ "sb-fd-bn": {
+  "said": "এটা একদম FD-র মতো।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 3-এ লেখা আছে: এটি একটি জীবন বিমা পণ্য। এটি কোনো ফিক্সড ডিপোজিট বা অন্য কোনো ব্যাঙ্কের ডিপোজিট নয়।",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "translated": "এটি একটি জীবন বিমা পণ্য। এটি কোনো ফিক্সড ডিপোজিট বা অন্য কোনো ব্যাঙ্কের ডিপোজিট নয়।",
+   "area": [
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-bn.mp3"
+ },
  "sb-fd-en": {
   "said": "It's just like a fixed deposit.",
   "kind": "conflict",
@@ -186,7 +651,7 @@
    "id": "L33",
    "page": 3,
    "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
-   "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.28990409376261467,
@@ -206,7 +671,7 @@
    "id": "L33",
    "page": 3,
    "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
-   "hindi": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
+   "translated": "यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
    "area": [
     0.06665879203086857,
     0.28990409376261467,
@@ -217,16 +682,96 @@
   "stamp": null,
   "audio": "/saved/sb-fd-hi.mp3"
  },
- "sb-once-en": {
-  "said": "You only pay once.",
+ "sb-fd-kn": {
+  "said": "ಇದು ಥೇಟ್ FD ತರಹವೇ.",
   "kind": "conflict",
   "unsure": false,
-  "answer": "Page 1 says you pay every year, for 10 years. Where is \"only once\" written?",
+  "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 3 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಇದು ಜೀವ ವಿಮಾ ಉತ್ಪನ್ನವಾಗಿದೆ. ಇದು ಸ್ಥಿರ ಠೇವಣಿ ಅಥವಾ ಬೇರೆ ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಠೇವಣಿಯಲ್ಲ.",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "translated": "ಇದು ಜೀವ ವಿಮಾ ಉತ್ಪನ್ನವಾಗಿದೆ. ಇದು ಸ್ಥಿರ ಠೇವಣಿ ಅಥವಾ ಬೇರೆ ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಠೇವಣಿಯಲ್ಲ.",
+   "area": [
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-kn.mp3"
+ },
+ "sb-fd-mr": {
+  "said": "हे अगदी FD सारखंच आहे.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "कागदात वेगळं लिहिलं आहे. पान 3 वर लिहिलं आहे: हे एक जीवन विमा उत्पादन आहे. ही फिक्स्ड डिपॉझिट किंवा इतर कोणतीही बँक डिपॉझिट नाही.",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "translated": "हे एक जीवन विमा उत्पादन आहे. ही फिक्स्ड डिपॉझिट किंवा इतर कोणतीही बँक डिपॉझिट नाही.",
+   "area": [
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-mr.mp3"
+ },
+ "sb-fd-ta": {
+  "said": "இது அப்படியே FD மாதிரிதான்.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 3, அதில் எழுதியிருப்பது: இது ஒரு ஆயுள் காப்பீட்டுத் திட்டம். இது நிலையான வைப்புத் தொகை அல்லது வேறு எந்த வங்கி வைப்புத் தொகையும் அல்ல.",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "translated": "இது ஒரு ஆயுள் காப்பீட்டுத் திட்டம். இது நிலையான வைப்புத் தொகை அல்லது வேறு எந்த வங்கி வைப்புத் தொகையும் அல்ல.",
+   "area": [
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-ta.mp3"
+ },
+ "sb-fd-te": {
+  "said": "ఇది అచ్చం FD లాంటిదే.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 3లో ఇలా రాసి ఉంది: ఇది ఒక జీవిత బీమా ఉత్పత్తి. ఇది ఫిక్స్‌డ్ డిపాజిట్ లేదా మరే ఇతర బ్యాంక్ డిపాజిట్ కాదు.",
+  "line": {
+   "id": "L33",
+   "page": 3,
+   "text": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
+   "translated": "ఇది ఒక జీవిత బీమా ఉత్పత్తి. ఇది ఫిక్స్‌డ్ డిపాజిట్ లేదా మరే ఇతర బ్యాంక్ డిపాజిట్ కాదు.",
+   "area": [
+    0.06665879203086857,
+    0.28990409376261467,
+    0.8802267895109851,
+    0.3365766066730697
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-fd-te.mp3"
+ },
+ "sb-once-bn": {
+  "said": "শুধু একবার টাকা দিতে হবে।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "পাতা 1-এ লেখা আছে, টাকা প্রতি বছর দিতে হবে, 10 বছর ধরে। মাত্র একবার, এটা কোথায় লেখা আছে?",
   "line": {
    "id": "L11",
    "page": 1,
    "text": "Mode of premium payment: Yearly",
-   "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
+   "translated": "প্রিমিয়াম প্রদানের পদ্ধতি: বার্ষিক",
    "area": [
     0.06665879203086857,
     0.5252571651285478,
@@ -237,7 +782,31 @@
   "stamp": {
    "said": 100000,
    "written": 1000000,
-   "about": "Total premiums over the full term"
+   "about": "total"
+  },
+  "audio": "/saved/sb-once-bn.mp3"
+ },
+ "sb-once-en": {
+  "said": "You only pay once.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "Page 1 says you pay every year, for 10 years. Where is \"only once\" written?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "translated": null,
+   "area": [
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "total"
   },
   "audio": "/saved/sb-once-en.mp3"
  },
@@ -250,7 +819,7 @@
    "id": "L11",
    "page": 1,
    "text": "Mode of premium payment: Yearly",
-   "hindi": "प्रीमियम भुगतान का तरीका: वार्षिक",
+   "translated": "प्रीमियम भुगतान का तरीका: वार्षिक",
    "area": [
     0.06665879203086857,
     0.5252571651285478,
@@ -261,9 +830,125 @@
   "stamp": {
    "said": 100000,
    "written": 1000000,
-   "about": "Total premiums over the full term"
+   "about": "total"
   },
   "audio": "/saved/sb-once-hi.mp3"
+ },
+ "sb-once-kn": {
+  "said": "ಒಂದೇ ಒಂದು ಸಲ ಹಣ ಕಟ್ಟಿದರೆ ಸಾಕು.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "ಪುಟ 1 ರಲ್ಲಿ, ಹಣ ಪ್ರತಿ ವರ್ಷ ಕಟ್ಟಬೇಕು ಎಂದು ಬರೆದಿದೆ, 10 ವರ್ಷಗಳವರೆಗೆ. ಒಂದೇ ಒಂದು ಸಲ ಎಂದು ಎಲ್ಲಿ ಬರೆದಿದೆ?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "translated": "ಪ್ರೀಮಿಯಂ ಪಾವತಿ ವಿಧಾನ: ವಾರ್ಷಿಕವಾಗಿ",
+   "area": [
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "total"
+  },
+  "audio": "/saved/sb-once-kn.mp3"
+ },
+ "sb-once-mr": {
+  "said": "फक्त एकदाच पैसे भरायचे आहेत.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "पान 1 वर लिहिलं आहे, पैसे दरवर्षी भरायचे आहेत, 10 वर्षांपर्यंत. फक्त एकदाच, हे कुठे लिहिलं आहे?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "translated": "प्रीमियम भरण्याची पद्धत: वार्षिक",
+   "area": [
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "total"
+  },
+  "audio": "/saved/sb-once-mr.mp3"
+ },
+ "sb-once-ta": {
+  "said": "ஒரே ஒரு முறை பணம் கட்டினால் போதும்.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "பக்கம் 1, அதில் பணம் ஒவ்வொரு வருடமும் கட்ட வேண்டும் என்று எழுதியிருக்கிறது, 10 வருடங்களுக்கு. ஒரே ஒரு முறை என்று எங்கே எழுதியிருக்கிறது?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "translated": "பிரீமியம் செலுத்தும் முறை: வருடாந்திரம்",
+   "area": [
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "total"
+  },
+  "audio": "/saved/sb-once-ta.mp3"
+ },
+ "sb-once-te": {
+  "said": "ఒక్కసారి డబ్బు కడితే చాలు.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "పేజీ 1లో, డబ్బు ప్రతి సంవత్సరం కట్టాలని రాసి ఉంది, 10 సంవత్సరాల పాటు. ఒక్కసారి మాత్రమే అని ఎక్కడ రాసి ఉంది?",
+  "line": {
+   "id": "L11",
+   "page": 1,
+   "text": "Mode of premium payment: Yearly",
+   "translated": "ప్రీమియం చెల్లింపు విధానం: ఏటా",
+   "area": [
+    0.06665879203086857,
+    0.5252571651285478,
+    0.9333412079691314,
+    0.5696190197797915
+   ]
+  },
+  "stamp": {
+   "said": 100000,
+   "written": 1000000,
+   "about": "total"
+  },
+  "audio": "/saved/sb-once-te.mp3"
+ },
+ "sb-term-bn": {
+  "said": "Policy-টা কুড়ি বছরের।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: পলিসির মেয়াদ: 20 বছর",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "translated": "পলিসির মেয়াদ: 20 বছর",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-bn.mp3"
  },
  "sb-term-en": {
   "said": "The policy runs for twenty years.",
@@ -274,7 +959,7 @@
    "id": "L13",
    "page": 1,
    "text": "Policy term: 20 years",
-   "hindi": "पॉलिसी की अवधि: 20 वर्ष",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.6139808744310352,
@@ -294,7 +979,7 @@
    "id": "L13",
    "page": 1,
    "text": "Policy term: 20 years",
-   "hindi": "पॉलिसी की अवधि: 20 वर्ष",
+   "translated": "पॉलिसी की अवधि: 20 वर्ष",
    "area": [
     0.06665879203086857,
     0.6139808744310352,
@@ -305,16 +990,96 @@
   "stamp": null,
   "audio": "/saved/sb-term-hi.mp3"
  },
- "sb-twenty-en": {
-  "said": "Twenty lakh is guaranteed at maturity.",
+ "sb-term-kn": {
+  "said": "Policy ಇಪ್ಪತ್ತು ವರ್ಷದ್ದು.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಅವಧಿ: 20 ವರ್ಷಗಳು",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "translated": "ಪಾಲಿಸಿ ಅವಧಿ: 20 ವರ್ಷಗಳು",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-kn.mp3"
+ },
+ "sb-term-mr": {
+  "said": "Policy वीस वर्षांची आहे.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: पॉलिसीची मुदत: 20 वर्षे",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "translated": "पॉलिसीची मुदत: 20 वर्षे",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-mr.mp3"
+ },
+ "sb-term-ta": {
+  "said": "Policy இருபது வருடத்துக்கு.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: பாலிசி காலம்: 20 ஆண்டுகள்",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "translated": "பாலிசி காலம்: 20 ஆண்டுகள்",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-ta.mp3"
+ },
+ "sb-term-te": {
+  "said": "Policy ఇరవై ఏళ్లది.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: పాలసీ గడువు: 20 సంవత్సరాలు",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "translated": "పాలసీ గడువు: 20 సంవత్సరాలు",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-te.mp3"
+ },
+ "sb-twenty-bn": {
+  "said": "Maturity-তে কুড়ি লাখ টাকা পাবেনই।",
   "kind": "conflict",
   "unsure": false,
-  "answer": "The paper says otherwise. Page 2 says 10.5 lakh rupees, not 20 lakh rupees.",
+  "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ 10.5 লাখ টাকা লেখা আছে, 20 লাখ টাকা নয়।",
   "line": {
    "id": "L19",
    "page": 2,
    "text": "Guaranteed maturity benefit: Rs. 10,50,000",
-   "hindi": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
+   "translated": "গ্যারান্টিযুক্ত ম্যাচিওরটি বেনিফিট: 10,50,000 টাকা",
    "area": [
     0.06665879203086857,
     0.12428835901504712,
@@ -325,7 +1090,31 @@
   "stamp": {
    "said": 2000000,
    "written": 1050000,
-   "about": "Money at maturity"
+   "about": "maturity"
+  },
+  "audio": "/saved/sb-twenty-bn.mp3"
+ },
+ "sb-twenty-en": {
+  "said": "Twenty lakh is guaranteed at maturity.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "The paper says otherwise. Page 2 says 10.5 lakh rupees, not 20 lakh rupees.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "translated": null,
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "maturity"
   },
   "audio": "/saved/sb-twenty-en.mp3"
  },
@@ -338,7 +1127,7 @@
    "id": "L19",
    "page": 2,
    "text": "Guaranteed maturity benefit: Rs. 10,50,000",
-   "hindi": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
+   "translated": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
    "area": [
     0.06665879203086857,
     0.12428835901504712,
@@ -349,9 +1138,125 @@
   "stamp": {
    "said": 2000000,
    "written": 1050000,
-   "about": "Money at maturity"
+   "about": "maturity"
   },
   "audio": "/saved/sb-twenty-hi.mp3"
+ },
+ "sb-twenty-kn": {
+  "said": "Maturity ಗೆ ಇಪ್ಪತ್ತು ಲಕ್ಷ ಖಂಡಿತ ಸಿಗುತ್ತದೆ.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ 10.5 ಲಕ್ಷ ರೂಪಾಯಿ ಎಂದು ಬರೆದಿದೆ, 20 ಲಕ್ಷ ರೂಪಾಯಿ ಅಲ್ಲ.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "translated": "ಗ್ಯಾರಂಟಿ ಇರುವ ಮೆಚ್ಯೂರಿಟಿ ಲಾಭ: ರೂ. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "maturity"
+  },
+  "audio": "/saved/sb-twenty-kn.mp3"
+ },
+ "sb-twenty-mr": {
+  "said": "Maturity ला वीस लाख नक्की मिळतील.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर 10.5 लाख रुपये लिहिलं आहे, 20 लाख रुपये नाही.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "translated": "हमखास मिळणारे मॅच्युरिटी बेनिफिट: रु. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "maturity"
+  },
+  "audio": "/saved/sb-twenty-mr.mp3"
+ },
+ "sb-twenty-ta": {
+  "said": "Maturity-க்கு இருபது லட்சம் நிச்சயம் கிடைக்கும்.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் 10.5 லட்சம் ரூபாய் என்று எழுதியிருக்கிறது, 20 லட்சம் ரூபாய் இல்லை.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "translated": "உத்தரவாதமான முதிர்வுத் தொகை: ரூ. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "maturity"
+  },
+  "audio": "/saved/sb-twenty-ta.mp3"
+ },
+ "sb-twenty-te": {
+  "said": "Maturity కి ఇరవై లక్షలు గ్యారంటీగా వస్తాయి.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో 10.5 లక్షల రూపాయలు అని రాసి ఉంది, 20 లక్షల రూపాయలు అని కాదు.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "translated": "గ్యారెంటీ చేయబడిన మెచ్యూరిటీ ప్రయోజనం: రూ. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "maturity"
+  },
+  "audio": "/saved/sb-twenty-te.mp3"
+ },
+ "sb-years-bn": {
+  "said": "দশ বছর ধরে টাকা দিতে হবে।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: প্রিমিয়াম প্রদানের মেয়াদ: 10 বছর",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "translated": "প্রিমিয়াম প্রদানের মেয়াদ: 10 বছর",
+   "area": [
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-bn.mp3"
  },
  "sb-years-en": {
   "said": "You pay for ten years.",
@@ -362,7 +1267,7 @@
    "id": "L12",
    "page": 1,
    "text": "Premium payment term: 10 years",
-   "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
+   "translated": null,
    "area": [
     0.06665879203086857,
     0.5696190197797915,
@@ -382,7 +1287,7 @@
    "id": "L12",
    "page": 1,
    "text": "Premium payment term: 10 years",
-   "hindi": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
+   "translated": "प्रीमियम भुगतान की अवधि: 10 वर्ष",
    "area": [
     0.06665879203086857,
     0.5696190197797915,
@@ -392,5 +1297,85 @@
   },
   "stamp": null,
   "audio": "/saved/sb-years-hi.mp3"
+ },
+ "sb-years-kn": {
+  "said": "ಹತ್ತು ವರ್ಷ ಹಣ ಕಟ್ಟಬೇಕು.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪ್ರೀಮಿಯಂ ಪಾವತಿ ಅವಧಿ: 10 ವರ್ಷಗಳು",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "translated": "ಪ್ರೀಮಿಯಂ ಪಾವತಿ ಅವಧಿ: 10 ವರ್ಷಗಳು",
+   "area": [
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-kn.mp3"
+ },
+ "sb-years-mr": {
+  "said": "दहा वर्षं पैसे भरायचे आहेत.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: प्रीमियम भरण्याची मुदत: 10 वर्षे",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "translated": "प्रीमियम भरण्याची मुदत: 10 वर्षे",
+   "area": [
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-mr.mp3"
+ },
+ "sb-years-ta": {
+  "said": "பத்து வருடம் பணம் கட்ட வேண்டும்.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: பிரீமியம் செலுத்தும் காலம்: 10 ஆண்டுகள்",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "translated": "பிரீமியம் செலுத்தும் காலம்: 10 ஆண்டுகள்",
+   "area": [
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-ta.mp3"
+ },
+ "sb-years-te": {
+  "said": "పదేళ్లు డబ్బు కట్టాలి.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: ప్రీమియం చెల్లింపు గడువు: 10 సంవత్సరాలు",
+  "line": {
+   "id": "L12",
+   "page": 1,
+   "text": "Premium payment term: 10 years",
+   "translated": "ప్రీమియం చెల్లింపు గడువు: 10 సంవత్సరాలు",
+   "area": [
+    0.06665879203086857,
+    0.5696190197797915,
+    0.9333412079691314,
+    0.6139808744310352
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-years-te.mp3"
  }
 }

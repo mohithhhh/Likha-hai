@@ -1,5 +1,5 @@
 import { checkPromise, listen, type Paper } from "@/lib/check.ts";
-import type { Language } from "@/lib/answer.ts";
+import { isLanguage, type Language } from "@/lib/lang/index.ts";
 import type { Kind } from "@/lib/verdict.ts";
 import { toReply } from "@/lib/reply.ts";
 import { isPaperId, type PaperId } from "@/lib/samples.ts";
@@ -39,7 +39,8 @@ export async function POST(request: Request) {
   // A visitor's own paper is never stored here, so the browser sends its text along with each check.
   const own = form.get("own");
   const paper = isPaperId(paperId) ? PAPERS[paperId] : typeof own === "string" && own.length <= MAX_PAPER ? paperFrom(own) : null;
-  const language: Language = form.get("language") === "en" ? "en" : "hi";
+  const asked = form.get("language");
+  const language: Language = isLanguage(asked) ? asked : "hi";
   const text = form.get("text");
   const audio = form.get("audio");
   if (!paper) return problem("bad_request", 400);

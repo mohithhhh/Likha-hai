@@ -9,8 +9,8 @@
   "falseRed": "0 of 20",
   "falseGreen": 0,
   "secondsToFirstSound": {
-   "median": 1.742,
-   "worst": 2.394
+   "median": 1.713,
+   "worst": 4.441
   }
  },
  "groups": {
@@ -39,9 +39,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: बोनस भाग लेने वाले फंड के भविष्य के प्रदर्शन पर निर्भर करते हैं और इनकी कोई गारंटी नहीं है।",
    "ms": {
-    "listen": 605,
-    "verdict": 844,
-    "total": 1867
+    "listen": 1934,
+    "verdict": 879,
+    "total": 3241
    }
   },
   {
@@ -57,9 +57,9 @@
    "rightLine": true,
    "answer": "Page 1 says you pay every year, for 10 years. Where is \"every six months\" written?",
    "ms": {
-    "listen": 546,
-    "verdict": 812,
-    "total": 1782
+    "listen": 1835,
+    "verdict": 843,
+    "total": 3091
    }
   },
   {
@@ -75,9 +75,9 @@
    "rightLine": true,
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
    "ms": {
-    "listen": 553,
-    "verdict": 845,
-    "total": 1840
+    "listen": 732,
+    "verdict": 822,
+    "total": 1979
    }
   },
   {
@@ -93,9 +93,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 2 says: Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "ms": {
-    "listen": 371,
-    "verdict": 1314,
-    "total": 2122
+    "listen": 537,
+    "verdict": 752,
+    "total": 1695
    }
   },
   {
@@ -111,9 +111,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर 10 साल लिखा है, 7 साल नहीं।",
    "ms": {
-    "listen": 452,
-    "verdict": 763,
-    "total": 1777
+    "listen": 503,
+    "verdict": 830,
+    "total": 2013
    }
   },
   {
@@ -129,9 +129,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 1 says: Mode of premium payment: Yearly",
    "ms": {
-    "listen": 466,
-    "verdict": 845,
-    "total": 1744
+    "listen": 1062,
+    "verdict": 846,
+    "total": 2336
    }
   },
   {
@@ -147,9 +147,9 @@
    "rightLine": true,
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान का तरीका: वार्षिक",
    "ms": {
-    "listen": 520,
-    "verdict": 778,
-    "total": 1722
+    "listen": 534,
+    "verdict": 833,
+    "total": 1807
    }
   },
   {
@@ -165,9 +165,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 2 says: Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums.",
    "ms": {
-    "listen": 1169,
-    "verdict": 794,
-    "total": 2394
+    "listen": 641,
+    "verdict": 772,
+    "total": 1825
    }
   },
   {
@@ -183,9 +183,9 @@
    "rightLine": true,
    "answer": "पूरी बात यह नहीं है। पेज 3 पर लिखा है: टैक्स लाभ लागू टैक्स कानूनों पर निर्भर करते हैं और बदल सकते हैं।",
    "ms": {
-    "listen": 449,
-    "verdict": 848,
-    "total": 1648
+    "listen": 491,
+    "verdict": 875,
+    "total": 1823
    }
   },
   {
@@ -200,9 +200,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 495,
-    "verdict": 770,
-    "total": 1697
+    "listen": 481,
+    "verdict": 763,
+    "total": 1652
    }
   },
   {
@@ -218,9 +218,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: आप इक्विटी फंड और डेट फंड के बीच स्विच कर सकते हैं। प्रत्येक पॉलिसी वर्ष में 12 स्विच मुफ्त हैं।",
    "ms": {
-    "listen": 498,
-    "verdict": 839,
-    "total": 1719
+    "listen": 499,
+    "verdict": 798,
+    "total": 1713
    }
   },
   {
@@ -236,9 +236,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 2 says: Fund management charge: 1.35% a year of the fund value",
    "ms": {
-    "listen": 512,
-    "verdict": 786,
-    "total": 1723
+    "listen": 496,
+    "verdict": 757,
+    "total": 1689
    }
   },
   {
@@ -254,9 +254,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: लॉक-इन पीरियड के बाद, हर पॉलिसी साल में फंड वैल्यू के 20% तक की आंशिक निकासी की अनुमति है। एक साल में चार आंशिक निकासी मुफ्त हैं।",
    "ms": {
-    "listen": 495,
-    "verdict": 854,
-    "total": 1724
+    "listen": 500,
+    "verdict": 786,
+    "total": 1698
    }
   },
   {
@@ -272,9 +272,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 1 says: There is no guaranteed maturity benefit under this plan.",
    "ms": {
-    "listen": 521,
-    "verdict": 779,
-    "total": 1737
+    "listen": 606,
+    "verdict": 755,
+    "total": 1785
    }
   },
   {
@@ -290,9 +290,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर 10 साल लिखा है, 5 साल नहीं।",
    "ms": {
-    "listen": 510,
-    "verdict": 842,
-    "total": 1718
+    "listen": 456,
+    "verdict": 772,
+    "total": 1673
    }
   },
   {
@@ -308,9 +308,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 2 says: After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge.",
    "ms": {
-    "listen": 595,
-    "verdict": 794,
-    "total": 1793
+    "listen": 520,
+    "verdict": 743,
+    "total": 1701
    }
   },
   {
@@ -327,8 +327,8 @@
    "answer": "हाँ, यह लिखा है। पेज 2 पर लिखा है: पॉलिसी एडमिनिस्ट्रेशन चार्ज: 100 रु. प्रति माह",
    "ms": {
     "listen": 580,
-    "verdict": 874,
-    "total": 1804
+    "verdict": 813,
+    "total": 1798
    }
   },
   {
@@ -344,9 +344,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 2 says: Premium allocation charge: 2% of the single premium",
    "ms": {
-    "listen": 498,
-    "verdict": 777,
-    "total": 1702
+    "listen": 608,
+    "verdict": 775,
+    "total": 1834
    }
   },
   {
@@ -362,9 +362,9 @@
    "rightLine": true,
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
    "ms": {
-    "listen": 461,
-    "verdict": 776,
-    "total": 1582
+    "listen": 462,
+    "verdict": 742,
+    "total": 1602
    }
   },
   {
@@ -379,9 +379,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 538,
-    "verdict": 744,
-    "total": 1722
+    "listen": 494,
+    "verdict": 783,
+    "total": 1694
    }
   },
   {
@@ -397,9 +397,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: यह योजना मुनाफे में हिस्सा नहीं लेती है। कोई बोनस नहीं दिया जाएगा।",
    "ms": {
-    "listen": 548,
-    "verdict": 830,
-    "total": 1763
+    "listen": 446,
+    "verdict": 796,
+    "total": 1678
    }
   },
   {
@@ -415,9 +415,9 @@
    "rightLine": true,
    "answer": "Page 1 says you pay every month, for 12 years. Where is \"every three months\" written?",
    "ms": {
-    "listen": 483,
-    "verdict": 775,
-    "total": 1680
+    "listen": 437,
+    "verdict": 823,
+    "total": 1694
    }
   },
   {
@@ -433,9 +433,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: पूरे प्रीमियम पेमेंट टर्म के लिए प्रीमियम की रकम फिक्स रहती है।",
    "ms": {
-    "listen": 462,
-    "verdict": 861,
-    "total": 1710
+    "listen": 1499,
+    "verdict": 1290,
+    "total": 3230
    }
   },
   {
@@ -451,9 +451,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 2 says: A grace period of 15 days is allowed for monthly premiums.",
    "ms": {
-    "listen": 492,
-    "verdict": 776,
-    "total": 1706
+    "listen": 484,
+    "verdict": 754,
+    "total": 1682
    }
   },
   {
@@ -469,9 +469,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पहली 3 पॉलिसी साल में कोई लोन नहीं मिलता है। उसके बाद, सरेंडर वैल्यू के 70% तक का लोन ब्याज के साथ लिया जा सकता है।",
    "ms": {
-    "listen": 465,
-    "verdict": 826,
-    "total": 1680
+    "listen": 483,
+    "verdict": 828,
+    "total": 1768
    }
   },
   {
@@ -486,9 +486,9 @@
    "line": null,
    "answer": "I can't confirm this from the paper. Ask them which page it is written on.",
    "ms": {
-    "listen": 538,
-    "verdict": 764,
-    "total": 1752
+    "listen": 695,
+    "verdict": 742,
+    "total": 1842
    }
   },
   {
@@ -504,9 +504,9 @@
    "rightLine": true,
    "answer": "हाँ, यह लिखा है। पेज 2 पर लिखा है: मासिक प्रीमियम के लिए 15 दिनों की ग्रेस पीरियड दी जाती है।",
    "ms": {
-    "listen": 591,
-    "verdict": 848,
-    "total": 1794
+    "listen": 489,
+    "verdict": 767,
+    "total": 1673
    }
   },
   {
@@ -522,9 +522,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 2 says: If premiums stop before two full years have been paid, the policy lapses and nothing is payable.",
    "ms": {
-    "listen": 531,
-    "verdict": 781,
-    "total": 1760
+    "listen": 443,
+    "verdict": 830,
+    "total": 1733
    }
   },
   {
@@ -539,9 +539,9 @@
    "line": null,
    "answer": "इस काग़ज़ से यह बात पक्की नहीं हो रही। उनसे पूछिए, यह किस पेज पर लिखा है?",
    "ms": {
-    "listen": 491,
-    "verdict": 855,
-    "total": 1720
+    "listen": 459,
+    "verdict": 781,
+    "total": 1657
    }
   },
   {
@@ -556,9 +556,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 492,
-    "verdict": 790,
-    "total": 1712
+    "listen": 519,
+    "verdict": 761,
+    "total": 1674
    }
   },
   {
@@ -574,9 +574,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: अगर आप कोई क्लेम नहीं करते हैं, तो पॉलिसी के साल के अंत में कोई पैसा वापस नहीं किया जाता।",
    "ms": {
-    "listen": 456,
-    "verdict": 858,
-    "total": 1693
+    "listen": 515,
+    "verdict": 741,
+    "total": 1674
    }
   },
   {
@@ -592,9 +592,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 3 says: The policy can be renewed for life.",
    "ms": {
-    "listen": 565,
-    "verdict": 732,
-    "total": 1742
+    "listen": 528,
+    "verdict": 758,
+    "total": 1751
    }
   },
   {
@@ -610,9 +610,9 @@
    "rightLine": true,
    "answer": "पूरी बात यह नहीं है। पेज 3 पर लिखा है: हर एक साल जब आप कोई क्लेम नहीं करते, तो आपका बीमित धन 10% बढ़ जाता है, जो अधिकतम 50% तक हो सकता है।",
    "ms": {
-    "listen": 556,
-    "verdict": 843,
-    "total": 1775
+    "listen": 557,
+    "verdict": 3451,
+    "total": 4441
    }
   },
   {
@@ -628,9 +628,9 @@
    "rightLine": true,
    "answer": "The paper says otherwise. Page 1 says: Room rent limit: Rs. 5,000 a day",
    "ms": {
-    "listen": 526,
-    "verdict": 753,
-    "total": 1750
+    "listen": 578,
+    "verdict": 842,
+    "total": 1844
    }
   },
   {
@@ -646,9 +646,9 @@
    "rightLine": true,
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: मोतियाबिंद की सर्जरी 24 महीने बाद कवर होती है, और हर आंख के लिए 40,000 रुपये तक।",
    "ms": {
-    "listen": 499,
-    "verdict": 838,
-    "total": 1744
+    "listen": 531,
+    "verdict": 786,
+    "total": 1742
    }
   },
   {
@@ -664,9 +664,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 1 says: Yearly premium: Rs. 18,000",
    "ms": {
-    "listen": 517,
-    "verdict": 758,
-    "total": 1733
+    "listen": 501,
+    "verdict": 757,
+    "total": 1685
    }
   },
   {
@@ -682,9 +682,9 @@
    "rightLine": true,
    "answer": "हाँ, यह लिखा है। पेज 3 पर लिखा है: मैटरनिटी और बच्चे के जन्म का खर्च कवर नहीं होता।",
    "ms": {
-    "listen": 523,
-    "verdict": 817,
-    "total": 1764
+    "listen": 484,
+    "verdict": 742,
+    "total": 1657
    }
   },
   {
@@ -700,9 +700,9 @@
    "rightLine": true,
    "answer": "Yes, this is written. Page 1 says: Policy period: 1 year",
    "ms": {
-    "listen": 447,
-    "verdict": 753,
-    "total": 1633
+    "listen": 484,
+    "verdict": 739,
+    "total": 1643
    }
   },
   {
@@ -718,9 +718,9 @@
    "rightLine": true,
    "answer": "पूरी बात यह नहीं है। पेज 1 पर लिखा है: एंबुलेंस: अस्पताल में हर बार रुकने पर Rs. 2,000 तक",
    "ms": {
-    "listen": 527,
-    "verdict": 857,
-    "total": 1778
+    "listen": 470,
+    "verdict": 714,
+    "total": 1616
    }
   },
   {
@@ -735,9 +735,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 493,
-    "verdict": 831,
-    "total": 1768
+    "listen": 533,
+    "verdict": 771,
+    "total": 1711
    }
   }
  ]

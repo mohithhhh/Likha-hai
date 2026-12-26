@@ -1,10 +1,12 @@
 // Splits a whole sales pitch into the separate promises in it, so each one can be checked on its own.
 import { askText, sarvam } from "./sarvam.ts";
-import type { Language } from "./answer.ts";
+import { forLanguageOf, WORDS, type Language } from "./lang/index.ts";
 import type { Kind } from "./verdict.ts";
 
 export const MOST_PROMISES = 8;
 const FEWEST_WORDS = 6;
+// Telugu, Tamil and Kannada say in one word what Hindi says in two.
+const LONG_WORDS = /[\p{Script=Telugu}\p{Script=Tamil}\p{Script=Kannada}]/u;
 const OWN_WORDS = 0.75;
 const SEPARATE = 0.45;
 const SMALL_TALK = 0.7;
@@ -30,14 +32,14 @@ Example. Text: "Basically it runs for thirty years, you pay for eight, and the c
 const wordsOf = (text: string) => text.normalize("NFC").toLowerCase().match(/[\p{L}\p{M}\p{N}%₹.,]+/gu)?.map((word) => word.replace(/[.,]+$/, "")).filter(Boolean) ?? [];
 
 /** Short sentences are always one promise, so most checks skip the splitting. */
-export const maybeSeveral = (said: string) => wordsOf(said).length >= FEWEST_WORDS;
+export const maybeSeveral = (said: string) => wordsOf(said).length >= (LONG_WORDS.test(said) ? FEWEST_WORDS - 2 : FEWEST_WORDS);
 
 /** Keeps only lines made of the seller's own words, so the model can't put a promise in their mouth. */
 export function keepOwnWords(reply: string, said: string): string[] {
   const spoken = new Set(wordsOf(said));
   const found: string[] = [];
   for (const row of reply.split("\n")) {
-    const text = row.match(/^\s*[-•*]\s+(.+)$/)?.[1].trim().replace(/^["“](.+)["”]$/, "$1").replace(/^(and|so|और|तो)[\s,]+/i, "").replace(/[।.,;]+$/, "");
+    const text = row.match(/^\s*[-•*]\s+(.+)$/)?.[1].trim().replace(/^["“](.+)["”]$/, "$1").replace(/^(and|so|और|तो|আর|এবং|आणि|మరియు|மற்றும்|ಮತ್ತು)[\s,]+/i, "").replace(/[।.,;]+$/, "");
     if (!text) continue;
     const words = wordsOf(text);
     if (words.length < 2) continue;
@@ -95,24 +97,18 @@ async function tidy(rows: string[], said: string): Promise<string[]> {
 /** Returns the promises in the order they were said. Fewer than two means it should be checked as it is. */
 export async function splitPitch(said: string): Promise<string[]> {
   if (!maybeSeveral(said)) return [said];
-  const rows = dropRepeats(keepOwnWords(await askText({ system: SYSTEM, user: said, maxTokens: 900 }), said));
+  const rows = dropRepeats(keepOwnWords(await askText({ system: forLanguageOf(said, SYSTEM), user: said, maxTokens: 900 }), said));
   const found = await tidy(rows, said);
   return found.length < 2 ? [said] : found;
 }
 
 /** The spoken summary: how many of each, then the first two answers where the paper says otherwise. */
 export function sumUp(items: { kind: Kind; answer: string }[], language: Language): string {
-  const count = (kind: Kind) => items.filter((item) => item.kind === kind).length;
-  const order = ["conflict", "conditional", "not_found", "agree"] as const;
-  const hi = language === "hi";
-  const parts = order.filter((kind) => count(kind)).map((kind) => {
-    const n = count(kind);
-    if (hi) return { conflict: `${n} काग़ज़ से अलग ${n > 1 ? "हैं" : "है"}`, conditional: `${n} में एक शर्त है`, agree: `${n} सही लिखी ${n > 1 ? "हैं" : "है"}`, not_found: `${n} पक्की नहीं हो सकी` }[kind];
-    return { conflict: `${n} ${n > 1 ? "don't" : "doesn't"} match the paper`, conditional: `${n} ${n > 1 ? "have" : "has"} a catch`, agree: `${n} ${n > 1 ? "are" : "is"} written`, not_found: `${n} I couldn't confirm` }[kind];
+  const words = WORDS[language].speech;
+  const counts = (["conflict", "conditional", "not_found", "agree"] as const).flatMap((kind) => {
+    const count = items.filter((item) => item.kind === kind).length;
+    return count ? [words.counts[kind](count)] : [];
   });
-  const wrong = items.filter((item) => item.kind === "conflict");
-  const read = wrong.slice(0, 2).map((item) => item.answer);
-  const more = wrong.length > 2 ? (hi ? "बाक़ी स्क्रीन पर देखिए।" : "See the rest on the screen.") : "";
-  const opening = hi ? `उन्होंने ${items.length} बातें कहीं। ${parts.join(", ")}।` : `They made ${items.length} promises. ${parts.join(", ")}.`;
-  return [opening, ...read, more].filter(Boolean).join(" ");
+  const wrong = items.filter((item) => item.kind === "conflict").map((item) => item.answer);
+  return [words.summary(items.length, counts.join(", ")), ...wrong.slice(0, 2), ...(wrong.length > 2 ? [words.rest] : [])].join(" ");
 }

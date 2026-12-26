@@ -1,18 +1,19 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Language } from "@/lib/answer.ts";
+import { isLanguage, type Language } from "@/lib/lang/index.ts";
 import type { Reply } from "@/lib/reply.ts";
-import { SAMPLES, type PaperId, type Suggestion } from "@/lib/samples.ts";
+import { ANY_PAPER, SAMPLES, type PaperId, type Suggestion } from "@/lib/samples.ts";
 import savedAnswers from "@/lib/saved.json";
 import savedPitches from "@/lib/saved-pitches.json";
 import { AddPaper } from "./AddPaper.tsx";
 import { Answer } from "./Answer.tsx";
 import { PaperView } from "./PaperView.tsx";
+import { LanguagePicker } from "./LanguagePicker.tsx";
 import { finished, type Pitch, repliesOf, Scorecard } from "./Scorecard.tsx";
 import { useOwnPaper } from "./useOwnPaper.ts";
 import { useRecorder } from "./useRecorder.ts";
 import { useVoice } from "./useVoice.ts";
-import { PROBLEMS, UI, verdictOf } from "./words.ts";
+import { isProblem, problemIn, UI, verdictOf } from "./words.ts";
 
 const SAVED = savedAnswers as unknown as Record<string, Reply>;
 const SAVED_PITCHES = savedPitches as Record<string, { answer: string; audio: string }>;
@@ -43,14 +44,6 @@ async function askServer(form: FormData, signal: AbortSignal, onBusy?: () => voi
   signal.throwIfAborted();
   return ask();
 }
-
-// Checked live, because we don't know what the visitor's paper says.
-const ANY_PAPER: Suggestion[] = [
-  { id: "own-once", text: { hi: "बस एक बार पैसा देना है।", en: "You only pay once." } },
-  { id: "own-fd", text: { hi: "यह बिल्कुल FD जैसा है।", en: "It's just like a fixed deposit." } },
-  { id: "own-anytime", text: { hi: "पैसा कभी भी निकाल सकते हैं।", en: "You can withdraw your money anytime." } },
-  { id: "own-guaranteed", text: { hi: "पूरी रक़म की गारंटी है।", en: "The full amount is guaranteed." } },
-];
 
 export function Checker() {
   const [paperId, setPaperId] = useState<PaperId | "own">("suraksha-bachat");
@@ -85,10 +78,14 @@ export function Checker() {
 
   useEffect(() => {
     try {
-      if (localStorage.getItem(REMEMBER) === "en") setLanguage("en");
+      const chosen = localStorage.getItem(REMEMBER);
+      if (isLanguage(chosen)) return setLanguage(chosen);
     } catch {
-      // Private windows may refuse storage. Hindi is fine.
+      // Private windows may refuse storage.
     }
+    // Many phones here are set to English by default, so that alone doesn't mean the person wants English.
+    const phone = navigator.languages.map((code) => code.slice(0, 2)).find((code) => code !== "en" && isLanguage(code));
+    if (phone) setLanguage(phone as Language);
   }, []);
   useEffect(() => {
     document.documentElement.lang = language;
@@ -182,7 +179,7 @@ export function Checker() {
         const { promises, left } = body as { promises: string[]; left: number };
         void checkPitch({ parts: promises.map((text) => ({ text, reply: null })), left, language: answerIn, summary: null });
       } else if (ok) show({ reply: body as Reply, language: answerIn });
-      else setProblem(body.error in PROBLEMS ? body.error : "failed");
+      else setProblem(isProblem(body.error) ? body.error : "failed");
     } catch {
       if (request.current === mine) setProblem("failed");
     } finally {
@@ -300,10 +297,7 @@ export function Checker() {
       {flood && <div className="flood" key={flood} aria-hidden />}
       <header>
         <h1><span>{ui.brand}</span></h1>
-        <div className="switch" role="group" aria-label={ui.language}>
-          <button type="button" lang="hi" aria-pressed={language === "hi"} onClick={() => chooseLanguage("hi")}>हिन्दी</button>
-          <button type="button" lang="en" aria-pressed={language === "en"} onClick={() => chooseLanguage("en")}>English</button>
-        </div>
+        <LanguagePicker language={language} label={ui.language} onChoose={chooseLanguage} />
       </header>
 
       <nav className="papers" aria-label={ui.policy}>
@@ -316,7 +310,7 @@ export function Checker() {
       <div className="stage" ref={stage}>
         {!ready ? <AddPaper own={own} language={language} /> : (
           <div className="talkback">
-            {problem && <p className="problem" role="alert">{PROBLEMS[problem][language]}</p>}
+            {problem && <p className="problem" role="alert">{problemIn(problem, language)}</p>}
             {checking && <p className="checking" role="status"><span>{waiting ? ui.waiting : ui.checking}</span></p>}
             {pitch && !shown && (
               <Scorecard
@@ -361,7 +355,7 @@ export function Checker() {
                   {earlier.map((item) => (
                     <li key={item.reply.said}>
                       <button type="button" onClick={() => openEntry(item, language)}>
-                        <i className={item.reply.kind} aria-hidden /> <span>{item.sample ? SAVED[`${item.sample}-${language}`].said : item.reply.said}</span> <em>{verdictOf(item.reply)[language]}</em>
+                        <i className={item.reply.kind} aria-hidden /> <span>{item.sample ? SAVED[`${item.sample}-${language}`].said : item.reply.said}</span> <em>{verdictOf(item.reply, language)}</em>
                       </button>
                     </li>
                   ))}

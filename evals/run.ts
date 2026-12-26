@@ -2,11 +2,12 @@
 // Usage: npm run eval -- practice   or   npm run eval -- test   or   npm run eval -- test100   or   npm run eval -- test40
 import fs from "node:fs";
 import { checkPromise, listen, say } from "../lib/check.ts";
+import { LANGUAGES, type Language } from "../lib/lang/index.ts";
 import { loadPaper } from "../lib/load.ts";
 import { sarvam } from "../lib/sarvam.ts";
 import type { Kind } from "../lib/verdict.ts";
 
-type Item = { id: string; paper: string; lang: "hi" | "en"; expect: Kind; say: string; noise?: boolean; lines?: string[] };
+type Item = { id: string; paper: string; lang: Language; expect: Kind; say: string; noise?: boolean; lines?: string[] };
 const set = process.argv[2] ?? "practice";
 const items: Item[] = JSON.parse(fs.readFileSync(new URL(`./${set}.json`, import.meta.url), "utf8"));
 const VOICES = {
@@ -17,6 +18,14 @@ const VOICES = {
 const MORE_VOICES = {
   hi: ["aditya_hi_sales", "aparna_hi_customer", "manan_hi_conversational", "ishita_hi_banking", "kabir_hi_conversational"],
   en: ["dev_en_recovery", "neha_en_customer", "amelia_en_conversational", "deven_en_conversation", "aparna_en_companion"],
+};
+// The other languages use voices that the app itself never answers with.
+const NEW_VOICES: Partial<Record<Language, string[]>> = {
+  bn: ["arnab_bn_conversation"],
+  mr: ["nilesh_mr_conversation", "ritu_mr_insurance"],
+  te: ["pooja_te_conversation", "tarun_te_narration"],
+  ta: ["vijay_ta_narration", "aravind_ta_ads"],
+  kn: ["chetan_kn_conversation", "suchitra_kn_narration"],
 };
 const LOUDER = 10 ** (10 / 20); // Speech is 10 dB louder than the noise.
 
@@ -50,12 +59,19 @@ const folder = new URL("./audio/", import.meta.url);
 fs.mkdirSync(folder, { recursive: true });
 fs.mkdirSync(new URL("./results/", import.meta.url), { recursive: true });
 
+function voiceFor({ lang }: Item, index: number): string {
+  const others = NEW_VOICES[lang];
+  if (others) return others[index % others.length];
+  const language = lang as "hi" | "en";
+  return ["test100", "test40"].includes(set) ? MORE_VOICES[language][Math.floor(index / 2) % 5] : VOICES[language][index % 3];
+}
+
 async function clip(item: Item, index: number): Promise<URL> {
   const file = new URL(`${item.id}.wav`, folder);
   if (!fs.existsSync(file)) {
     const made = await sarvam().textToSpeech.convert({
-      text: item.say, model: "bulbul:v4-flash", language_code: item.lang === "hi" ? "hi-IN" : "en-IN",
-      speaker: (["test100", "test40"].includes(set) ? MORE_VOICES[item.lang][Math.floor(index / 2) % 5] : VOICES[item.lang][index % 3]) as never, output_audio_codec: "wav",
+      text: item.say, model: "bulbul:v4-flash", language_code: LANGUAGES[item.lang].code as never,
+      speaker: voiceFor(item, index) as never, output_audio_codec: "wav",
     });
     const wav = Buffer.from(made.audios.join(""), "base64");
     fs.writeFileSync(file, item.noise ? withNoise(wav) : wav);

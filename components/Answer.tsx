@@ -1,11 +1,11 @@
 "use client";
-import type { Language } from "@/lib/answer.ts";
+import { WORDS, type Language } from "@/lib/lang/index.ts";
 import { shortRupees } from "@/lib/numbers.ts";
 import type { Reply } from "@/lib/reply.ts";
 import type { PagePicture } from "./PaperView.tsx";
 import { AskSeller } from "./AskSeller.tsx";
 import { Snippet } from "./Snippet.tsx";
-import { aboutIn, rupeesIn, UI, verdictOf } from "./words.ts";
+import { rupeesIn, UI, verdictOf } from "./words.ts";
 
 type Props = {
   reply: Reply; language: Language; playing: boolean; blocked: boolean; picture?: PagePicture;
@@ -15,7 +15,7 @@ type Props = {
 export function Answer({ reply, language, playing, blocked, picture, onPlay, onStop, onOpen }: Props) {
   const ui = UI[language];
   const { line, stamp } = reply;
-  const verdict = verdictOf(reply)[language];
+  const verdict = verdictOf(reply, language);
   return (
     <section className="answer" aria-live="polite">
       <div className="top">
@@ -37,13 +37,13 @@ export function Answer({ reply, language, playing, blocked, picture, onPlay, onS
               <svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden><path pathLength="1" d="M128 7C72 1 9 14 6 41c-3 27 58 34 104 32 50-2 86-15 84-38C192 11 128 3 62 13" /></svg>
             </dd></div>
           </dl>
-          {stamp.about && <p>{aboutIn(stamp.about, language)}</p>}
+          {stamp.about && <p>{WORDS[language].about[stamp.about]}</p>}
         </div>
       )}
       {line ? (
         <figure className="proof">
           <blockquote>
-            <p><mark lang={language === "hi" && line.hindi ? "hi" : "en"}>{(language === "hi" && line.hindi) || line.text}</mark></p>
+            <p><mark lang={line.translated ? language : "en"}>{line.translated ?? line.text}</mark></p>
           </blockquote>
           {picture && line.area && <Snippet picture={picture} area={line.area} alt={line.text} />}
           <figcaption><span>{ui.page(line.page)}</span> <button type="button" className="open" onClick={onOpen}>{ui.open}</button></figcaption>

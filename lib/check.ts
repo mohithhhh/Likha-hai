@@ -6,6 +6,7 @@ import { findFacts, type Facts } from "./facts.ts";
 import { askPrism } from "./judge.ts";
 import { numbered, readLines, type Line } from "./paper.ts";
 import { sarvam } from "./sarvam.ts";
+import { ALL_LANGUAGES, LANGUAGES } from "./lang/index.ts";
 import { translateLines } from "./translate.ts";
 import { decide, type Opinion, type Verdict } from "./verdict.ts";
 
@@ -18,16 +19,12 @@ export const KEYTERMS = [
   "bonus", "sum assured", "nominee", "loan", "single premium", "return", "risk",
 ];
 
-const VOICES: Record<Language, { code: "hi-IN" | "en-IN"; speaker: string }> = {
-  hi: { code: "hi-IN", speaker: "ritu_hi_customer_warm" },
-  en: { code: "en-IN", speaker: "roopa_en_conversational" },
-};
-
 /** Reads a paper once. The result can be saved and used for any number of checks. */
 export async function preparePaper(file: string, name: string): Promise<Paper> {
   const lines = numbered(await readLines(fs.createReadStream(file)));
-  const [facts, translated] = await Promise.all([findFacts(lines), translateLines(lines, "hi")]);
-  return { name, lines: translated, facts };
+  let translated = lines;
+  for (const language of ALL_LANGUAGES) if (language !== "en") translated = await translateLines(translated, language);
+  return { name, lines: translated, facts: await findFacts(lines) };
 }
 
 export async function listen(audio: Parameters<ReturnType<typeof sarvam>["speechToText"]["transcribe"]>[0]["file"]) {
@@ -36,7 +33,7 @@ export async function listen(audio: Parameters<ReturnType<typeof sarvam>["speech
   });
   const text = result.transcript.trim();
   if (!text) throw new Error("No speech was heard.");
-  return { text, language: (result.language_code === "en-IN" ? "en" : "hi") as Language };
+  return { text, language: ALL_LANGUAGES.find((language) => LANGUAGES[language].code === result.language_code) ?? ("hi" as Language) };
 }
 
 const factLines = (facts: Facts) => [...facts.numbers, ...(facts.frequency ? [facts.frequency] : [])].map((fact) => fact.line);
@@ -46,17 +43,17 @@ export async function checkPromise(said: string, paper: Paper, language: Languag
   const opinion = await askPrism(claim.english, paper.lines, factLines(paper.facts));
   const verdict = decide(claim, paper.facts, opinion, paper.lines);
   // Sample papers are translated beforehand. For a visitor's own paper, translate only the line we show.
-  if (language === "hi" && verdict.line && !verdict.line.translations?.hi) {
-    [verdict.line] = await translateLines([verdict.line], "hi").catch(() => [verdict.line!]);
+  if (language !== "en" && verdict.line && !verdict.line.translations?.[language]) {
+    [verdict.line] = await translateLines([verdict.line], language).catch(() => [verdict.line!]);
   }
   return { said, claim, opinion, verdict, answer: speak(verdict, paper.facts, language), language };
 }
 
 /** Streams the spoken answer as MP3, so it can start playing before it is finished. */
 export async function say(answer: string, language: Language): Promise<ReadableStream<Uint8Array>> {
-  const { code, speaker } = VOICES[language];
+  const { code, speaker } = LANGUAGES[language];
   const response = await sarvam().textToSpeech.convertStream({
-    text: answer, model: "bulbul:v4-flash", language_code: code, speaker: speaker as never, output_audio_codec: "mp3",
+    text: answer, model: "bulbul:v4-flash", language_code: code as never, speaker: speaker as never, output_audio_codec: "mp3",
   });
   const stream = response.stream();
   if (!stream) throw new Error("Bulbul returned no audio.");

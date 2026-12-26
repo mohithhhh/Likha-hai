@@ -3,7 +3,7 @@ import { useState } from "react";
 import type { Language } from "@/lib/answer.ts";
 import { MOST_PAGES } from "./pages.ts";
 import type { useOwnPaper } from "./useOwnPaper.ts";
-import { PROBLEMS, UI } from "./words.ts";
+import { problemIn, UI } from "./words.ts";
 
 type Props = { own: ReturnType<typeof useOwnPaper>; language: Language };
 
@@ -24,7 +24,7 @@ export function AddPaper({ own, language }: Props) {
     <section className="add" aria-label={ui.addTitle}>
       <h2>{pages.length === 0 ? ui.addTitle : stage === "reading" ? ui.reading(done, pages.length) : ui.added(pages.length)}</h2>
       {pages.length === 0 && <p>{ui.addText}</p>}
-      {own.problem && <p className="problem" role="alert">{(PROBLEMS[own.problem] ?? PROBLEMS.unreadable)[language]}</p>}
+      {own.problem && <p className="problem" role="alert">{problemIn(own.problem, language, "unreadable")}</p>}
       {left > 0 && <p className="caution">{ui.limit(MOST_PAGES, left)}</p>}
 
       {locked ? (

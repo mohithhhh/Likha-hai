@@ -1,14 +1,17 @@
 // What the server sends to the screen. Kept small, and shared by the live and saved answers.
 import type { Result } from "./check.ts";
+import type { Words } from "./lang/shape.ts";
 import type { Kind, Verdict } from "./verdict.ts";
+
+type About = keyof Words["about"];
 
 export type Reply = {
   said: string;
   kind: Kind;
   unsure: boolean;
   answer: string;
-  line: { id: string; page: number; text: string; hindi: string | null; area: [number, number, number, number] | null } | null;
-  stamp: { said: number; written: number; about: string } | null;
+  line: { id: string; page: number; text: string; translated: string | null; area: [number, number, number, number] | null } | null;
+  stamp: { said: number; written: number; about: About | null } | null;
   /** Where the spoken answer can be played from. */
   audio: string;
 };
@@ -22,24 +25,24 @@ export function areaOf(line: NonNullable<Verdict["line"]>): [number, number, num
   return [left, top + (bottom - top) * from, right, top + (bottom - top) * to];
 }
 
-const STAMP_ABOUT: Record<string, string> = {
-  frequency: "Total premiums over the full term",
-  payment_years: "Total premiums over the full term",
-  total_premium: "Total premiums over the full term",
-  premium: "Each premium",
-  sum_assured: "Life cover",
-  maturity: "Money at maturity",
+const STAMP_ABOUT: Record<string, About> = {
+  frequency: "total",
+  payment_years: "total",
+  total_premium: "total",
+  premium: "premium",
+  sum_assured: "cover",
+  maturity: "maturity",
 };
 
-export function toReply({ said, verdict, answer }: Result, audio: string): Reply {
+export function toReply({ said, verdict, answer, language }: Result, audio: string): Reply {
   const { line, stamp, comparison } = verdict;
   return {
     said,
     kind: verdict.kind,
     unsure: verdict.reason === "unsure",
     answer,
-    line: line && { id: line.id, page: line.page, text: line.text, hindi: line.translations?.hi ?? null, area: areaOf(line) },
-    stamp: stamp && { ...stamp, about: STAMP_ABOUT[comparison?.about ?? ""] ?? "" },
+    line: line && { id: line.id, page: line.page, text: line.text, translated: line.translations?.[language] ?? null, area: areaOf(line) },
+    stamp: stamp && { ...stamp, about: STAMP_ABOUT[comparison?.about ?? ""] ?? null },
     audio,
   };
 }

@@ -1,6 +1,7 @@
 // Turns what the seller said into one clear claim that can be compared with the paper.
 import { FREQUENCIES, type Frequency } from "./facts.ts";
 import { numbersIn } from "./numbers.ts";
+import { forLanguageOf } from "./lang/index.ts";
 import { askText } from "./sarvam.ts";
 
 export const CLAIM_FIELDS = [
@@ -105,5 +106,5 @@ export function parseClaim(text: string): Claim {
 }
 
 export async function readClaim(said: string): Promise<Claim> {
-  return parseClaim(await askText({ system: SYSTEM, user: said, maxTokens: 300 }));
+  return parseClaim(await askText({ system: forLanguageOf(said, SYSTEM), user: said, maxTokens: 300 }));
 }

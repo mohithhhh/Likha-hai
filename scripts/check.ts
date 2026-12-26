@@ -3,6 +3,7 @@
 //        npm run check -- suraksha-bachat samples/audio/pay-once-hi.wav
 import fs from "node:fs";
 import { checkPromise, listen, say } from "../lib/check.ts";
+import { ALL_LANGUAGES, LANGUAGES } from "../lib/lang/index.ts";
 import { loadPaper } from "../lib/load.ts";
 import { shortRupees } from "../lib/numbers.ts";
 
@@ -21,7 +22,7 @@ const LABELS = {
 const paper = loadPaper(name);
 const heard = fs.existsSync(input)
   ? await listen(fs.createReadStream(input))
-  : { text: input, language: /[\u0900-\u097F]/.test(input) ? ("hi" as const) : ("en" as const) };
+  : { text: input, language: ALL_LANGUAGES.find((language) => language !== "en" && LANGUAGES[language].script.test(input)) ?? ("en" as const) };
 const { verdict, answer, language } = await checkPromise(heard.text, paper, heard.language);
 
 console.log(`We heard:  ${heard.text}`);

@@ -6,7 +6,7 @@
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
-body { background: var(--yellow); color: var(--ink); font: 450 17px/1.4 "Anek Devanagari Variable", system-ui, sans-serif; overscroll-behavior: none; }
+body { background: var(--yellow); color: var(--ink); font: 450 17px/1.4 "Anek Devanagari Variable", "Anek Bangla Variable", "Anek Telugu Variable", "Anek Tamil Variable", "Anek Kannada Variable", system-ui, sans-serif; overscroll-behavior: none; }
 button, input, textarea { font: inherit; color: inherit; }
 button { border: 0; cursor: pointer; touch-action: manipulation; }
 h1, h2 { text-wrap: balance; }
@@ -14,7 +14,7 @@ ul { list-style: none; padding: 0; }
 :focus-visible { outline: 3px solid var(--pen); outline-offset: 3px; }
 /* This font sits high in its line, so labels need a nudge to look centred. */
 .switch button, .papers button, .replay, .close, .ask textarea, .ask form button, .talk b { padding-top: 5px; }
-h2:lang(hi) { line-height: 1.16 !important; letter-spacing: 0 !important; }
+h2:not(:lang(en)) { line-height: 1.16 !important; letter-spacing: 0 !important; }
 
 .app { height: 100dvh; display: grid; grid-template: "head" auto "papers" auto "stage" minmax(0, 1fr) "ask" auto / minmax(0, 1fr); position: relative; isolation: isolate; overflow: hidden; background: var(--field); transition: background-color 0s 0.6s; }
 .app.idle { transition: none; }
@@ -26,9 +26,13 @@ h2:lang(hi) { line-height: 1.16 !important; letter-spacing: 0 !important; }
 header { grid-area: head; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: max(14px, env(safe-area-inset-top)) 20px 10px; }
 h1 { font-size: 27px; font-weight: 800; line-height: 1; white-space: nowrap; }
 h1 span { display: block; padding: 9px 12px 3px; background: var(--card); border-radius: 14px 14px 14px 3px; }
-.switch { display: flex; padding: 4px; border-radius: 99px; background: rgb(23 18 31 / 0.12); }
+.switch { position: relative; z-index: 5; }
 .switch button { min-height: 40px; padding-inline: 14px; border-radius: 99px; background: none; font-size: 15px; font-weight: 650; }
-.switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.switch .current { display: flex; align-items: center; gap: 8px; min-height: 46px; background: var(--ink); color: #fff; }
+.switch i { font-style: normal; opacity: 0.6; } .switch svg { margin-top: -4px; }
+.languages { position: absolute; top: calc(100% + 8px); right: 0; width: 264px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; border-radius: 24px 6px 24px 24px; background: #fff; box-shadow: 0 18px 50px rgb(23 18 31 / 0.28); animation: rise 0.2s both; }
+.languages button { min-height: 52px; font-size: 18px; border-radius: 16px; background: #f0eef5; }
+.languages button[aria-pressed="true"] { background: var(--pen); color: #fff; }
 
 .papers { grid-area: papers; display: flex; gap: 6px; padding: 4px 20px 8px; overflow-x: auto; scrollbar-width: none; }
 .papers button { flex: none; min-height: 44px; padding-inline: 13px; border-radius: 99px; background: none; box-shadow: inset 0 0 0 2px var(--ink); font-size: 15.5px; font-weight: 600; white-space: nowrap; }
@@ -200,3 +204,9 @@ figcaption span { padding-top: 4px; }
   .desk { padding: 0 36px 0 0; } .sheet:last-child { margin-bottom: 24px; } .sheet { border-radius: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; } }
+/* Tamil words run long, so its big type is a step smaller. */
+.intro h2:lang(ta) { font-size: clamp(30px, 8.8vw, 44px); }
+.answer h2:lang(ta), .score h2:lang(ta) { font-size: clamp(30px, 9vw, 48px); }
+.fact dd:lang(ta) { font-size: 30px; } .told dd:lang(ta) { font-size: 20px; }
+@media (min-width: 900px) { .fact dd:lang(ta) { font-size: 42px; } .told dd:lang(ta) { font-size: 26px; } }
+.fact dd:lang(te), .fact dd:lang(kn) { font-size: 36px; }

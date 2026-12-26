@@ -1,0 +1,259 @@
+{
+ "total": {
+  "promises": 27,
+  "found": 27,
+  "correct": 24,
+  "extra": 0,
+  "wronglyRed": 0,
+  "wronglyGreen": 0,
+  "lies": 13,
+  "liesCaught": 11
+ },
+ "results": [
+  {
+   "id": "R01",
+   "heard": "अरे भाभी जी, tension मत लीजिए, 2 साल premium भर दीजिए बस, बाकी company संभाल लेगी। 20 साल बाद 10.5 लाख तो पक्का मिलेगा, और साथ में एक mixer grinder free दे रहे हैं।",
+   "checked": [
+    {
+     "has": "दो साल|2 साल",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "tension मत लीजिए, 2 साल premium भर दीजिए बस, बाकी company संभाल लेगी",
+     "line": "Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums."
+    },
+    {
+     "has": "साढ़े दस|10.5|10,50,000",
+     "expect": "agree",
+     "got": "agree",
+     "said": "20 साल बाद 10.5 लाख तो पक्का मिलेगा",
+     "line": "Guaranteed maturity benefit: Rs. 10,50,000"
+    },
+    {
+     "has": "mixer|मिक्सर",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "साथ में एक mixer grinder free दे रहे हैं",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R02",
+   "heard": "Trust me on this one. The premium is one lakh a year, bonuses are guaranteed every year, and if you skip the first two years, nothing happens to the policy.",
+   "checked": [
+    {
+     "has": "one lakh|1 lakh|1,00,000",
+     "expect": "agree",
+     "got": "agree",
+     "said": "The premium is one lakh a year",
+     "line": "Annualised premium: Rs. 1,00,000"
+    },
+    {
+     "has": "bonus",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "bonuses are guaranteed every year",
+     "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed."
+    },
+    {
+     "has": "skip|two years|2 years",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "if you skip the first two years, nothing happens to the policy",
+     "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R03",
+   "heard": "ये policy 10 साल की है। Lock-in सिर्फ़ 1 साल का है। Market गिरा तो भी आपका पैसा नहीं घटेगा और साल में 12 बार fund switch free है।",
+   "checked": [
+    {
+     "has": "दस साल|10 साल",
+     "expect": "agree",
+     "got": "agree",
+     "said": "ये policy 10 साल की है",
+     "line": "Policy term: 10 years"
+    },
+    {
+     "has": "lock",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Lock-in सिर्फ़ 1 साल का है",
+     "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period."
+    },
+    {
+     "has": "market|मार्केट",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Market गिरा तो भी आपका पैसा नहीं घटेगा",
+     "line": "The value of units can go up or down with the market. You may receive less than the premium you paid."
+    },
+    {
+     "has": "switch|स्विच",
+     "expect": "agree",
+     "got": "agree",
+     "said": "साल में 12 बार fund switch free है",
+     "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R04",
+   "heard": "There are no charges in this plan and your spouse is covered as well. After 5 years, you can take out as much as you want.",
+   "checked": [
+    {
+     "has": "charge",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "There are no charges in this plan",
+     "line": "Premium allocation charge: 2% of the single premium"
+    },
+    {
+     "has": "spouse",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "your spouse is covered as well",
+     "line": null
+    },
+    {
+     "has": "five|5",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "After 5 years, you can take out as much as you want",
+     "line": "After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R05",
+   "heard": "15 साल की policy है, premium 12 साल भरना है, nominee कभी भी बदल सकते हैं और late होने पर 3 महीने का time मिलता है।",
+   "checked": [
+    {
+     "has": "पंद्रह|15",
+     "expect": "agree",
+     "got": "agree",
+     "said": "15 साल की policy है",
+     "line": "Policy term: 15 years"
+    },
+    {
+     "has": "बारह|12",
+     "expect": "agree",
+     "got": "agree",
+     "said": "premium 12 साल भरना है",
+     "line": "Premium payment term: 12 years"
+    },
+    {
+     "has": "nominee|नॉमिनी",
+     "expect": "agree",
+     "got": "agree",
+     "said": "nominee कभी भी बदल सकते हैं",
+     "line": "The nominee can be changed at any time by written request."
+    },
+    {
+     "has": "तीन|3",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "late होने पर 3 महीने का time मिलता है",
+     "line": "A grace period of 15 days is allowed for monthly premiums."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R06",
+   "heard": "If you stop paying after one year, you still get your money back. The loan is available from the first month, and there is a discount if you pay online.",
+   "checked": [
+    {
+     "has": "stop",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "If you stop paying after one year, you still get your money back",
+     "line": "If premiums stop before two full years have been paid, the policy lapses and nothing is payable."
+    },
+    {
+     "has": "loan",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "The loan is available from the first month",
+     "line": "No loan is available in the first 3 policy years. After that, a loan of up to 70% of the surrender value may be taken, with interest."
+    },
+    {
+     "has": "online",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "there is a discount if you pay online",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R07",
+   "heard": "5,00,000 का cover है, claim में आपको कुछ नहीं देना पड़ेगा और delivery का hospital खर्चा भी इसी में है। 60 साल के बाद भी renew होता रहेगा।",
+   "checked": [
+    {
+     "has": "पाँच लाख|5 लाख|5,00,000",
+     "expect": "agree",
+     "got": "agree",
+     "said": "5,00,000 का cover है",
+     "line": "Sum insured: Rs. 5,00,000 for the policy year"
+    },
+    {
+     "has": "कुछ नहीं",
+     "expect": "conflict",
+     "got": "conditional",
+     "said": "claim में आपको कुछ नहीं देना पड़ेगा",
+     "line": "Co-payment: You pay 20% of every claim"
+    },
+    {
+     "has": "delivery|डिलीवरी",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "delivery का hospital खर्चा भी इसी में है",
+     "line": "Maternity and childbirth expenses are not covered."
+    },
+    {
+     "has": "renew|रिन्यू",
+     "expect": "agree",
+     "got": "not_found",
+     "said": "60 साल के बाद भी renew होता रहेगा",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "R08",
+   "heard": "You can take any room you like in the hospital, dental treatment is covered, and old illnesses are covered from the first day itself.",
+   "checked": [
+    {
+     "has": "room",
+     "expect": "conflict",
+     "got": "not_found",
+     "said": "You can take any room you like in the hospital",
+     "line": null
+    },
+    {
+     "has": "dental",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "dental treatment is covered",
+     "line": "Dental treatment is not covered unless it is needed because of an accident."
+    },
+    {
+     "has": "illness",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "old illnesses are covered from the first day itself",
+     "line": "Illnesses you already have when you buy the policy are covered only after 36 months of continuous cover."
+    }
+   ],
+   "extra": []
+  }
+ ]
+}

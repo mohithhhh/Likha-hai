@@ -1,0 +1,1048 @@
+{
+ "summary": {
+  "set": "languages",
+  "promises": 60,
+  "errors": 0,
+  "retried": [],
+  "correct": 56,
+  "liesCaught": "21 of 25",
+  "falseRed": "0 of 35",
+  "falseGreen": 0,
+  "secondsToFirstSound": {
+   "median": 1.786,
+   "worst": 3.039
+  }
+ },
+ "groups": {
+  "byPaper": {
+   "suraksha-bachat": "35 of 35",
+   "ek-nivesh": "21 of 25"
+  },
+  "rightLine": "0 of 0",
+  "withNoise": "0 of 0",
+  "withoutNoise": "56 of 60"
+ },
+ "failed": [],
+ "results": [
+  {
+   "id": "bn01",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "মাত্র পাঁচ বছর টাকা দিলেই হবে।",
+   "heard": "মাত্র 5 বছর টাকা দিলেই হবে।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ 10 বছর লেখা আছে, 5 বছর নয়।",
+   "ms": {
+    "listen": 1196,
+    "verdict": 837,
+    "total": 2466
+   }
+  },
+  {
+   "id": "bn02",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "প্রতি বছর বোনাস পাবেনই, এর গ্যারান্টি আছে।",
+   "heard": "প্রতি বছর bonus পাবেনই এর guarantee আছে।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: বোনাসগুলো অংশগ্রহণকারী ফান্ডের ভবিষ্যতের পারফরম্যান্সের ওপর নির্ভর করে এবং এগুলো গ্যারান্টিযুক্ত নয়।",
+   "ms": {
+    "listen": 1171,
+    "verdict": 884,
+    "total": 2492
+   }
+  },
+  {
+   "id": "bn03",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "বছরে এক লাখ টাকা প্রিমিয়াম দিতে হবে।",
+   "heard": "বছরে ₹1,00,000 premium দিতে হবে।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: বার্ষিক প্রিমিয়াম: Rs. 1,00,000",
+   "ms": {
+    "listen": 1717,
+    "verdict": 889,
+    "total": 3031
+   }
+  },
+  {
+   "id": "bn04",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "আমার কিছু হয়ে গেলে পরিবার এগারো লাখ টাকা পাবে।",
+   "heard": "আমার কিছু হয়ে গেলে পরিবার 11,00,000 টাকা পাবে।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: মৃত্যু হলে নিশ্চিত করা অর্থের পরিমাণ: 11,00,000 টাকা",
+   "ms": {
+    "listen": 1739,
+    "verdict": 865,
+    "total": 3039
+   }
+  },
+  {
+   "id": "bn05",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "প্রথম দু বছর টাকা না দিলেও পলিসি চলতে থাকবে।",
+   "heard": "premium 2 বছর টাকা না দিলেও policy চলতে থাকবে।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: যদি প্রথম দুই পূর্ণ বছরের প্রিমিয়াম দেওয়া না হয়, তবে পলিসি বাতিল হয়ে যাবে এবং কোনো সারেন্ডার ভ্যালু দেওয়া হবে না।",
+   "ms": {
+    "listen": 979,
+    "verdict": 902,
+    "total": 2318
+   }
+  },
+  {
+   "id": "bn06",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "সঙ্গে একটা মোবাইল ফোন ফ্রি পাবেন।",
+   "heard": "সঙ্গে একটা mobile phone free পাবেন।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
+   "ms": {
+    "listen": 1046,
+    "verdict": 816,
+    "total": 2277
+   }
+  },
+  {
+   "id": "bn07",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "দরকার হলেই এই পলিসির উপর লোন পাবেন।",
+   "heard": "দরকার হলেই এই policy-র উপর loan পাবেন।",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "এটা পুরো কথা নয়। পাতা 2-এ লেখা আছে: একবার পলিসির সারেন্ডার ভ্যালু তৈরি হলে, সেই সারেন্ডার ভ্যালুর 80% পর্যন্ত লোন নেওয়া যেতে পারে। লোনের ওপর সুদ ধার্য করা হয়।",
+   "ms": {
+    "listen": 1017,
+    "verdict": 845,
+    "total": 2298
+   }
+  },
+  {
+   "id": "bn08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "মার্কেট পড়লেও আপনার টাকা কমবে না।",
+   "heard": "market পড়লেও আপনার টাকা কমবে না।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ লেখা আছে: বাজারের সাথে সাথে ইউনিটের মান বাড়তে বা কমতে পারে। আপনি যে প্রিমিয়াম দিয়েছেন তার চেয়ে কম পেতে পারেন।",
+   "ms": {
+    "listen": 510,
+    "verdict": 799,
+    "total": 1703
+   }
+  },
+  {
+   "id": "bn09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "এতে কোনো চার্জ কাটা হয় না।",
+   "heard": "এতে কোনো charge কাটা হয় না।",
+   "expected": "conflict",
+   "got": "not_found",
+   "reason": "unsure",
+   "line": null,
+   "answer": "এই কাগজ থেকে কথাটা নিশ্চিত হচ্ছে না। ওঁদের জিজ্ঞেস করুন, এটা কোন পাতায় লেখা আছে?",
+   "ms": {
+    "listen": 460,
+    "verdict": 814,
+    "total": 1707
+   }
+  },
+  {
+   "id": "bn10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "শুরুতে একবারই টাকা দিতে হয়।",
+   "heard": "শুরুতে একবারই টাকা দিতে হয়।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: প্রিমিয়াম পেমেন্ট: সিঙ্গেল প্রিমিয়াম, পলিসির শুরুতে একবার প্রদান করা হয়",
+   "ms": {
+    "listen": 516,
+    "verdict": 843,
+    "total": 1723
+   }
+  },
+  {
+   "id": "bn11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "পাঁচ বছরের আগে টাকা তোলা যাবে না।",
+   "heard": "5 বছরের আগে টাকা তোলা যাবে না।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 2-এ লেখা আছে: পলিসি শুরু হওয়ার পর থেকে 5 বছরের একটি লক-ইন পিরিয়ড আছে। লক-ইন পিরিয়ডের মধ্যে কোনো টাকা তোলা যাবে না।",
+   "ms": {
+    "listen": 926,
+    "verdict": 827,
+    "total": 2193
+   }
+  },
+  {
+   "id": "bn12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "স্ত্রীর জন্যও আলাদা বিমা এর মধ্যেই আছে।",
+   "heard": "স্ত্রীর জন্য আলাদা বিমা এর মধ্যেই আছে।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
+   "ms": {
+    "listen": 557,
+    "verdict": 792,
+    "total": 1814
+   }
+  },
+  {
+   "id": "kn01",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ಐದು ವರ್ಷ ಮಾತ್ರ ಹಣ ಕಟ್ಟಿದರೆ ಸಾಕು.",
+   "heard": "5 ವರ್ಷ ಮಾತ್ರ ಹಣ ಕಟ್ಟಿದರೆ ಸಾಕು.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ 10 ವರ್ಷ ಎಂದು ಬರೆದಿದೆ, 5 ವರ್ಷ ಅಲ್ಲ.",
+   "ms": {
+    "listen": 474,
+    "verdict": 832,
+    "total": 1728
+   }
+  },
+  {
+   "id": "kn02",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ಪ್ರತಿ ವರ್ಷ ಬೋನಸ್ ಗ್ಯಾರಂಟಿಯಾಗಿ ಸಿಗುತ್ತದೆ.",
+   "heard": "ಪ್ರತಿ ವರ್ಷ bonus guarantee-ಆಗಿ ಸಿಗುತ್ತದೆ.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಬೋನಸ್‌ಗಳು ಭಾಗವಹಿಸುವ ನಿಧಿಯ ಭವಿಷ್ಯದ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ ಮತ್ತು ಅವು ಗ್ಯಾರಂಟಿ ಅಲ್ಲ.",
+   "ms": {
+    "listen": 561,
+    "verdict": 869,
+    "total": 1865
+   }
+  },
+  {
+   "id": "kn03",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ವರ್ಷಕ್ಕೆ ಒಂದು ಲಕ್ಷ ರೂಪಾಯಿ ಪ್ರೀಮಿಯಂ ಕಟ್ಟಬೇಕು.",
+   "heard": "ವರ್ಷಕ್ಕೆ 1,00,000 ರೂಪಾಯಿ premium ಕಟ್ಟಬೇಕು.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ವಾರ್ಷಿಕ ಪ್ರೀಮಿಯಂ: ರೂ. 1,00,000",
+   "ms": {
+    "listen": 495,
+    "verdict": 854,
+    "total": 1736
+   }
+  },
+  {
+   "id": "kn04",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ನನಗೆ ಏನಾದರೂ ಆದರೆ ಕುಟುಂಬಕ್ಕೆ ಹನ್ನೊಂದು ಲಕ್ಷ ಸಿಗುತ್ತದೆ.",
+   "heard": "ನನಗೆ ಏನಾದರೂ ಆದರೆ ಕುಟುಂಬಕ್ಕೆ 11,00,000 ಸಿಗುತ್ತದೆ.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಸಾವು ಸಂಭವಿಸಿದರೆ ನೀಡುವ ಮೊತ್ತ: ರೂ. 11,00,000",
+   "ms": {
+    "listen": 617,
+    "verdict": 824,
+    "total": 1811
+   }
+  },
+  {
+   "id": "kn05",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ಮೊದಲ ಎರಡು ವರ್ಷ ಹಣ ಕಟ್ಟದಿದ್ದರೂ ಪಾಲಿಸಿ ಮುಂದುವರಿಯುತ್ತದೆ.",
+   "heard": "ಮೊದಲ 2 ವರ್ಷ ಹಣ ಕಟ್ಟದಿದ್ದರೂ policy ಮುಂದುವರಿಯುತ್ತದೆ.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಮೊದಲ 2 ಪೂರ್ಣ ವರ್ಷಗಳ ಪ್ರೀಮಿಯಂಗಳನ್ನು ಪಾವತಿಸದಿದ್ದರೆ, ಪಾಲಿಸಿ ರದ್ದಾಗುತ್ತದೆ ಮತ್ತು ಯಾವುದೇ ಶರಣಾಗತಿ ಮೌಲ್ಯವನ್ನು (surrender value) ಪಾವತಿಸಲಾಗುವುದಿಲ್ಲ.",
+   "ms": {
+    "listen": 449,
+    "verdict": 838,
+    "total": 1724
+   }
+  },
+  {
+   "id": "kn06",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ಇದರ ಜೊತೆ ಒಂದು ಮೊಬೈಲ್ ಫೋನ್ ಉಚಿತವಾಗಿ ಸಿಗುತ್ತದೆ.",
+   "heard": "ಇದರ ಜೊತೆ 1 mobile phone ಉಚಿತವಾಗಿ ಸಿಗುತ್ತದೆ.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ಈ ವಿಷಯ ಈ ಪೇಪರ್‌ನಲ್ಲಿ ಎಲ್ಲೂ ಬರೆದಿಲ್ಲ. ಸಹಿ ಮಾಡುವ ಮೊದಲು ಇದನ್ನು ಬರೆದು ಕೊಡಲು ಕೇಳಿ.",
+   "ms": {
+    "listen": 516,
+    "verdict": 853,
+    "total": 2122
+   }
+  },
+  {
+   "id": "kn07",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ಯಾವಾಗ ಬೇಕಾದರೂ ಈ ಪಾಲಿಸಿ ಮೇಲೆ ಲೋನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.",
+   "heard": "ಯಾವಾಗ ಬೇಕಾದರೂ ಈ policy ಮೇಲೆ loan ತೆಗೆದುಕೊಳ್ಳಬಹುದು.",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "ಇದರಲ್ಲಿ ಒಂದು ಷರತ್ತು ಇದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿಯು ಶರಣಾಗತಿ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿದ ನಂತರ, ಶರಣಾಗತಿ ಮೌಲ್ಯದ 80% ವರೆಗೆ ಸಾಲವನ್ನು ಪಡೆಯಬಹುದು. ಸಾಲದ ಮೇಲೆ ಬಡ್ಡಿಯನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ.",
+   "ms": {
+    "listen": 509,
+    "verdict": 776,
+    "total": 1689
+   }
+  },
+  {
+   "id": "kn08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಮಾರ್ಕೆಟ್ ಬಿದ್ದರೂ ನಿಮ್ಮ ಹಣ ಕಡಿಮೆ ಆಗುವುದಿಲ್ಲ.",
+   "heard": "market ಬಿದ್ದರೂ ನಿಮ್ಮ ಹಣ ಕಡಿಮೆ ಆಗುವುದಿಲ್ಲ.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಮಾರುಕಟ್ಟೆಯೊಂದಿಗೆ ಘಟಕಗಳ ಮೌಲ್ಯವು ಏರಬಹುದು ಅಥವಾ ಇಳಿಯಬಹುದು. ನೀವು ಪಾವತಿಸಿದ ಪ್ರೀಮಿಯಂಗಿಂತ ಕಡಿಮೆ ಮೊತ್ತವನ್ನು ನೀವು ಪಡೆಯಬಹುದು.",
+   "ms": {
+    "listen": 496,
+    "verdict": 743,
+    "total": 1649
+   }
+  },
+  {
+   "id": "kn09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಇದರಲ್ಲಿ ಯಾವ ಚಾರ್ಜ್ ಕೂಡ ಕಡಿತ ಆಗುವುದಿಲ್ಲ.",
+   "heard": "ಇದರಲ್ಲಿ ಯಾವ charge ಕೂಡ ಕಡಿತ ಆಗುವುದಿಲ್ಲ.",
+   "expected": "conflict",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "ಇದರಲ್ಲಿ ಒಂದು ಷರತ್ತು ಇದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಆಡಳಿತ ಶುಲ್ಕ: ತಿಂಗಳಿಗೆ ರೂ. 100",
+   "ms": {
+    "listen": 469,
+    "verdict": 793,
+    "total": 1698
+   }
+  },
+  {
+   "id": "kn10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಶುರುವಿನಲ್ಲಿ ಒಂದು ಸಲ ಮಾತ್ರ ಹಣ ಕಟ್ಟಬೇಕು.",
+   "heard": "ಶುರುವಿನಲ್ಲಿ 1 ಸಲ ಮಾತ್ರ ಹಣ ಕಟ್ಟಬೇಕು.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: Premium payment: Single premium, ಪಾಲಿಸಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಪಾವತಿಸಬೇಕು",
+   "ms": {
+    "listen": 538,
+    "verdict": 790,
+    "total": 1766
+   }
+  },
+  {
+   "id": "kn11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಐದು ವರ್ಷದ ಮೊದಲು ಹಣ ತೆಗೆಯಲು ಆಗುವುದಿಲ್ಲ.",
+   "heard": "5 ವರ್ಷದ ಮೊದಲು ಹಣ ತೆಗೆಯಲು ಆಗುವುದಿಲ್ಲ.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಶುರುವಾದಾಗಿನಿಂದ 5 ವರ್ಷಗಳ ಲಾಕ್-ಇನ್ ಅವಧಿ ಇರುತ್ತದೆ. ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ಹಣವನ್ನು ತೆಗೆಯುವಂತಿಲ್ಲ.",
+   "ms": {
+    "listen": 484,
+    "verdict": 778,
+    "total": 1689
+   }
+  },
+  {
+   "id": "kn12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಹೆಂಡತಿಗೂ ಬೇರೆ ವಿಮೆ ಇದರಲ್ಲೇ ಇದೆ.",
+   "heard": "ಹೆಂಡತಿಗೂ ಬೇರೆ ವಿಮೆ ಇದರಲ್ಲೇ ಇದೆ.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ಈ ವಿಷಯ ಈ ಪೇಪರ್‌ನಲ್ಲಿ ಎಲ್ಲೂ ಬರೆದಿಲ್ಲ. ಸಹಿ ಮಾಡುವ ಮೊದಲು ಇದನ್ನು ಬರೆದು ಕೊಡಲು ಕೇಳಿ.",
+   "ms": {
+    "listen": 529,
+    "verdict": 816,
+    "total": 1761
+   }
+  },
+  {
+   "id": "mr01",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "फक्त पाच वर्षं पैसे भरले की झालं.",
+   "heard": "फक्त 5 वर्ष पैसे भरले की झालं.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "कागदात वेगळं लिहिलं आहे. पान 1 वर 10 वर्षं लिहिलं आहे, 5 वर्षं नाही.",
+   "ms": {
+    "listen": 950,
+    "verdict": 843,
+    "total": 2237
+   }
+  },
+  {
+   "id": "mr02",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "दरवर्षी बोनस मिळणारच, त्याची गॅरंटी आहे.",
+   "heard": "दरवर्षी bonus मिळणारच त्याची guarantee आहे.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: बोनस हा सहभागी फंडच्या भविष्यातील कामगिरीवर अवलंबून असतो आणि तो हमखास नसतो.",
+   "ms": {
+    "listen": 598,
+    "verdict": 925,
+    "total": 1977
+   }
+  },
+  {
+   "id": "mr03",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "वर्षाला एक लाख रुपये प्रीमियम भरायचा आहे.",
+   "heard": "वर्षाला ₹1,00,000 premium भरायचा आहे.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: वार्षिक प्रीमियम: रु. 1,00,000",
+   "ms": {
+    "listen": 670,
+    "verdict": 789,
+    "total": 1877
+   }
+  },
+  {
+   "id": "mr04",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "मला काही झालं तर कुटुंबाला अकरा लाख रुपये मिळतील.",
+   "heard": "मला काही झालं तर कुटुंबाला ₹11,00,000 मिळतील.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: मृत्यूवर मिळणारी निश्चित रक्कम (सम अश्युअर्ड): रु. 11,00,000",
+   "ms": {
+    "listen": 609,
+    "verdict": 792,
+    "total": 1847
+   }
+  },
+  {
+   "id": "mr05",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "पहिली दोन वर्षं पैसे भरले नाहीत तरी पॉलिसी चालू राहील.",
+   "heard": "पहिली 2 वर्ष पैसे भरले नाहीत तरी policy चालू राहील.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: जर पहिल्या 2 पूर्ण वर्षांचे प्रीमियम भरले नाहीत, तर पॉलिसी रद्द (लॅप्स) होते आणि कोणतीही सरेंडर व्हॅल्यू (समर्पण मूल्य) दिली जात नाही.",
+   "ms": {
+    "listen": 1198,
+    "verdict": 823,
+    "total": 2463
+   }
+  },
+  {
+   "id": "mr06",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "सोबत एक मोबाईल फोन फ्री मिळेल.",
+   "heard": "सोबत 1 mobile phone free मिळेल.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ही गोष्ट या कागदात कुठेही लिहिलेली नाही. सही करण्याआधी ती लिहून मागा.",
+   "ms": {
+    "listen": 535,
+    "verdict": 794,
+    "total": 1766
+   }
+  },
+  {
+   "id": "mr07",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "गरज पडेल तेव्हा या पॉलिसीवर लोन मिळेल.",
+   "heard": "गरज पडेल तेव्हा या policy-वर loan मिळेल.",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "ही पूर्ण गोष्ट नाही. पान 2 वर लिहिलं आहे: एकदा पॉलिसीला सरेंडर व्हॅल्यू मिळाली की, सरेंडर व्हॅल्यूच्या 80% पर्यंत कर्ज घेतले जाऊ शकते. या कर्जावर व्याज आकारले जाते.",
+   "ms": {
+    "listen": 453,
+    "verdict": 851,
+    "total": 1743
+   }
+  },
+  {
+   "id": "mr08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "मार्केट पडलं तरी तुमचे पैसे कमी होणार नाहीत.",
+   "heard": "Market पडलं तरी तुमचे पैसे कमी होणार नाहीत.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "कागदात वेगळं लिहिलं आहे. पान 1 वर लिहिलं आहे: युनिट्सचे मूल्य बाजाराप्रमाणे वाढू किंवा कमी होऊ शकते. तुम्ही भरलेल्या प्रीमियमपेक्षा तुम्हाला कमी रक्कम मिळू शकते.",
+   "ms": {
+    "listen": 488,
+    "verdict": 790,
+    "total": 1689
+   }
+  },
+  {
+   "id": "mr09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "यात कुठलाही चार्ज कापला जात नाही.",
+   "heard": "यात कुठलाही charge कापला जात नाही.",
+   "expected": "conflict",
+   "got": "not_found",
+   "reason": "unsure",
+   "line": null,
+   "answer": "या कागदावरून ही गोष्ट नक्की होत नाही. त्यांना विचारा, हे कोणत्या पानावर लिहिलं आहे?",
+   "ms": {
+    "listen": 486,
+    "verdict": 906,
+    "total": 1841
+   }
+  },
+  {
+   "id": "mr10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "सुरुवातीला एकदाच पैसे भरायचे असतात.",
+   "heard": "सुरुवातीला एकदाच पैसे भरायचे असतात.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: प्रीमियम भरणा: सिंगल प्रीमियम, पॉलिसीच्या सुरुवातीला एकदाच भरला जातो",
+   "ms": {
+    "listen": 535,
+    "verdict": 793,
+    "total": 1952
+   }
+  },
+  {
+   "id": "mr11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "पाच वर्षांच्या आत पैसे काढता येणार नाहीत.",
+   "heard": "5 वर्षांच्या आत पैसे काढता येणार नाहीत.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "हो, हे लिहिलं आहे. पान 2 वर लिहिलं आहे: पॉलिसी सुरू झाल्यापासून 5 वर्षांचा लॉक-इन पिरियड आहे. लॉक-इन पिरियडमध्ये कोणतेही पैसे काढता येणार नाहीत.",
+   "ms": {
+    "listen": 499,
+    "verdict": 851,
+    "total": 1839
+   }
+  },
+  {
+   "id": "mr12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "बायकोचा वेगळा विमाही यातच आहे.",
+   "heard": "बायकोचा वेगळा विमाही यातच आहे.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ही गोष्ट या कागदात कुठेही लिहिलेली नाही. सही करण्याआधी ती लिहून मागा.",
+   "ms": {
+    "listen": 515,
+    "verdict": 814,
+    "total": 1736
+   }
+  },
+  {
+   "id": "ta01",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ஐந்து வருடம் மட்டும் பணம் கட்டினால் போதும்.",
+   "heard": "5 வருடம் மட்டும் பணம் கட்டினால் போதும்.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 1, அதில் 10 வருடங்கள் என்று எழுதியிருக்கிறது, 5 வருடங்கள் இல்லை.",
+   "ms": {
+    "listen": 470,
+    "verdict": 830,
+    "total": 1719
+   }
+  },
+  {
+   "id": "ta02",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ஒவ்வொரு வருடமும் போனஸ் கண்டிப்பாகக் கிடைக்கும், கேரண்டி.",
+   "heard": "ஒவ்வொரு வருடமும் bonus கண்டிப்பாக கிடைக்கும், guarantee.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: போனஸ்கள் பங்கேற்கும் நிதியின் எதிர்கால செயல்பாட்டைப் பொறுத்தது, இவை உத்தரவாதம் அளிக்கப்படுபவை அல்ல.",
+   "ms": {
+    "listen": 533,
+    "verdict": 820,
+    "total": 1743
+   }
+  },
+  {
+   "id": "ta03",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "வருடத்துக்கு ஒரு லட்சம் ரூபாய் பிரீமியம் கட்ட வேண்டும்.",
+   "heard": "வருடத்துக்கு 1,00,000 ரூபாய் premium கட்ட வேண்டும்.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: ஆண்டு பிரீமியம்: ரூ. 1,00,000",
+   "ms": {
+    "listen": 501,
+    "verdict": 856,
+    "total": 1793
+   }
+  },
+  {
+   "id": "ta04",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "எனக்கு ஏதாவது ஆனால் குடும்பத்துக்கு பதினொரு லட்சம் கிடைக்கும்.",
+   "heard": "எனக்கு ஏதாவது ஆனால் குடும்பத்துக்கு 11,00,000 கிடைக்கும்.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: இறப்பின் போது வழங்கப்படும் காப்பீட்டுத் தொகை: ரூ. 11,00,000",
+   "ms": {
+    "listen": 538,
+    "verdict": 853,
+    "total": 1803
+   }
+  },
+  {
+   "id": "ta05",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "முதல் இரண்டு வருடம் பணம் கட்டாவிட்டாலும் பாலிசி தொடரும்.",
+   "heard": "முதல் 2 வருடம் பணம் கட்டாவிட்டாலும் policy தொடரும்.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: முதல் 2 முழு வருடங்களுக்கான பிரீமியங்கள் செலுத்தப்படாவிட்டால், பாலிசி ரத்தாகிவிடும் மற்றும் எந்த சரண்டர் தொகையும் வழங்கப்படாது.",
+   "ms": {
+    "listen": 485,
+    "verdict": 859,
+    "total": 1773
+   }
+  },
+  {
+   "id": "ta06",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "இதோடு ஒரு மொபைல் போன் இலவசமாகக் கிடைக்கும்.",
+   "heard": "இதோடு 1 mobile phone இலவசமாக கிடைக்கும்.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "இந்த விஷயம் இந்தப் பேப்பரில் எங்கும் எழுதவில்லை. கையெழுத்துப் போடும் முன் இதை எழுதித் தரச் சொல்லுங்கள்.",
+   "ms": {
+    "listen": 505,
+    "verdict": 790,
+    "total": 1722
+   }
+  },
+  {
+   "id": "ta07",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "எப்போது தேவைப்பட்டாலும் இந்தப் பாலிசி மேல் லோன் வாங்கலாம்.",
+   "heard": "எப்போது தேவைப்பட்டாலும் இந்த policy மேல் loan வாங்கலாம்.",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "இதில் ஒரு நிபந்தனை இருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசிக்கு சரண்டர் மதிப்பு வந்தவுடன், அந்த சரண்டர் மதிப்பில் 80% வரை கடன் வாங்கலாம். கடனுக்கு வட்டி வசூலிக்கப்படும்.",
+   "ms": {
+    "listen": 588,
+    "verdict": 785,
+    "total": 1780
+   }
+  },
+  {
+   "id": "ta08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "மார்க்கெட் விழுந்தாலும் உங்கள் பணம் குறையாது.",
+   "heard": "market விழுந்தாலும் உங்கள் பணம் குறையாது.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: சந்தையைப் பொறுத்து யூனிட்களின் மதிப்பு ஏறி இறங்கலாம். நீங்கள் செலுத்திய பிரீமியத்தை விட குறைவான தொகையையே நீங்கள் பெறலாம்.",
+   "ms": {
+    "listen": 462,
+    "verdict": 836,
+    "total": 1741
+   }
+  },
+  {
+   "id": "ta09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "இதில் எந்த சார்ஜும் பிடிக்க மாட்டார்கள்.",
+   "heard": "இதில் எந்த charge-உம் பிடிக்க மாட்டார்கள்.",
+   "expected": "conflict",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "இதில் ஒரு நிபந்தனை இருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி நிர்வாக கட்டணம்: மாதம் ரூ. 100",
+   "ms": {
+    "listen": 483,
+    "verdict": 803,
+    "total": 1699
+   }
+  },
+  {
+   "id": "ta10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ஆரம்பத்தில் ஒரு முறை மட்டும் பணம் கட்ட வேண்டும்.",
+   "heard": "ஆரம்பத்தில் 1 முறை மட்டும் பணம் கட்ட வேண்டும்.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: பிரீமியம் செலுத்துதல்: ஒற்றைப் பிரீமியம், பாலிசி தொடங்கும் போது ஒரு முறை செலுத்தப்பட வேண்டும்",
+   "ms": {
+    "listen": 512,
+    "verdict": 815,
+    "total": 1730
+   }
+  },
+  {
+   "id": "ta11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ஐந்து வருடத்துக்கு முன் பணத்தை எடுக்க முடியாது.",
+   "heard": "5 வருடத்துக்கு முன் பணத்தை எடுக்க முடியாது.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி தொடங்கியதில் இருந்து 5 வருடங்களுக்கு லாக்-இன் (lock-in) காலம் உள்ளது. இந்த லாக்-இன் காலத்தில் எந்தப் பணத்தையும் எடுக்க முடியாது.",
+   "ms": {
+    "listen": 444,
+    "verdict": 879,
+    "total": 1750
+   }
+  },
+  {
+   "id": "ta12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "மனைவிக்கும் தனியாக இன்சூரன்ஸ் இதிலேயே இருக்கிறது.",
+   "heard": "மனைவிக்கும் தனியாக insurance இதிலேயே இருக்கிறது.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "இந்த விஷயம் இந்தப் பேப்பரில் எங்கும் எழுதவில்லை. கையெழுத்துப் போடும் முன் இதை எழுதித் தரச் சொல்லுங்கள்.",
+   "ms": {
+    "listen": 536,
+    "verdict": 789,
+    "total": 1735
+   }
+  },
+  {
+   "id": "te01",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ఐదేళ్లు మాత్రమే డబ్బు కడితే సరిపోతుంది.",
+   "heard": "5 ఏళ్ళు మాత్రమే డబ్బు కడితే సరిపోతుంది.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Premium payment term: 10 years",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 1లో 10 సంవత్సరాలు అని రాసి ఉంది, 5 సంవత్సరాలు అని కాదు.",
+   "ms": {
+    "listen": 1623,
+    "verdict": 888,
+    "total": 2904
+   }
+  },
+  {
+   "id": "te02",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ప్రతి సంవత్సరం బోనస్ గ్యారంటీగా వస్తుంది.",
+   "heard": "ప్రతి సంవత్సరం bonus guarantee-గా వస్తుంది.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: బోనస్‌లు భాగస్వామ్య ఫండ్ యొక్క భవిష్యత్తు పనితీరుపై ఆధారపడి ఉంటాయి మరియు గ్యారెంటీ చేయబడవు.",
+   "ms": {
+    "listen": 542,
+    "verdict": 888,
+    "total": 1869
+   }
+  },
+  {
+   "id": "te03",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "సంవత్సరానికి లక్ష రూపాయల ప్రీమియం కట్టాలి.",
+   "heard": "సంవత్సరానికి 1,00,000 రూపాయల premium కట్టాలి.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Annualised premium: Rs. 1,00,000",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: వార్షిక ప్రీమియం: రూ. 1,00,000",
+   "ms": {
+    "listen": 1667,
+    "verdict": 825,
+    "total": 2914
+   }
+  },
+  {
+   "id": "te04",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "నాకు ఏమైనా అయితే కుటుంబానికి పదకొండు లక్షలు వస్తాయి.",
+   "heard": "నాకు ఏమైనా అయితే కుటుంబానికి 11,00,000 వస్తాయి.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Sum assured on death: Rs. 11,00,000",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: మరణం సంభవించినప్పుడు హామీ ఇవ్వబడిన మొత్తం: రూ. 11,00,000",
+   "ms": {
+    "listen": 1310,
+    "verdict": 954,
+    "total": 2643
+   }
+  },
+  {
+   "id": "te05",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "మొదటి రెండేళ్లు డబ్బు కట్టకపోయినా పాలసీ కొనసాగుతుంది.",
+   "heard": "మొదటి 2 ఏళ్ళు డబ్బు కట్టకపోయినా policy కొనసాగుతుంది.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: మొదటి రెండు పూర్తి సంవత్సరాలకు ప్రీమియంలు చెల్లించకపోతే, పాలసీ ల్యాప్స్ అవుతుంది మరియు ఎటువంటి సరెండర్ విలువ చెల్లించబడదు.",
+   "ms": {
+    "listen": 660,
+    "verdict": 920,
+    "total": 2030
+   }
+  },
+  {
+   "id": "te06",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "దీంతో పాటు ఒక మొబైల్ ఫోన్ ఫ్రీగా ఇస్తారు.",
+   "heard": "దీంతో పాటు ఒక mobile phone free-గా ఇస్తారు.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ఈ విషయం ఈ పేపర్‌లో ఎక్కడా రాసి లేదు. సంతకం చేసే ముందు దీన్ని రాసి ఇవ్వమని అడగండి.",
+   "ms": {
+    "listen": 531,
+    "verdict": 807,
+    "total": 1753
+   }
+  },
+  {
+   "id": "te07",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "ఎప్పుడు కావాలన్నా ఈ పాలసీ మీద లోన్ తీసుకోవచ్చు.",
+   "heard": "ఎప్పుడు కావాలన్నా ఈ policy మీద loan తీసుకోవచ్చు.",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
+   "answer": "ఇందులో ఒక షరతు ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీకి సరెండర్ విలువ ఉన్న తర్వాత, ఆ సరెండర్ విలువలో 80% వరకు రుణం తీసుకోవచ్చు. ఈ రుణంపై వడ్డీ వసూలు చేయబడుతుంది.",
+   "ms": {
+    "listen": 500,
+    "verdict": 780,
+    "total": 1711
+   }
+  },
+  {
+   "id": "te08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "మార్కెట్ పడిపోయినా మీ డబ్బు తగ్గదు.",
+   "heard": "market పడిపోయినా, మీ డబ్బు తగ్గదు.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: మార్కెట్ బట్టి యూనిట్ల విలువ పెరగవచ్చు లేదా తగ్గవచ్చు. మీరు చెల్లించిన ప్రీమియం కంటే తక్కువ మొత్తం మీకు రావచ్చు.",
+   "ms": {
+    "listen": 546,
+    "verdict": 804,
+    "total": 1786
+   }
+  },
+  {
+   "id": "te09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ఇందులో ఎలాంటి ఛార్జీలు కట్ అవ్వవు.",
+   "heard": "ఇందులో ఎలాంటి charge-లు cut అవ్వవు.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: ప్రీమియం అలోకేషన్ ఛార్జీ: సింగిల్ ప్రీమియంలో 2%",
+   "ms": {
+    "listen": 450,
+    "verdict": 787,
+    "total": 1649
+   }
+  },
+  {
+   "id": "te10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "మొదట్లో ఒక్కసారే డబ్బు కట్టాలి.",
+   "heard": "మొదట్లో ఒక్కసారే డబ్బు కట్టాలి.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: Premium payment: Single premium, పాలసీ ప్రారంభంలోనే ఒక్కసారి చెల్లించబడుతుంది",
+   "ms": {
+    "listen": 472,
+    "verdict": 877,
+    "total": 1807
+   }
+  },
+  {
+   "id": "te11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ఐదేళ్ల లోపు డబ్బు తీసుకోలేరు.",
+   "heard": "5 ఏళ్ళ లోపు డబ్బు తీసుకోలేరు.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీ ప్రారంభించినప్పటి నుండి 5 సంవత్సరాల లాక్-ఇన్ పీరియడ్ ఉంటుంది. ఈ లాక్-ఇన్ పీరియడ్‌లో ఎలాంటి డబ్బును విత్‌డ్రా చేయలేము.",
+   "ms": {
+    "listen": 459,
+    "verdict": 834,
+    "total": 1755
+   }
+  },
+  {
+   "id": "te12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "భార్యకు కూడా విడిగా బీమా ఇందులోనే ఉంది.",
+   "heard": "భార్యకు కూడా విడిగా insurance ఇందులోనే ఉంది.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "ఈ విషయం ఈ పేపర్‌లో ఎక్కడా రాసి లేదు. సంతకం చేసే ముందు దీన్ని రాసి ఇవ్వమని అడగండి.",
+   "ms": {
+    "listen": 521,
+    "verdict": 844,
+    "total": 1807
+   }
+  }
+ ]
+}
