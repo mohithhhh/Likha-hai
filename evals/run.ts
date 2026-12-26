@@ -1,18 +1,51 @@
 // Runs a set of promises through the whole chain, as real audio, and reports accuracy and speed.
-// Usage: npm run eval -- practice   or   npm run eval -- test
+// Usage: npm run eval -- practice   or   npm run eval -- test   or   npm run eval -- test100
 import fs from "node:fs";
 import { checkPromise, listen, say } from "../lib/check.ts";
 import { loadPaper } from "../lib/load.ts";
 import { sarvam } from "../lib/sarvam.ts";
 import type { Kind } from "../lib/verdict.ts";
 
-type Item = { id: string; paper: string; lang: "hi" | "en"; expect: Kind; say: string };
+type Item = { id: string; paper: string; lang: "hi" | "en"; expect: Kind; say: string; noise?: boolean };
 const set = process.argv[2] ?? "practice";
 const items: Item[] = JSON.parse(fs.readFileSync(new URL(`./${set}.json`, import.meta.url), "utf8"));
 const VOICES = {
   hi: ["amit_hi_conversational", "kavya_hi_conversational", "sumit_hi_conversational"],
   en: ["dev_en_conversational", "rohan_en_recovery", "sanchita_en_companion"],
 };
+// The 100-promise test uses ten other voices, five in each language.
+const MORE_VOICES = {
+  hi: ["aditya_hi_sales", "aparna_hi_customer", "manan_hi_conversational", "ishita_hi_banking", "kabir_hi_conversational"],
+  en: ["dev_en_recovery", "neha_en_customer", "amelia_en_conversational", "deven_en_conversation", "aparna_en_companion"],
+};
+const LOUDER = 10 ** (10 / 20); // Speech is 10 dB louder than the noise.
+
+/** Adds a steady room rumble and hiss to a 16-bit WAV. The same every time. */
+function withNoise(wav: Buffer): Buffer {
+  const start = wav.indexOf("data") + 8;
+  const count = Math.floor((wav.length - start) / 2);
+  let seed = 7;
+  let low = 0;
+  let speech = 0;
+  let hum = 0;
+  const noise = new Float64Array(count);
+  for (let i = 0; i < count; i++) {
+    seed = (seed * 48271) % 2147483647;
+    const white = (seed / 2147483647) * 2 - 1;
+    low = 0.97 * low + 0.1 * white;
+    noise[i] = low + 0.15 * white;
+    hum += noise[i] ** 2;
+    speech += wav.readInt16LE(start + i * 2) ** 2;
+  }
+  const gain = Math.sqrt(speech / hum) / LOUDER;
+  const out = Buffer.from(wav);
+  for (let i = 0; i < count; i++) {
+    const sample = Math.round(wav.readInt16LE(start + i * 2) + noise[i] * gain);
+    out.writeInt16LE(Math.max(-32768, Math.min(32767, sample)), start + i * 2);
+  }
+  return out;
+}
+
 const folder = new URL("./audio/", import.meta.url);
 fs.mkdirSync(folder, { recursive: true });
 fs.mkdirSync(new URL("./results/", import.meta.url), { recursive: true });
@@ -22,9 +55,10 @@ async function clip(item: Item, index: number): Promise<URL> {
   if (!fs.existsSync(file)) {
     const made = await sarvam().textToSpeech.convert({
       text: item.say, model: "bulbul:v4-flash", language_code: item.lang === "hi" ? "hi-IN" : "en-IN",
-      speaker: VOICES[item.lang][index % 3] as never, output_audio_codec: "wav",
+      speaker: (set === "test100" ? MORE_VOICES[item.lang][Math.floor(index / 2) % 5] : VOICES[item.lang][index % 3]) as never, output_audio_codec: "wav",
     });
-    fs.writeFileSync(file, Buffer.from(made.audios.join(""), "base64"));
+    const wav = Buffer.from(made.audios.join(""), "base64");
+    fs.writeFileSync(file, item.noise ? withNoise(wav) : wav);
   }
   return file;
 }
@@ -42,7 +76,7 @@ async function run(item: Item, index: number) {
   const total = performance.now() - start;
   await reader.cancel();
   return {
-    id: item.id, paper: item.paper, promise: item.say, heard: heard.text, expected: item.expect, got: result.verdict.kind,
+    id: item.id, paper: item.paper, noise: item.noise ?? false, promise: item.say, heard: heard.text, expected: item.expect, got: result.verdict.kind,
     reason: result.verdict.reason, line: result.verdict.line?.text ?? null, answer: result.answer,
     ms: { listen: Math.round(afterListening - start), verdict: Math.round(afterVerdict - afterListening), total: Math.round(total) },
   };
@@ -50,7 +84,7 @@ async function run(item: Item, index: number) {
 
 const results: Awaited<ReturnType<typeof run>>[] = [];
 const failed: string[] = [];
-const WORKERS = 3;
+const WORKERS = Number(process.env.WORKERS ?? 3);
 let next = 0;
 await Promise.all(Array.from({ length: WORKERS }, async () => {
   while (next < items.length) {
@@ -75,9 +109,15 @@ const summary = {
   falseGreen: results.filter((r) => r.got === "agree" && r.expected !== "agree").length,
   secondsToFirstSound: { median: times[Math.floor(times.length / 2)] / 1000, worst: times[times.length - 1] / 1000 },
 };
+const share = (some: typeof results) => `${some.filter((r) => r.got === r.expected).length} of ${some.length}`;
+const groups = {
+  byPaper: Object.fromEntries([...new Set(results.map((r) => r.paper))].map((paper) => [paper, share(results.filter((r) => r.paper === paper))])),
+  withNoise: share(results.filter((r) => r.noise)),
+  withoutNoise: share(results.filter((r) => !r.noise)),
+};
 for (const r of results) {
   console.log(`${r.got === r.expected ? "ok  " : "MISS"} ${r.id} ${r.expected} -> ${r.got} (${r.reason}) ${r.ms.total}ms | ${r.heard} | ${r.answer}`);
 }
 for (const line of failed) console.log(`ERROR ${line}`);
-console.log(summary);
-fs.writeFileSync(new URL(`./results/${set}-latest.json`, import.meta.url), `${JSON.stringify({ summary, failed, results }, null, 1)}\n`);
+console.log(summary, groups);
+fs.writeFileSync(new URL(`./results/${set}-latest.json`, import.meta.url), `${JSON.stringify({ summary, groups, failed, results }, null, 1)}\n`);

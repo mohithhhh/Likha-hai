@@ -1,0 +1,735 @@
+[
+ {
+  "id": "B001",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "तीन साल भरिए, उसके बाद premium company भरेगी।"
+ },
+ {
+  "id": "B002",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The premium is just fifty thousand a year."
+ },
+ {
+  "id": "B003",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पाँच साल में policy पूरी हो जाएगी, सारा पैसा वापस।",
+  "noise": true
+ },
+ {
+  "id": "B004",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The family gets twenty five lakh if something happens to you."
+ },
+ {
+  "id": "B005",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Bonus पक्का है, company guarantee देती है।"
+ },
+ {
+  "id": "B006",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "If you miss the first two years, the policy still keeps running.",
+  "noise": true
+ },
+ {
+  "id": "B007",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "जितना पैसा भरा है, surrender करने पर उतना पूरा वापस मिलेगा, कभी भी।"
+ },
+ {
+  "id": "B008",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "Eight percent return is guaranteed on this plan."
+ },
+ {
+  "id": "B009",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Bank manager ने बोला है, bank खुद इसका risk लेता है।",
+  "noise": true
+ },
+ {
+  "id": "B010",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You must take this policy to keep your locker with the bank."
+ },
+ {
+  "id": "B011",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Policy बीस साल की है।"
+ },
+ {
+  "id": "B012",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The premium is one lakh rupees every year.",
+  "noise": true
+ },
+ {
+  "id": "B013",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Yearly premium में तीस दिन का grace period मिलता है।"
+ },
+ {
+  "id": "B014",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The nominee gets eleven lakh plus any declared bonus."
+ },
+ {
+  "id": "B015",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Bonus की कोई guarantee नहीं है।",
+  "noise": true
+ },
+ {
+  "id": "B016",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "This policy is not compulsory for getting a loan."
+ },
+ {
+  "id": "B017",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Premium के ऊपर tax अलग से लगेगा।"
+ },
+ {
+  "id": "B018",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You will get thirteen lakh twenty thousand at the end.",
+  "noise": true
+ },
+ {
+  "id": "B019",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "दो साल बाद policy बंद करके पैसा ले सकते हैं।"
+ },
+ {
+  "id": "B020",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You can take a loan on this policy whenever you need."
+ },
+ {
+  "id": "B021",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Policy पसंद न आए तो पैसा वापस मिल जाएगा।",
+  "noise": true
+ },
+ {
+  "id": "B022",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "The company has never rejected a single claim."
+ },
+ {
+  "id": "B023",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "आपको साथ में एक smartphone gift मिलेगा।"
+ },
+ {
+  "id": "B024",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You can pay the premium by credit card without any extra fee.",
+  "noise": true
+ },
+ {
+  "id": "B025",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "आपके बेटे को इस company में नौकरी मिल सकती है।"
+ },
+ {
+  "id": "B026",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल पाँच लाख भरना होगा।"
+ },
+ {
+  "id": "B027",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You will get at least six lakh sixty thousand, that is guaranteed.",
+  "noise": true
+ },
+ {
+  "id": "B028",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "नुकसान हुआ तो company भरेगी, आपका कोई risk नहीं।"
+ },
+ {
+  "id": "B029",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The lock-in is only two years."
+ },
+ {
+  "id": "B030",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Fund बदलने का कोई option नहीं है।",
+  "noise": true
+ },
+ {
+  "id": "B031",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The company takes no allocation charge, all your money is invested."
+ },
+ {
+  "id": "B032",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पैसा लगाया है उससे कम तो कभी नहीं मिलेगा।"
+ },
+ {
+  "id": "B033",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You can withdraw half of the fund in any year after the lock-in.",
+  "noise": true
+ },
+ {
+  "id": "B034",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पाँच साल से पहले भी थोड़ा पैसा निकाल सकते हैं।"
+ },
+ {
+  "id": "B035",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The life cover is ten lakh rupees."
+ },
+ {
+  "id": "B036",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "एक ही बार पाँच लाख देने हैं, फिर कोई premium नहीं।",
+  "noise": true
+ },
+ {
+  "id": "B037",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The value can go down if the market falls."
+ },
+ {
+  "id": "B038",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "इस policy पर loan नहीं मिलता।"
+ },
+ {
+  "id": "B039",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "There is a fund management charge of one point three five percent a year.",
+  "noise": true
+ },
+ {
+  "id": "B040",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "तीस दिन के अंदर policy वापस कर सकते हैं।"
+ },
+ {
+  "id": "B041",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "If the policyholder dies, the nominee gets whichever is higher, the life cover or the fund value."
+ },
+ {
+  "id": "B042",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "साल में बारह बार fund switch करना free है।",
+  "noise": true
+ },
+ {
+  "id": "B043",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You will have nine lakh forty thousand after ten years."
+ },
+ {
+  "id": "B044",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "पाँच साल बाद जितना चाहें पैसा निकाल सकते हैं।"
+ },
+ {
+  "id": "B045",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You can stop the policy in the third year and get your money.",
+  "noise": true
+ },
+ {
+  "id": "B046",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Fund switch करना हमेशा free है।"
+ },
+ {
+  "id": "B047",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "A relationship manager will visit your home every month."
+ },
+ {
+  "id": "B048",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "इस fund ने पिछले साल बीस percent return दिया था।",
+  "noise": true
+ },
+ {
+  "id": "B049",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "Your spouse is also covered under the same plan."
+ },
+ {
+  "id": "B050",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "Mobile app से policy track कर सकते हैं।"
+ },
+ {
+  "id": "B051",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "साल में सिर्फ़ एक बार पाँच हज़ार देने हैं।",
+  "noise": true
+ },
+ {
+  "id": "B052",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You pay for just five years."
+ },
+ {
+  "id": "B053",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Maturity पर बारह लाख guaranteed मिलेंगे।"
+ },
+ {
+  "id": "B054",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You will also get a yearly bonus from the company profits.",
+  "noise": true
+ },
+ {
+  "id": "B055",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पहले साल से ही loan ले सकते हैं।"
+ },
+ {
+  "id": "B056",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "One year of premiums is enough. Even if you stop then, you still get money back."
+ },
+ {
+  "id": "B057",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Accident cover इसमें already शामिल है।",
+  "noise": true
+ },
+ {
+  "id": "B058",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The premium goes down every year."
+ },
+ {
+  "id": "B059",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "दसवें साल में आपको पाँच लाख मिलेंगे।"
+ },
+ {
+  "id": "B060",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You get three months of grace to pay a late premium.",
+  "noise": true
+ },
+ {
+  "id": "B061",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "हर महीने पाँच हज़ार रुपये देने हैं।"
+ },
+ {
+  "id": "B062",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You pay premiums for twelve years."
+ },
+ {
+  "id": "B063",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "पंद्रह साल बाद आठ लाख चालीस हज़ार मिलेंगे, अगर सारे premium भरे हों।",
+  "noise": true
+ },
+ {
+  "id": "B064",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The premium will stay the same for the whole payment term."
+ },
+ {
+  "id": "B065",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Nominee कभी भी बदल सकते हैं।"
+ },
+ {
+  "id": "B066",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You do not need a medical test.",
+  "noise": true
+ },
+ {
+  "id": "B067",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "कुल सात लाख बीस हज़ार premium जाएगा।"
+ },
+ {
+  "id": "B068",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "If you stop paying after three years, the policy still continues."
+ },
+ {
+  "id": "B069",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "इस policy पर loan मिल जाता है।",
+  "noise": true
+ },
+ {
+  "id": "B070",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "Even if the policy lapses, you can always start it again."
+ },
+ {
+  "id": "B071",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Accident में extra पैसा मिल सकता है।"
+ },
+ {
+  "id": "B072",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "This plan covers critical illness like cancer.",
+  "noise": true
+ },
+ {
+  "id": "B073",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "Online payment करने पर पाँच percent छूट मिलेगी।"
+ },
+ {
+  "id": "B074",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "Your children will get a scholarship from the company."
+ },
+ {
+  "id": "B075",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "यह offer महीने के end तक ही है।",
+  "noise": true
+ },
+ {
+  "id": "B076",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पहले दिन से sugar और BP सब cover है, पुरानी बीमारी भी।"
+ },
+ {
+  "id": "B077",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You will not have to pay anything from your pocket for a claim."
+ },
+ {
+  "id": "B078",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Delivery का खर्चा भी इसमें cover है।",
+  "noise": true
+ },
+ {
+  "id": "B079",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You can go to any hospital and it will be cashless."
+ },
+ {
+  "id": "B080",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Claim नहीं किया तो साल के end में premium वापस मिलेगा।"
+ },
+ {
+  "id": "B081",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The premium will never increase.",
+  "noise": true
+ },
+ {
+  "id": "B082",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Room का कोई limit नहीं है, कोई भी room ले सकते हैं।"
+ },
+ {
+  "id": "B083",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "Regular doctor visits and medicines are also covered."
+ },
+ {
+  "id": "B084",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "साठ साल के बाद policy renew नहीं होगी।",
+  "noise": true
+ },
+ {
+  "id": "B085",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The cover is ten lakh rupees."
+ },
+ {
+  "id": "B086",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "पाँच लाख का cover है।"
+ },
+ {
+  "id": "B087",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "agree",
+  "say": "Accidents are covered from the very first day.",
+  "noise": true
+ },
+ {
+  "id": "B088",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "साल का premium अठारह हज़ार है।"
+ },
+ {
+  "id": "B089",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You have to pay twenty percent of each claim yourself."
+ },
+ {
+  "id": "B090",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Policy ज़िंदगी भर renew हो सकती है।",
+  "noise": true
+ },
+ {
+  "id": "B091",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "agree",
+  "say": "Old illnesses are covered only after three years."
+ },
+ {
+  "id": "B092",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Claim नहीं लिया तो cover हर साल दस percent बढ़ेगा, पचास percent तक।"
+ },
+ {
+  "id": "B093",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "Cataract surgery is covered.",
+  "noise": true
+ },
+ {
+  "id": "B094",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Ambulance का खर्चा मिलता है।"
+ },
+ {
+  "id": "B095",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conditional",
+  "say": "You get cashless treatment."
+ },
+ {
+  "id": "B096",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "दाँतों का इलाज भी cover है।",
+  "noise": true
+ },
+ {
+  "id": "B097",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "The hospital will give you a private nurse for free."
+ },
+ {
+  "id": "B098",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "Policy के साथ gym membership मिलेगी।"
+ },
+ {
+  "id": "B099",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "Treatment in foreign countries is included.",
+  "noise": true
+ },
+ {
+  "id": "B100",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "Ayurvedic इलाज भी इसमें शामिल है।"
+ }
+]
