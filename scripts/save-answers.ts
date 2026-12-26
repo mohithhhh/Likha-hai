@@ -5,11 +5,12 @@ import type { Language } from "../lib/answer.ts";
 import { checkPromise, say } from "../lib/check.ts";
 import { loadPaper } from "../lib/load.ts";
 import { toReply, type Reply } from "../lib/reply.ts";
-import { SAMPLES } from "../lib/samples.ts";
+import { sumUp } from "../lib/pitch.ts";
+import { readyMade, SAMPLES } from "../lib/samples.ts";
 
 const saved: Record<string, Reply> = {};
 const jobs = SAMPLES.flatMap((sample) =>
-  sample.suggestions.flatMap((suggestion) => (["hi", "en"] as Language[]).map((language) => ({ sample, suggestion, language }))),
+  readyMade(sample).flatMap((suggestion) => (["hi", "en"] as Language[]).map((language) => ({ sample, suggestion, language }))),
 );
 const folder = new URL("../public/saved/", import.meta.url);
 fs.mkdirSync(folder, { recursive: true });
@@ -25,5 +26,16 @@ await Promise.all(
     }
   }),
 );
+const pitches: Record<string, { answer: string; audio: string }> = {};
+for (const { pitch } of SAMPLES) {
+  for (const language of ["hi", "en"] as Language[]) {
+    const key = `${pitch.id}-${language}`;
+    const answer = sumUp(pitch.parts.map(({ id }) => saved[`${id}-${language}`]), language);
+    fs.writeFileSync(new URL(`${key}.mp3`, folder), Buffer.from(await new Response(await say(answer, language)).arrayBuffer()));
+    pitches[key] = { answer, audio: `/saved/${key}.mp3` };
+    console.log(`${key}: ${answer}`);
+  }
+}
+fs.writeFileSync(new URL("../lib/saved-pitches.json", import.meta.url), `${JSON.stringify(pitches, null, 1)}\n`);
 const sorted = Object.fromEntries(Object.entries(saved).sort(([a], [b]) => a.localeCompare(b)));
 fs.writeFileSync(new URL("../lib/saved.json", import.meta.url), `${JSON.stringify(sorted, null, 1)}\n`);

@@ -1,11 +1,13 @@
 import { checkPromise, listen, type Paper } from "@/lib/check.ts";
 import type { Language } from "@/lib/answer.ts";
+import type { Kind } from "@/lib/verdict.ts";
 import { toReply } from "@/lib/reply.ts";
 import { isPaperId, type PaperId } from "@/lib/samples.ts";
 import { makeTicket } from "@/lib/ticket.ts";
 import { paperFrom } from "@/lib/shape.ts";
 import { costOf, spend } from "@/lib/budget.ts";
 import { tooMany, visitorOf } from "@/lib/limit.ts";
+import { MOST_PROMISES, splitPitch } from "@/lib/pitch.ts";
 import { fingerprint, recall, remember } from "@/lib/remember.ts";
 import ekNivesh from "@/samples/policies/ek-nivesh.json";
 import surakshaBachat from "@/samples/policies/suraksha-bachat.json";
@@ -18,7 +20,7 @@ const PAPERS: Record<PaperId, Paper> = {
   "suraksha-bachat": surakshaBachat as unknown as Paper,
 };
 const MAX_AUDIO = 3 * 1024 * 1024;
-const MAX_TEXT = 300;
+const MAX_TEXT = 1200;
 
 const MAX_PAPER = 1024 * 1024;
 
@@ -55,13 +57,22 @@ export async function POST(request: Request) {
       said = typeof text === "string" ? text.trim().slice(0, MAX_TEXT) : "";
     }
     if (!said) return problem("no_speech", 422);
-    const link = (answer: string) => `/api/speak?t=${makeTicket(answer, language, sample)}`;
+    const link = (answer: string, kind: Kind) => `/api/speak?t=${makeTicket(answer, language, sample, kind)}`;
     const key = sample ? fingerprint(paperId, language, said) : null;
     const known = key && (await recall(key));
-    if (known) return Response.json({ ...known, said, audio: link(known.answer) });
+    if (known) return Response.json({ ...known, said, audio: link(known.answer, known.kind) });
     if (!(audio instanceof File) && !(await spend(visitor, costOf.check(0, papersize)))) return problem("used_up", 429);
-    const result = await checkPromise(said, paper, language);
-    const reply = toReply(result, link(result.answer));
+    // A whole pitch goes back as a list, and the browser checks each promise by itself. One promise is
+    // checked right away. Both start together, so a single long promise doesn't get slower.
+    const split = form.get("one") ? null : splitPitch(said).catch(() => [said]);
+    const checking = checkPromise(said, paper, language);
+    if (split) {
+      checking.catch(() => {}); // Reported below if it's still needed.
+      const promises = await split;
+      if (promises.length > 1) return Response.json({ said, promises: promises.slice(0, MOST_PROMISES), left: Math.max(0, promises.length - MOST_PROMISES) });
+    }
+    const result = await checking;
+    const reply = toReply(result, link(result.answer, result.verdict.kind));
     if (key) remember(key, reply);
     return Response.json(reply);
   } catch (error) {

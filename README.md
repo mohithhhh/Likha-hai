@@ -19,7 +19,7 @@ A seller says *"Bas ek baar paisa dena hai"*: you only pay once. The policy, in 
 ## The idea
 
 1. **Pick a paper.** Use a sample policy or upload your own.
-2. **Say one promise.** Hold the button and repeat what the seller said.
+2. **Say one promise, or the whole pitch.** Hold the button and repeat what the seller said, or paste their message.
 3. **Hear the answer.** The exact line lights up on the page, and the answer is spoken in your language.
 
 | Answer | Meaning |
@@ -51,6 +51,8 @@ Rules that protect people from a wrong answer:
 - **Red needs Prism to be at least 90% sure.** If the code and Prism disagree, the answer is "I can't confirm this".
 - **Descriptions of pictures are thrown away.** Document AI describes images in words, and those words aren't on the paper.
 - **If a paper shows several values for one fact**, such as a brochure with sample premiums, the code doesn't pick one.
+- **A pitch is split using only the seller's own words.** Language model output that adds a number or invents a promise is thrown out.
+- **The message to the seller only asks.** Its wording is fixed, it quotes the policy's own line, and the app never sends it. The customer does.
 - **Translations must keep every number**, or they aren't used.
 
 These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
@@ -87,6 +89,17 @@ What the score didn't show: **four answers had the right colour but highlighted 
 **The 100 promises again, after the fix:** still 89 correct and 0 wrongly red, with the four wrong lines corrected, but [33 of 40 lies caught](evals/results/test100-latest.json) instead of 36. We compared the old and new code on those 40 lies, twice each. The old code caught 63 of 72 and the new code 61 of 70 (the rest hit the rate limit), so this is mostly variation between runs: some lies sit right at the 90% bar for red. We left the bar where it is, because lowering it risks accusing honest sellers.
 
 **An earlier set of 30 promises**, written before the rules were built and run on 25 December: 9 of 10 false promises caught, 0 of 20 wrongly red, 27 of 30 correct ([every answer](evals/results/test-first-run.json)).
+
+**Whole sales pitches.** The app splits a pitch into separate promises and checks each one. We tested it on 8 spoken pitches it had never heard, [set aside before the run](https://github.com/mohithhhh/Likha-hai/commit/e77f503):
+
+| 8 new pitches, 27 promises | [First run](evals/results/pitches2-first-run.json) |
+|---|---|
+| Promises found | 27 of 27 |
+| Correct answers | 23 of 27 |
+| False promises caught | 10 of 13 |
+| Wrongly red, or wrongly green | 0 |
+
+We built the splitting using [16 earlier pitches](evals/results/pitches-latest.json), where it now finds 52 of 53 promises and answers 45 correctly. Of 190 single promises, it splits one, which does hold two claims.
 
 We also read three public documents from LIC and HDFC Life (32 pages) and tried 17 promises on them. None got a red answer that we judged wrong, but several got "I can't confirm this". Brochures are harder than a benefit illustration made for one customer.
 
@@ -131,6 +144,7 @@ The daily total is kept in Vercel's Runtime Cache. It is a close estimate, not e
 | `npm run eval -- test` | Runs the 30 promises as audio |
 | `npm run eval -- test100` | Runs the 100 promises as audio |
 | `npm run eval -- test40` | Runs the 40 promises, and checks the highlighted line |
+| `npm run eval-pitch -- pitches2` | Runs 8 whole sales pitches as audio |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
 | `npm run save-answers` | Refreshes the saved answers |
 | `npm run hear -- clip.wav` | Only turns a clip into text |

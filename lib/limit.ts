@@ -1,6 +1,6 @@
 // A simple brake so one visitor cannot use up all the credits. It counts per server instance.
 const LIMITS = {
-  check: { most: 12, window: 60_000 },
+  check: { most: 30, window: 60_000 },
   speak: { most: 20, window: 60_000 },
   page: { most: 40, window: 600_000 },
   paper: { most: 6, window: 600_000 },

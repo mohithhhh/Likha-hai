@@ -1,0 +1,18 @@
+{
+ "sb-pitch-hi": {
+  "answer": "उन्होंने 4 बातें कहीं। 2 काग़ज़ से अलग हैं, 1 में एक शर्त है, 1 सही लिखी है। पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है? काग़ज़ कुछ और कहता है। पेज 2 पर 10.5 लाख रुपये लिखा है, 20 लाख रुपये नहीं।",
+  "audio": "/saved/sb-pitch-hi.mp3"
+ },
+ "sb-pitch-en": {
+  "answer": "They made 4 promises. 2 don't match the paper, 1 has a catch, 1 is written. Page 1 says you pay every year, for 10 years. Where is \"only once\" written? The paper says otherwise. Page 2 says 10.5 lakh rupees, not 20 lakh rupees.",
+  "audio": "/saved/sb-pitch-en.mp3"
+ },
+ "en-pitch-hi": {
+  "answer": "उन्होंने 4 बातें कहीं। 2 काग़ज़ से अलग हैं, 1 पक्की नहीं हो सकी, 1 सही लिखी है। काग़ज़ कुछ और कहता है। पेज 1 पर लिखा है: इस पॉलिसी में, निवेश पोर्टफोलियो में निवेश का जोखिम पॉलिसीधारक द्वारा उठाया जाता है। काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पॉलिसी शुरू होने से 5 साल का लॉक-इन पीरियड है। लॉक-इन पीरियड के दौरान कोई भी पैसा नहीं निकाला जा सकता।",
+  "audio": "/saved/en-pitch-hi.mp3"
+ },
+ "en-pitch-en": {
+  "answer": "They made 4 promises. 2 don't match the paper, 1 I couldn't confirm, 1 is written. The paper says otherwise. Page 1 says: IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER. The paper says otherwise. Page 2 says: There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
+  "audio": "/saved/en-pitch-en.mp3"
+ }
+}

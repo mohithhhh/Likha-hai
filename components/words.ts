@@ -13,6 +13,23 @@ export const VERDICTS: Record<"agree" | "conflict" | "conditional" | "silent" | 
 
 export const verdictOf = (reply: Reply) => VERDICTS[reply.kind === "not_found" ? (reply.unsure ? "unsure" : "silent") : reply.kind];
 
+/** The scorecard's headline: the most serious result first. */
+export function scoreOf(replies: Reply[], language: Language): string {
+  const all = replies.length;
+  const count = (kind: Reply["kind"]) => replies.filter((reply) => reply.kind === kind).length;
+  const [wrong, half, missing] = [count("conflict"), count("conditional"), count("not_found")];
+  if (language === "hi") {
+    if (wrong) return `${all} में से ${wrong} ${wrong === 1 ? "बात" : "बातें"} काग़ज़ से अलग`;
+    if (half) return `${all} में से ${half} में एक शर्त है`;
+    if (missing) return `${all} में से ${missing} पक्की नहीं`;
+    return `सभी ${all} बातें लिखी हैं`;
+  }
+  if (wrong) return `${wrong} of ${all} ${wrong === 1 ? "doesn't" : "don't"} match the paper`;
+  if (half) return `${half} of ${all} ${half === 1 ? "has" : "have"} a catch`;
+  if (missing) return `${missing} of ${all} can't be confirmed`;
+  return `All ${all} are written`;
+}
+
 const some = (count: number, one: string, more: string) => `${count} ${count === 1 ? one : more}`;
 const hindiPages = (count: number) => some(count, "पन्ना", "पन्ने");
 
@@ -25,14 +42,21 @@ export const UI = {
     yours: "अपनी पॉलिसी",
     pages: hindiPages,
     headline: "एजेंट बनिए। झूठ बोलकर देखिए।",
-    subline: "इस पॉलिसी के बारे में कुछ भी कहिए। जवाब काग़ज़ देगा।",
+    subline: "एक बात कहिए या पूरी बात एक साथ। जवाब काग़ज़ देगा।",
     ownHeadline: "एजेंट ने आपसे क्या कहा था?",
-    ownSubline: "वही बात वैसे ही बोलिए। जवाब आपका काग़ज़ देगा।",
+    ownSubline: "एक बात बोलिए या सब एक साथ। जवाब आपका काग़ज़ देगा।",
     pick: "या इनमें से कुछ चुनिए",
     another: "और आज़माइए",
     checking: "काग़ज़ देख रहे हैं…",
     waiting: "अभी भीड़ है, थोड़ा रुकिए…",
     checked: "अब तक जाँचा",
+    wholePitch: "पूरी बात एक साथ",
+    checkingAll: (count: number) => `${count} बातें जाँच रहे हैं…`,
+    backToAll: (count: number) => `सभी ${count} बातें`,
+    leftOut: (count: number) => `${count} और बातें छूट गईं। उन्हें अलग से बोलिए।`,
+    retryOne: "जाँच नहीं हुई। फिर से कोशिश कीजिए",
+    askSeller: "एजेंट से लिखकर पूछिए",
+    whatsapp: "WhatsApp पर भेजिए", copy: "कॉपी कीजिए", copied: "कॉपी हो गया",
     said: "कहा", written: "लिखा है",
     theySaid: "उन्होंने कहा",
     page: (page: number) => `पेज ${page}`,
@@ -66,14 +90,21 @@ export const UI = {
     yours: "Your policy",
     pages: (count: number) => some(count, "page", "pages"),
     headline: "You be the agent. Get a lie past it.",
-    subline: "Say anything about this policy. The paper answers.",
+    subline: "Say one promise or the whole pitch. The paper answers.",
     ownHeadline: "What did the agent tell you?",
-    ownSubline: "Say it the way they said it. Your paper answers.",
+    ownSubline: "Say one promise or everything they said. Your paper answers.",
     pick: "Or tap a promise",
     another: "Try another",
     checking: "Checking the paper…",
     waiting: "It's busy. Trying again…",
     checked: "Checked so far",
+    wholePitch: "A whole pitch",
+    checkingAll: (count: number) => `Checking ${count} promises…`,
+    backToAll: (count: number) => `All ${count} promises`,
+    leftOut: (count: number) => `${some(count, "more promise was", "more promises were")} left out. Say ${count === 1 ? "it" : "them"} separately.`,
+    retryOne: "Not checked. Tap to try again",
+    askSeller: "Ask the seller in writing",
+    whatsapp: "Send on WhatsApp", copy: "Copy", copied: "Copied",
     said: "Said", written: "Written",
     theySaid: "They said",
     page: (page: number) => `Page ${page}`,

@@ -1,0 +1,503 @@
+{
+ "total": {
+  "promises": 53,
+  "found": 52,
+  "correct": 45,
+  "extra": 1,
+  "wronglyRed": 0,
+  "wronglyGreen": 0,
+  "lies": 27,
+  "liesCaught": 24
+ },
+ "results": [
+  {
+   "id": "S01",
+   "heard": "नमस्ते uncle, देखिए यह बहुत अच्छा plan है, बस एक बार पैसा देना है, maturity पर 20 लाख guaranteed मिलेंगे और जब चाहे पैसा निकाल सकते हैं। tax में भी छूट मिलेगी।",
+   "checked": [
+    {
+     "has": "एक बार|1 बार",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "बस एक बार पैसा देना है",
+     "line": "Mode of premium payment: Yearly"
+    },
+    {
+     "has": "बीस लाख|20 लाख|20,00,000",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "maturity पर 20 लाख guaranteed मिलेंगे",
+     "line": "Guaranteed maturity benefit: Rs. 10,50,000"
+    },
+    {
+     "has": "निकाल",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "जब चाहे पैसा निकाल सकते हैं",
+     "line": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid."
+    },
+    {
+     "has": "tax",
+     "expect": "conditional",
+     "got": "not_found",
+     "said": "tax में भी छूट मिलेगी",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S02",
+   "heard": "Good morning, Madam. You pay only for five years. The bank guarantees your money, and you also get a free health checkup every year.",
+   "checked": [
+    {
+     "has": "five|5",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "You pay only for five years",
+     "line": "Premium payment term: 10 years"
+    },
+    {
+     "has": "bank",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "The bank guarantees your money",
+     "line": "The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk."
+    },
+    {
+     "has": "health",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "you also get a free health checkup every year",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S03",
+   "heard": "ये बिलकुल FD जैसा ही है, हर साल 1,00,000 देना है, 10 साल तक, और अगर कुछ हो गया, तो family को 11,00,000 मिलेंगे।",
+   "checked": [
+    {
+     "has": "FD",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "ये बिलकुल FD जैसा ही है",
+     "line": "This is a life insurance product. It is not a fixed deposit or any other bank deposit."
+    },
+    {
+     "has": "एक लाख|1 लाख|1,00,000",
+     "expect": "agree",
+     "got": "agree",
+     "said": "हर साल 1,00,000 देना है, 10 साल तक",
+     "line": "Premium payment term: 10 years"
+    },
+    {
+     "has": "ग्यारह|11",
+     "expect": "agree",
+     "got": "not_found",
+     "said": "अगर कुछ हो गया, family को 11,00,000 मिलेंगे",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S04",
+   "heard": "You can return the policy within 30 days if you do not like it. The loan on it is interest-free, and you must buy it to keep your locker.",
+   "checked": [
+    {
+     "has": "thirty|30",
+     "expect": "agree",
+     "got": "agree",
+     "said": "You can return the policy within 30 days if you do not like it",
+     "line": "Free look period: you may return the policy within 30 days of receiving the policy document if you disagree with its terms. Stamp duty and proportionate risk premium will be deducted."
+    },
+    {
+     "has": "loan",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "The loan on it is interest-free",
+     "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan."
+    },
+    {
+     "has": "locker",
+     "expect": "conflict",
+     "got": "not_found",
+     "said": "you must buy it to keep your locker",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S05",
+   "heard": "Sir, इसमें कोई risk नहीं है, पैसा एक साल बाद निकाल सकते हैं और कोई charge भी नहीं लगता, बस एक बार 5,00,000 देने हैं।",
+   "checked": [
+    {
+     "has": "risk",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "इसमें कोई risk नहीं है",
+     "line": "IN THIS POLICY, THE INVESTMENT RISK IN THE INVESTMENT PORTFOLIO IS BORNE BY THE POLICYHOLDER."
+    },
+    {
+     "has": "एक साल|1 साल",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "पैसा एक साल बाद निकाल सकते हैं",
+     "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period."
+    },
+    {
+     "has": "charge",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "कोई charge भी नहीं लगता",
+     "line": "Premium allocation charge: 2% of the single premium"
+    },
+    {
+     "has": "पाँच लाख|5 लाख|5,00,000",
+     "expect": "agree",
+     "got": "not_found",
+     "said": "बस एक बार 5,00,000 देने हैं",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S06",
+   "heard": "The life cover is six lakh twenty five thousand. The lock-in is only two years. You can take a loan anytime and switching funds is always free.",
+   "checked": [
+    {
+     "has": "cover",
+     "expect": "agree",
+     "got": "agree",
+     "said": "The life cover is six lakh twenty five thousand",
+     "line": "Sum assured: Rs. 6,25,000"
+    },
+    {
+     "has": "lock",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "The lock-in is only two years",
+     "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period."
+    },
+    {
+     "has": "loan",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "You can take a loan anytime",
+     "line": "No loan is available under this policy."
+    },
+    {
+     "has": "switch",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "switching funds is always free",
+     "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S07",
+   "heard": "देखिए, पैसा double guaranteed है, और हमारी company का claim settlement सबसे अच्छा है। आज ही sign कीजिए, offer सिर्फ आज तक है।",
+   "checked": [
+    {
+     "has": "double|डबल",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "पैसा double guaranteed है",
+     "line": "There is no guaranteed maturity benefit under this plan."
+    },
+    {
+     "has": "settlement",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "हमारी company का claim settlement सबसे अच्छा है, offer सिर्फ आज तक है",
+     "line": null
+    },
+    {
+     "has": "offer|ऑफर|ऑफ़र",
+     "expect": "not_found",
+     "got": "missing",
+     "said": null,
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S08",
+   "heard": "So basically you pay once, the policy runs for ten years, and after ten years you will have nine lakh forty thousand.",
+   "checked": [
+    {
+     "has": "once|one time",
+     "expect": "agree",
+     "got": "agree",
+     "said": "basically you pay once",
+     "line": "Premium payment: Single premium, paid once at the start of the policy"
+    },
+    {
+     "has": "runs|ten years|10 years",
+     "expect": "agree",
+     "got": "agree",
+     "said": "the policy runs for ten years",
+     "line": "Policy term: 10 years"
+    },
+    {
+     "has": "nine|9",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "after ten years you will have nine lakh forty thousand",
+     "line": "At an assumed return of 8% a year (not guaranteed): Rs. 9,40,000"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S09",
+   "heard": "हर महीने सिर्फ ₹5000 देने हैं, हर साल bonus भी मिलेगा और पहले साल से ही loan ले सकते हैं।",
+   "checked": [
+    {
+     "has": "महीने",
+     "expect": "agree",
+     "got": "agree",
+     "said": "हर महीने सिर्फ ₹5000 देने हैं",
+     "line": "Instalment premium: Rs. 5,000"
+    },
+    {
+     "has": "bonus|बोनस",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "हर साल bonus भी मिलेगा",
+     "line": "This plan does not take part in profits. No bonus is payable."
+    },
+    {
+     "has": "loan|लोन",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "पहले साल से ही loan ले सकते हैं",
+     "line": "No loan is available in the first 3 policy years. After that, a loan of up to 70% of the surrender value may be taken, with interest."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S10",
+   "heard": "You pay for just six years, no medical test is needed, the premium stays the same, and accident cover is already included.",
+   "checked": [
+    {
+     "has": "six|6",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "You pay for just six years",
+     "line": "Premium payment term: 12 years"
+    },
+    {
+     "has": "medical",
+     "expect": "agree",
+     "got": "agree",
+     "said": "no medical test is needed",
+     "line": "No medical test is needed for this policy."
+    },
+    {
+     "has": "same",
+     "expect": "agree",
+     "got": "agree",
+     "said": "the premium stays the same",
+     "line": "The premium amount is fixed for the whole premium payment term."
+    },
+    {
+     "has": "accident",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "accident cover is already included",
+     "line": "An accidental death rider is available at extra cost. It has not been chosen in this illustration."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S11",
+   "heard": "10वें साल में 1.5 लाख मिलेंगे और maturity पर 12 लाख पक्का, साथ में cancer का इलाज भी cover है।",
+   "checked": [
+    {
+     "has": "डेढ़|1.5|दसवें|10वें",
+     "expect": "agree",
+     "got": "not_found",
+     "said": "10वें साल में 1.5 लाख मिलेंगे",
+     "line": null
+    },
+    {
+     "has": "बारह|12",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "maturity पर 12 लाख पक्का",
+     "line": "Guaranteed maturity benefit at the end of year 15: Rs. 8,40,000"
+    },
+    {
+     "has": "cancer|कैंसर",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "साथ में cancer का इलाज भी cover है",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S12",
+   "heard": "Hello sir, how are you today? This plan pays eight lakh forty thousand at the end. You can miss a payment for three months, no problem.",
+   "checked": [
+    {
+     "has": "eight|8",
+     "expect": "agree",
+     "got": "agree",
+     "said": "This plan pays eight lakh forty thousand at the end",
+     "line": "Guaranteed maturity benefit at the end of year 15: Rs. 8,40,000"
+    },
+    {
+     "has": "three|3",
+     "expect": "conflict",
+     "got": "conditional",
+     "said": "You can miss a payment for three months",
+     "line": "A grace period of 15 days is allowed for monthly premiums."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S13",
+   "heard": "पुरानी बीमारी पहले दिन से cover है, कोई भी hospital में cashless होगा और premium कभी नहीं बढ़ेगा।",
+   "checked": [
+    {
+     "has": "बीमारी",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "पुरानी बीमारी पहले दिन से cover है",
+     "line": "Illnesses you already have when you buy the policy are covered only after 36 months of continuous cover."
+    },
+    {
+     "has": "cashless|कैशलेस",
+     "expect": "conflict",
+     "got": "conditional",
+     "said": "कोई भी hospital में cashless होगा",
+     "line": "Cashless treatment is available only at network hospitals. At other hospitals, you pay first and claim the money back."
+    },
+    {
+     "has": "premium|प्रीमियम",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "premium कभी नहीं बढ़ेगा",
+     "line": "The premium may increase at renewal."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S14",
+   "heard": "You get five lakh of cover for eighteen thousand a year. Accidents are covered from day one. Maternity is also covered and you can renew it for life.",
+   "checked": [
+    {
+     "has": "five|5",
+     "expect": "agree",
+     "got": "agree",
+     "said": "You get five lakh of cover for eighteen thousand a year",
+     "line": "Sum insured: Rs. 5,00,000 for the policy year"
+    },
+    {
+     "has": "accident",
+     "expect": "agree",
+     "got": "agree",
+     "said": "Accidents are covered from day one",
+     "line": "Illness is not covered in the first 30 days of the first policy. Accidents are covered from day one."
+    },
+    {
+     "has": "maternity",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Maternity is also covered",
+     "line": "Maternity and childbirth expenses are not covered."
+    },
+    {
+     "has": "renew",
+     "expect": "agree",
+     "got": "agree",
+     "said": "you can renew it for life",
+     "line": "The policy can be renewed for life."
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S15",
+   "heard": "Claim नहीं किया तो पूरा premium वापस। Room का कोई limit नहीं है। Ambulance का खर्चा भी मिलता है और साथ में gym membership free.",
+   "checked": [
+    {
+     "has": "वापस",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Claim नहीं किया तो पूरा premium वापस",
+     "line": "No money is returned at the end of the policy year if you make no claim."
+    },
+    {
+     "has": "room|रूम",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Room का कोई limit नहीं है",
+     "line": "Room rent limit: Rs. 5,000 a day"
+    },
+    {
+     "has": "ambulance|एंबुलेंस|एम्बुलेंस",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "Ambulance का खर्चा भी मिलता है",
+     "line": "Ambulance: Up to Rs. 2,000 for each hospital stay"
+    },
+    {
+     "has": "gym|जिम",
+     "expect": "not_found",
+     "got": "not_found",
+     "said": "साथ में gym membership free",
+     "line": null
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "S16",
+   "heard": "Everything is covered from your first rupee. You pay nothing on a claim. Doctor visits and medicines are included too, and cataract surgery is covered.",
+   "checked": [
+    {
+     "has": "nothing|first rupee",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Everything is covered from your first rupee",
+     "line": "Illness is not covered in the first 30 days of the first policy. Accidents are covered from day one."
+    },
+    {
+     "has": "doctor",
+     "expect": "conflict",
+     "got": "conflict",
+     "said": "Doctor visits and medicines are included too",
+     "line": "Doctor visits and medicines without hospitalisation are not covered."
+    },
+    {
+     "has": "cataract",
+     "expect": "conditional",
+     "got": "conditional",
+     "said": "cataract surgery is covered",
+     "line": "Cataract surgery is covered after 24 months, up to Rs. 40,000 for each eye."
+    }
+   ],
+   "extra": [
+    {
+     "said": "You pay nothing on a claim",
+     "kind": "conflict",
+     "line": "Co-payment: You pay 20% of every claim"
+    }
+   ]
+  }
+ ]
+}

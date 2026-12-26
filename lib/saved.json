@@ -265,6 +265,94 @@
   },
   "audio": "/saved/sb-once-hi.mp3"
  },
+ "sb-term-en": {
+  "said": "The policy runs for twenty years.",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "Yes, this is written. Page 1 says: Policy term: 20 years",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "hindi": "पॉलिसी की अवधि: 20 वर्ष",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-en.mp3"
+ },
+ "sb-term-hi": {
+  "said": "Policy बीस साल की है।",
+  "kind": "agree",
+  "unsure": false,
+  "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: पॉलिसी की अवधि: 20 वर्ष",
+  "line": {
+   "id": "L13",
+   "page": 1,
+   "text": "Policy term: 20 years",
+   "hindi": "पॉलिसी की अवधि: 20 वर्ष",
+   "area": [
+    0.06665879203086857,
+    0.6139808744310352,
+    0.9333412079691314,
+    0.658342729082279
+   ]
+  },
+  "stamp": null,
+  "audio": "/saved/sb-term-hi.mp3"
+ },
+ "sb-twenty-en": {
+  "said": "Twenty lakh is guaranteed at maturity.",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "The paper says otherwise. Page 2 says 10.5 lakh rupees, not 20 lakh rupees.",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "hindi": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "Money at maturity"
+  },
+  "audio": "/saved/sb-twenty-en.mp3"
+ },
+ "sb-twenty-hi": {
+  "said": "Maturity पर बीस लाख पक्का मिलेंगे।",
+  "kind": "conflict",
+  "unsure": false,
+  "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर 10.5 लाख रुपये लिखा है, 20 लाख रुपये नहीं।",
+  "line": {
+   "id": "L19",
+   "page": 2,
+   "text": "Guaranteed maturity benefit: Rs. 10,50,000",
+   "hindi": "गारंटीकृत मैच्योरिटी लाभ: Rs. 10,50,000",
+   "area": [
+    0.06665879203086857,
+    0.12428835901504712,
+    0.9333412079691314,
+    0.16820478556812962
+   ]
+  },
+  "stamp": {
+   "said": 2000000,
+   "written": 1050000,
+   "about": "Money at maturity"
+  },
+  "audio": "/saved/sb-twenty-hi.mp3"
+ },
  "sb-years-en": {
   "said": "You pay for ten years.",
   "kind": "agree",

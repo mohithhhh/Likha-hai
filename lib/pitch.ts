@@ -100,8 +100,6 @@ export async function splitPitch(said: string): Promise<string[]> {
   return found.length < 2 ? [said] : found;
 }
 
-const HI_KIND = { conflict: "काग़ज़ से अलग", conditional: "में पूरी बात नहीं बताई गई", agree: "लिखी है", not_found: "काग़ज़ में नहीं मिली" };
-
 /** The spoken summary: how many of each, then the first two answers where the paper says otherwise. */
 export function sumUp(items: { kind: Kind; answer: string }[], language: Language): string {
   const count = (kind: Kind) => items.filter((item) => item.kind === kind).length;
@@ -109,8 +107,8 @@ export function sumUp(items: { kind: Kind; answer: string }[], language: Languag
   const hi = language === "hi";
   const parts = order.filter((kind) => count(kind)).map((kind) => {
     const n = count(kind);
-    if (hi) return `${n} ${kind === "conflict" ? `${HI_KIND.conflict} ${n > 1 ? "हैं" : "है"}` : kind === "conditional" ? HI_KIND.conditional : `${HI_KIND[kind]}${n > 1 && kind === "agree" ? "" : ""}`}`;
-    return { conflict: `${n} ${n > 1 ? "don't" : "doesn't"} match the paper`, conditional: `${n} ${n > 1 ? "have" : "has"} a catch`, agree: `${n} ${n > 1 ? "are" : "is"} written`, not_found: `${n} I couldn't find` }[kind];
+    if (hi) return { conflict: `${n} काग़ज़ से अलग ${n > 1 ? "हैं" : "है"}`, conditional: `${n} में एक शर्त है`, agree: `${n} सही लिखी ${n > 1 ? "हैं" : "है"}`, not_found: `${n} पक्की नहीं हो सकी` }[kind];
+    return { conflict: `${n} ${n > 1 ? "don't" : "doesn't"} match the paper`, conditional: `${n} ${n > 1 ? "have" : "has"} a catch`, agree: `${n} ${n > 1 ? "are" : "is"} written`, not_found: `${n} I couldn't confirm` }[kind];
   });
   const wrong = items.filter((item) => item.kind === "conflict");
   const read = wrong.slice(0, 2).map((item) => item.answer);

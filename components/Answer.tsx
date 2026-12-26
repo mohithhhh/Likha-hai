@@ -3,6 +3,7 @@ import type { Language } from "@/lib/answer.ts";
 import { shortRupees } from "@/lib/numbers.ts";
 import type { Reply } from "@/lib/reply.ts";
 import type { PagePicture } from "./PaperView.tsx";
+import { AskSeller } from "./AskSeller.tsx";
 import { Snippet } from "./Snippet.tsx";
 import { aboutIn, rupeesIn, UI, verdictOf } from "./words.ts";
 
@@ -50,6 +51,7 @@ export function Answer({ reply, language, playing, blocked, picture, onPlay, onS
       ) : (
         <p className="spoken">{reply.answer}</p>
       )}
+      <AskSeller replies={[reply]} language={language} />
     </section>
   );
 }

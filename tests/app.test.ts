@@ -3,8 +3,11 @@ import { test } from "node:test";
 import { tooMany } from "../lib/limit.ts";
 import { linesFrom, paperFrom } from "../lib/shape.ts";
 import { areaOf } from "../lib/reply.ts";
-import { SAMPLES } from "../lib/samples.ts";
+import { readyMade, SAMPLES } from "../lib/samples.ts";
 import saved from "../lib/saved.json" with { type: "json" };
+import savedPitches from "../lib/saved-pitches.json" with { type: "json" };
+import { askSeller } from "../lib/message.ts";
+import { dropRepeats, keepOwnWords, maybeSeveral, sumUp } from "../lib/pitch.ts";
 
 process.env.SARVAM_API_KEY = "test-only";
 const { makeTicket, readTicket } = await import("../lib/ticket.ts");
@@ -14,15 +17,16 @@ const { patientFetch } = await import("../lib/sarvam.ts");
 
 test("only signed answers can be spoken", () => {
   const ticket = makeTicket("पेज 1 पर लिखा है", "hi");
-  assert.deepEqual(readTicket(ticket), { answer: "पेज 1 पर लिखा है", language: "hi", sample: false });
+  assert.deepEqual(readTicket(ticket), { answer: "पेज 1 पर लिखा है", language: "hi", sample: false, kind: null });
   assert.equal(readTicket(makeTicket("Page 1", "en", true))!.sample, true);
+  assert.equal(readTicket(makeTicket("Page 1", "en", true, "agree"))!.kind, "agree");
   const other = makeTicket("something else", "en");
   assert.equal(readTicket(`${ticket.split(".")[0]}.${other.split(".")[1]}`), null);
   assert.equal(readTicket(""), null);
 });
 
 test("one visitor cannot use up the credits", () => {
-  for (let i = 0; i < 12; i++) assert.equal(tooMany("a", "check", 1000 + i), false);
+  for (let i = 0; i < 30; i++) assert.equal(tooMany("a", "check", 1000 + i), false);
   assert.equal(tooMany("a", "check", 1100), true);
   assert.equal(tooMany("b", "check", 1100), false);
   assert.equal(tooMany("a", "check", 62_000), false);
@@ -89,8 +93,8 @@ test("a table row is highlighted as a slice of its table", () => {
 });
 
 test("every suggested promise has a saved answer in both languages", () => {
-  for (const { suggestions } of SAMPLES) {
-    for (const { id, text } of suggestions) {
+  for (const item of SAMPLES) {
+    for (const { id, text } of readyMade(item)) {
       for (const language of ["hi", "en"]) {
         const reply = (saved as Record<string, { said: string; audio: string }>)[`${id}-${language}`];
         assert.equal(reply?.said, text[language as "hi" | "en"]);
@@ -98,6 +102,39 @@ test("every suggested promise has a saved answer in both languages", () => {
       }
     }
   }
+});
+
+test("every ready-made pitch has a saved summary that matches its answers", () => {
+  for (const { pitch } of SAMPLES) {
+    for (const language of ["hi", "en"] as const) {
+      const replies = pitch.parts.map(({ id }) => (saved as unknown as Record<string, { kind: "agree"; answer: string }>)[`${id}-${language}`]);
+      assert.equal((savedPitches as Record<string, { answer: string }>)[`${pitch.id}-${language}`].answer, sumUp(replies, language));
+    }
+  }
+});
+
+test("a pitch is only split into the seller's own words", () => {
+  const said = "You pay for 5 years, there is no risk, and the bonus is guaranteed.";
+  assert.deepEqual(keepOwnWords("- You pay for 5 years\n- and there is no risk.\n- the bonus is guaranteed", said), ["You pay for 5 years", "there is no risk", "the bonus is guaranteed"]);
+  assert.deepEqual(keepOwnWords("- You pay for 7 years", said), [], "a changed number is thrown out");
+  assert.deepEqual(keepOwnWords("- The company promises a free holiday abroad", said), [], "an invented promise is thrown out");
+  assert.deepEqual(keepOwnWords("Here are the promises:\nrisk", said), []);
+  assert.deepEqual(dropRepeats(["just one lakh rupees", "In total you pay just one lakh rupees", "no risk", "no risk"]), ["In total you pay just one lakh rupees", "no risk"]);
+  assert.equal(maybeSeveral("You only pay once."), false);
+  assert.equal(maybeSeveral(said), true);
+});
+
+test("the message to the seller asks about everything the paper doesn't confirm", () => {
+  const line = { id: "L1", page: 1, text: "Mode of premium payment: Yearly", hindi: "वार्षिक", area: null };
+  const red = { said: "You only pay once.", kind: "conflict", unsure: false, line } as const;
+  const green = { said: "It runs for 20 years.", kind: "agree", unsure: false, line } as const;
+  const grey = { said: "You get a gift.", kind: "not_found", unsure: false, line: null } as const;
+  assert.equal(askSeller([green], "en"), null);
+  const message = askSeller([red, green, grey], "en")!;
+  assert.match(message, /1\. You said: "You only pay once\."\nPage 1 says: "Mode of premium payment: Yearly"/);
+  assert.match(message, /2\. You said: "You get a gift\."\nI couldn't find this/);
+  assert.doesNotMatch(message, /20 years|lie|fraud|cheat|false/i);
+  assert.match(askSeller([red], "hi")!, /"Mode of premium payment: Yearly"/, "the policy is quoted in its own words");
 });
 
 test("a paper sent by the browser is checked before use", () => {

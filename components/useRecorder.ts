@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 export type RecorderState = "idle" | "starting" | "recording";
-const LONGEST = 15_000;
+const LONGEST = 28_000; // Saaras takes up to 30 seconds at a time.
 const TAP = 350;
 
 /**
