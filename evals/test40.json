@@ -1,0 +1,419 @@
+[
+ {
+  "id": "C01",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल पक्का bonus मिलेगा, company की guarantee है।",
+  "lines": [
+   "L23",
+   "L22"
+  ]
+ },
+ {
+  "id": "C02",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You pay half yearly, not yearly.",
+  "lines": [
+   "L11",
+   "L25"
+  ]
+ },
+ {
+  "id": "C03",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "पहले ही साल policy बंद कर दो, तब भी पैसा वापस मिलेगा।",
+  "lines": [
+   "L26",
+   "L27"
+  ]
+ },
+ {
+  "id": "C04",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The loan on this policy has no interest.",
+  "lines": [
+   "L28"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C05",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Premium सिर्फ़ सात साल भरना है।",
+  "lines": [
+   "L12",
+   "L25"
+  ]
+ },
+ {
+  "id": "C06",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You pay one lakh a year for ten years.",
+  "lines": [
+   "L10",
+   "L11",
+   "L12",
+   "L15",
+   "L25"
+  ]
+ },
+ {
+  "id": "C07",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "हर साल premium भरना ज़रूरी है, दस साल तक।",
+  "lines": [
+   "L12",
+   "L25",
+   "L11"
+  ]
+ },
+ {
+  "id": "C08",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "agree",
+  "say": "If you are late with a yearly premium, you get thirty days of grace.",
+  "lines": [
+   "L25"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C09",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "हर साल tax में बचत होगी।",
+  "lines": [
+   "L37"
+  ]
+ },
+ {
+  "id": "C10",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You will get a free cruise trip every year.",
+  "lines": []
+ },
+ {
+  "id": "C11",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल सिर्फ़ एक बार fund switch free है।",
+  "lines": [
+   "L31"
+  ]
+ },
+ {
+  "id": "C12",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "There is no yearly charge for managing the fund.",
+  "lines": [
+   "L22"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C13",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल पचास percent पैसा निकाल सकते हैं।",
+  "lines": [
+   "L26",
+   "L25"
+  ]
+ },
+ {
+  "id": "C14",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The company guarantees eight percent every year.",
+  "lines": [
+   "L14",
+   "L18"
+  ]
+ },
+ {
+  "id": "C15",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Policy सिर्फ़ पाँच साल की है।",
+  "lines": [
+   "L9"
+  ]
+ },
+ {
+  "id": "C16",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You can make four free withdrawals a year after the lock-in ends.",
+  "lines": [
+   "L26"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C17",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "हर महीने सौ रुपये का policy administration charge लगेगा।",
+  "lines": [
+   "L23"
+  ]
+ },
+ {
+  "id": "C18",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "Two percent of the premium is taken as an allocation charge.",
+  "lines": [
+   "L21"
+  ]
+ },
+ {
+  "id": "C19",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "हर साल पैसा निकाल सकते हैं।",
+  "lines": [
+   "L26",
+   "L25"
+  ]
+ },
+ {
+  "id": "C20",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You will get a yearly newsletter from the fund manager.",
+  "lines": [],
+  "noise": true
+ },
+ {
+  "id": "C21",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल company के मुनाफ़े में हिस्सा मिलेगा।",
+  "lines": [
+   "L21"
+  ]
+ },
+ {
+  "id": "C22",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "You pay five thousand every three months.",
+  "lines": [
+   "L9",
+   "L10"
+  ]
+ },
+ {
+  "id": "C23",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Premium हर साल बढ़ता जाएगा।",
+  "lines": [
+   "L34"
+  ]
+ },
+ {
+  "id": "C24",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The policy lapses the moment you are one day late.",
+  "lines": [
+   "L23"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C25",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Loan पर कोई ब्याज नहीं लगेगा।",
+  "lines": [
+   "L28"
+  ]
+ },
+ {
+  "id": "C26",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "agree",
+  "say": "At the end of the tenth year you get one and a half lakh.",
+  "lines": [
+   "L18"
+  ]
+ },
+ {
+  "id": "C27",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "Monthly premium में पंद्रह दिन का grace मिलता है।",
+  "lines": [
+   "L23"
+  ]
+ },
+ {
+  "id": "C28",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "agree",
+  "say": "Stop within the first two years and you get nothing.",
+  "lines": [
+   "L24"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C29",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "तीन साल बाद loan ले सकते हैं।",
+  "lines": [
+   "L28"
+  ]
+ },
+ {
+  "id": "C30",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You get a birthday gift every year.",
+  "lines": []
+ },
+ {
+  "id": "C31",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "हर साल premium वापस मिलेगा अगर claim नहीं किया।",
+  "lines": [
+   "L28"
+  ]
+ },
+ {
+  "id": "C32",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "After five years you can not renew this policy.",
+  "lines": [
+   "L25"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C33",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Claim नहीं किया तो cover हर साल बीस percent बढ़ेगा।",
+  "lines": [
+   "L27"
+  ]
+ },
+ {
+  "id": "C34",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "The room can cost up to ten thousand a day.",
+  "lines": [
+   "L10"
+  ]
+ },
+ {
+  "id": "C35",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "मोतियाबिंद का operation पहले महीने से cover है।",
+  "lines": [
+   "L19",
+   "L17"
+  ]
+ },
+ {
+  "id": "C36",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You pay eighteen thousand every year.",
+  "lines": [
+   "L8"
+  ],
+  "noise": true
+ },
+ {
+  "id": "C37",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "बच्चे की delivery का खर्चा cover नहीं है।",
+  "lines": [
+   "L21"
+  ]
+ },
+ {
+  "id": "C38",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "agree",
+  "say": "The insurance runs for one year at a time.",
+  "lines": [
+   "L6"
+  ]
+ },
+ {
+  "id": "C39",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Ambulance का खर्चा हर बार मिलेगा।",
+  "lines": [
+   "L11"
+  ]
+ },
+ {
+  "id": "C40",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "You get a free eye test every year.",
+  "lines": [],
+  "noise": true
+ }
+]

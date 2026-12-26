@@ -1,19 +1,19 @@
 // Runs a set of promises through the whole chain, as real audio, and reports accuracy and speed.
-// Usage: npm run eval -- practice   or   npm run eval -- test   or   npm run eval -- test100
+// Usage: npm run eval -- practice   or   npm run eval -- test   or   npm run eval -- test100   or   npm run eval -- test40
 import fs from "node:fs";
 import { checkPromise, listen, say } from "../lib/check.ts";
 import { loadPaper } from "../lib/load.ts";
 import { sarvam } from "../lib/sarvam.ts";
 import type { Kind } from "../lib/verdict.ts";
 
-type Item = { id: string; paper: string; lang: "hi" | "en"; expect: Kind; say: string; noise?: boolean };
+type Item = { id: string; paper: string; lang: "hi" | "en"; expect: Kind; say: string; noise?: boolean; lines?: string[] };
 const set = process.argv[2] ?? "practice";
 const items: Item[] = JSON.parse(fs.readFileSync(new URL(`./${set}.json`, import.meta.url), "utf8"));
 const VOICES = {
   hi: ["amit_hi_conversational", "kavya_hi_conversational", "sumit_hi_conversational"],
   en: ["dev_en_conversational", "rohan_en_recovery", "sanchita_en_companion"],
 };
-// The 100-promise test uses ten other voices, five in each language.
+// The 100-promise and 40-promise tests use ten other voices, five in each language.
 const MORE_VOICES = {
   hi: ["aditya_hi_sales", "aparna_hi_customer", "manan_hi_conversational", "ishita_hi_banking", "kabir_hi_conversational"],
   en: ["dev_en_recovery", "neha_en_customer", "amelia_en_conversational", "deven_en_conversation", "aparna_en_companion"],
@@ -55,7 +55,7 @@ async function clip(item: Item, index: number): Promise<URL> {
   if (!fs.existsSync(file)) {
     const made = await sarvam().textToSpeech.convert({
       text: item.say, model: "bulbul:v4-flash", language_code: item.lang === "hi" ? "hi-IN" : "en-IN",
-      speaker: (set === "test100" ? MORE_VOICES[item.lang][Math.floor(index / 2) % 5] : VOICES[item.lang][index % 3]) as never, output_audio_codec: "wav",
+      speaker: (["test100", "test40"].includes(set) ? MORE_VOICES[item.lang][Math.floor(index / 2) % 5] : VOICES[item.lang][index % 3]) as never, output_audio_codec: "wav",
     });
     const wav = Buffer.from(made.audios.join(""), "base64");
     fs.writeFileSync(file, item.noise ? withNoise(wav) : wav);
@@ -77,7 +77,8 @@ async function run(item: Item, index: number) {
   await reader.cancel();
   return {
     id: item.id, paper: item.paper, noise: item.noise ?? false, promise: item.say, heard: heard.text, expected: item.expect, got: result.verdict.kind,
-    reason: result.verdict.reason, line: result.verdict.line?.text ?? null, answer: result.answer,
+    reason: result.verdict.reason, line: result.verdict.line?.text ?? null,
+    ...(item.lines?.length && result.verdict.line ? { rightLine: item.lines.includes(result.verdict.line.id) } : {}), answer: result.answer,
     ms: { listen: Math.round(afterListening - start), verdict: Math.round(afterVerdict - afterListening), total: Math.round(total) },
   };
 }
@@ -112,11 +113,12 @@ const summary = {
 const share = (some: typeof results) => `${some.filter((r) => r.got === r.expected).length} of ${some.length}`;
 const groups = {
   byPaper: Object.fromEntries([...new Set(results.map((r) => r.paper))].map((paper) => [paper, share(results.filter((r) => r.paper === paper))])),
+  rightLine: `${results.filter((r) => r.rightLine).length} of ${results.filter((r) => r.rightLine !== undefined).length}`,
   withNoise: share(results.filter((r) => r.noise)),
   withoutNoise: share(results.filter((r) => !r.noise)),
 };
 for (const r of results) {
-  console.log(`${r.got === r.expected ? "ok  " : "MISS"} ${r.id} ${r.expected} -> ${r.got} (${r.reason}) ${r.ms.total}ms | ${r.heard} | ${r.answer}`);
+  console.log(`${r.got === r.expected ? "ok  " : "MISS"} ${r.id} ${r.expected} -> ${r.got} (${r.reason}) ${r.rightLine === false ? "WRONG LINE " : ""}${r.ms.total}ms | ${r.heard} | ${r.answer}`);
 }
 for (const line of failed) console.log(`ERROR ${line}`);
 console.log(summary, groups);
