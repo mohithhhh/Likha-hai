@@ -78,15 +78,17 @@ What the score didn't show: **four answers had the right colour but highlighted 
 
 | 40 promises | [Before](evals/results/test40-before-fix.json) | [First run after](evals/results/test40-first-run-after-fix.json) | [Now](evals/results/test40-latest.json) |
 |---|---|---|---|
-| Right line highlighted | 25 of 33 | 33 of 33 | 35 of 35 |
-| All answers correct | 34 of 40 | 35 of 40 | 37 of 40 |
+| Right line highlighted | 25 of 33 | 33 of 33 | 34 of 34 |
+| All answers correct | 34 of 40 | 35 of 40 | 36 of 40 |
 | False promises caught | 18 of 20 | 18 of 20 | 18 of 20 |
 | Wrongly red | 0 of 20 | 0 of 20 | 0 of 20 |
 | Wrongly green | 1 | 0 | 0 |
 
 "Now" includes two small fixes made after seeing the first run, so only the middle column is a test on unseen promises.
 
-**The 100 promises again, after the fix:** still 89 correct and 0 wrongly red, with the four wrong lines corrected, but [33 of 40 lies caught](evals/results/test100-latest.json) instead of 36. We compared the old and new code on those 40 lies, twice each. The old code caught 63 of 72 and the new code 61 of 70 (the rest hit the rate limit), so this is mostly variation between runs: some lies sit right at the 90% bar for red. We left the bar where it is, because lowering it risks accusing honest sellers.
+**The 100 promises again, after the fix:** still 89 correct and 0 wrongly red, with the four wrong lines corrected, but 33 of 40 lies caught instead of 36. We compared the old and new code on those 40 lies, twice each. The old code caught 63 of 72 and the new code 61 of 70 (the rest hit the rate limit), so this is mostly variation between runs: some lies sit right at the 90% bar for red. We left the bar where it is, because lowering it risks accusing honest sellers.
+
+**A later fix:** "20 lakh guaranteed" was sometimes compared with the death benefit instead of the maturity amount, because the promise names neither. Plain code now treats money as life cover only if the promise mentions death, family or cover. After that, the 100 promises give [91 correct, 35 of 40 lies caught and 0 wrongly red](evals/results/test100-latest.json).
 
 **An earlier set of 30 promises**, written before the rules were built and run on 25 December: 9 of 10 false promises caught, 0 of 20 wrongly red, 27 of 30 correct ([every answer](evals/results/test-first-run.json)).
 

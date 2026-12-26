@@ -197,3 +197,10 @@ test("items of a numbered list are quoted one at a time", () => {
   const list = `i. Policy Term : 10 years ii. Maximum Age : 50 years iii. Mode of Premium payment : Single premium ${"iv. Another item that says something else here ".repeat(5)}`;
   assert.ok(sentences(list).includes("iii. Mode of Premium payment : Single premium"));
 });
+
+test("a guaranteed amount is money at the end, unless the promise is about life cover", () => {
+  const field = (english: string) => parseClaim(`english | ${english}\nnumber | sum_assured | 2000000\nfrequency | none`).numbers[0].field;
+  assert.equal(field("You will definitely get twenty lakh."), "maturity");
+  assert.equal(field("Your family will get twenty lakh."), "sum_assured");
+  assert.equal(field("There is a life cover of twenty lakh."), "sum_assured");
+});

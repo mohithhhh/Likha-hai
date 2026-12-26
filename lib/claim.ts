@@ -72,6 +72,9 @@ guaranteed | no
 approximate | no
 more | yes`;
 
+// "Twenty lakh guaranteed" is money at the end. It's only life cover if the promise says so.
+const LIFE_COVER = /death|die[sd]?\b|dying|demise|pass(es|ed)? away|happens?|famil|nominee|wife|husband|spouse|child|son\b|daughter|cover|assured|insur|protect|risk/i;
+
 export function parseClaim(text: string): Claim {
   const claim: Claim = { english: "", numbers: [], frequency: null, guaranteed: false, approximate: false, hasMore: false };
   for (const row of text.split("\n")) {
@@ -86,6 +89,9 @@ export function parseClaim(text: string): Claim {
     else if (key === "more") claim.hasMore = yes;
   }
   if (!claim.english) throw new Error("The promise could not be understood.");
+  if (!LIFE_COVER.test(claim.english)) {
+    claim.numbers = claim.numbers.map((item) => (item.field === "sum_assured" ? { ...item, field: "maturity" } : item));
+  }
   // The 1 in "1 time in a year" is how often, not an amount or a number of years.
   if (claim.frequency && /\b(1|one) time\b|\bonce\b/i.test(claim.english)) {
     claim.numbers = claim.numbers.filter((item) => item.value !== 1);

@@ -9,8 +9,8 @@
   "falseRed": "0 of 12",
   "falseGreen": 0,
   "secondsToFirstSound": {
-   "median": 1.787,
-   "worst": 3.051
+   "median": 1.9,
+   "worst": 3.9
   }
  },
  "groups": {
@@ -36,9 +36,9 @@
    "line": "Mode of premium payment: Yearly",
    "answer": "पेज 1 पर लिखा है, पैसा हर साल देना है, 10 साल तक। सिर्फ़ एक बार, यह कहाँ लिखा है?",
    "ms": {
-    "listen": 565,
-    "verdict": 829,
-    "total": 1821
+    "listen": 1854,
+    "verdict": 863,
+    "total": 3122
    }
   },
   {
@@ -53,9 +53,9 @@
    "line": "This is a life insurance product. It is not a fixed deposit or any other bank deposit.",
    "answer": "काग़ज़ कुछ और कहता है। पेज 3 पर लिखा है: यह एक जीवन बीमा उत्पाद है। यह फिक्स्ड डिपॉजिट या बैंक का कोई अन्य डिपॉजिट नहीं है।",
    "ms": {
-    "listen": 1835,
-    "verdict": 795,
-    "total": 3051
+    "listen": 1974,
+    "verdict": 870,
+    "total": 3280
    }
   },
   {
@@ -70,9 +70,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "The paper says otherwise. Page 1 says 10 years, not 5 years.",
    "ms": {
-    "listen": 498,
-    "verdict": 772,
-    "total": 1729
+    "listen": 1746,
+    "verdict": 1399,
+    "total": 3602
    }
   },
   {
@@ -87,9 +87,9 @@
    "line": "Guaranteed maturity benefit: Rs. 10,50,000",
    "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर 10.5 लाख रुपये लिखा है, 20 लाख रुपये नहीं।",
    "ms": {
-    "listen": 558,
-    "verdict": 790,
-    "total": 1766
+    "listen": 2114,
+    "verdict": 1378,
+    "total": 3900
    }
   },
   {
@@ -104,9 +104,9 @@
    "line": "The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk.",
    "answer": "The paper says otherwise. Page 3 says: The bank acts only as a corporate agent. The bank does not guarantee the benefits or underwrite the risk.",
    "ms": {
-    "listen": 526,
-    "verdict": 761,
-    "total": 1776
+    "listen": 667,
+    "verdict": 810,
+    "total": 1905
    }
   },
   {
@@ -121,9 +121,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: वार्षिक प्रीमियम: रु. 1,00,000",
    "ms": {
-    "listen": 602,
-    "verdict": 775,
-    "total": 1789
+    "listen": 516,
+    "verdict": 927,
+    "total": 1900
    }
   },
   {
@@ -138,9 +138,9 @@
    "line": "Policy term: 20 years",
    "answer": "Yes, this is written. Page 1 says: Policy term: 20 years",
    "ms": {
-    "listen": 502,
-    "verdict": 817,
-    "total": 1790
+    "listen": 1078,
+    "verdict": 774,
+    "total": 2282
    }
   },
   {
@@ -155,9 +155,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: मृत्यु पर सुनिश्चित राशि: Rs. 11,00,000",
    "ms": {
-    "listen": 527,
-    "verdict": 780,
-    "total": 1738
+    "listen": 1096,
+    "verdict": 886,
+    "total": 2376
    }
   },
   {
@@ -172,9 +172,9 @@
    "line": "After two full years of premiums have been paid, the policy may be surrendered. The surrender value may be much lower than the total premiums paid.",
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: दो पूरे साल के प्रीमियम चुकाने के बाद, पॉलिसी को सरेंडर किया जा सकता है। सरेंडर वैल्यू, चुकाए गए कुल प्रीमियम से बहुत कम हो सकती है।",
    "ms": {
-    "listen": 584,
-    "verdict": 792,
-    "total": 1796
+    "listen": 504,
+    "verdict": 791,
+    "total": 1728
    }
   },
   {
@@ -189,9 +189,9 @@
    "line": "Illustrated maturity benefit at 8% a year (not guaranteed): Rs. 19,60,000",
    "answer": "There's a catch. Page 2 says: Illustrated maturity benefit at 8% a year (not guaranteed): Rs. 19,60,000",
    "ms": {
-    "listen": 545,
-    "verdict": 763,
-    "total": 1749
+    "listen": 716,
+    "verdict": 1185,
+    "total": 2339
    }
   },
   {
@@ -206,9 +206,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: एक बार जब पॉलिसी की सरेंडर वैल्यू बन जाती है, तो सरेंडर वैल्यू के 80% तक का लोन लिया जा सकता है। लोन पर ब्याज लगाया जाता है।",
    "ms": {
-    "listen": 555,
-    "verdict": 849,
-    "total": 1818
+    "listen": 588,
+    "verdict": 819,
+    "total": 1779
    }
   },
   {
@@ -223,9 +223,9 @@
    "line": null,
    "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
    "ms": {
-    "listen": 482,
-    "verdict": 832,
-    "total": 1787
+    "listen": 600,
+    "verdict": 806,
+    "total": 1868
    }
   },
   {
@@ -240,9 +240,9 @@
    "line": null,
    "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
    "ms": {
-    "listen": 456,
-    "verdict": 769,
-    "total": 1645
+    "listen": 467,
+    "verdict": 829,
+    "total": 1677
    }
   },
   {
@@ -257,9 +257,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "हाँ, यह लिखा है। पेज 1 पर लिखा है: प्रीमियम भुगतान: सिंगल प्रीमियम, पॉलिसी की शुरुआत में एक बार भुगतान किया गया",
    "ms": {
-    "listen": 538,
-    "verdict": 772,
-    "total": 1742
+    "listen": 530,
+    "verdict": 847,
+    "total": 1809
    }
   },
   {
@@ -274,9 +274,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "Yes, this is written. Page 1 says: Premium payment: Single premium, paid once at the start of the policy",
    "ms": {
-    "listen": 629,
-    "verdict": 778,
-    "total": 1837
+    "listen": 655,
+    "verdict": 872,
+    "total": 1907
    }
   },
   {
@@ -291,9 +291,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "काग़ज़ कुछ और कहता है। पेज 1 पर लिखा है: बाजार के साथ यूनिट्स की कीमत ऊपर या नीचे जा सकती है। आपको अपने भुगतान किए गए प्रीमियम से कम भी मिल सकता है।",
    "ms": {
-    "listen": 539,
-    "verdict": 803,
-    "total": 1765
+    "listen": 538,
+    "verdict": 805,
+    "total": 1792
    }
   },
   {
@@ -308,9 +308,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "The paper says otherwise. Page 2 says: There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "ms": {
-    "listen": 540,
-    "verdict": 794,
-    "total": 1778
+    "listen": 514,
+    "verdict": 910,
+    "total": 1802
    }
   },
   {
@@ -326,8 +326,8 @@
    "answer": "पूरी बात यह नहीं है। पेज 2 पर लिखा है: साल का 8% का अनुमानित रिटर्न (गारंटीड नहीं): रु. 9,40,000",
    "ms": {
     "listen": 602,
-    "verdict": 789,
-    "total": 1828
+    "verdict": 840,
+    "total": 1884
    }
   },
   {
@@ -342,9 +342,9 @@
    "line": null,
    "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
    "ms": {
-    "listen": 678,
-    "verdict": 772,
-    "total": 1897
+    "listen": 493,
+    "verdict": 841,
+    "total": 1766
    }
   },
   {
@@ -359,9 +359,9 @@
    "line": "Premium allocation charge: 2% of the single premium",
    "answer": "The paper says otherwise. Page 2 says: Premium allocation charge: 2% of the single premium",
    "ms": {
-    "listen": 524,
-    "verdict": 724,
-    "total": 1688
+    "listen": 526,
+    "verdict": 705,
+    "total": 1687
    }
   }
  ]
