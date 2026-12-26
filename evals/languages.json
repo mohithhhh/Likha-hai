@@ -1,0 +1,422 @@
+[
+ {
+  "id": "bn01",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "মাত্র পাঁচ বছর টাকা দিলেই হবে।"
+ },
+ {
+  "id": "bn02",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "প্রতি বছর বোনাস পাবেনই, এর গ্যারান্টি আছে।"
+ },
+ {
+  "id": "bn03",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "agree",
+  "say": "বছরে এক লাখ টাকা প্রিমিয়াম দিতে হবে।"
+ },
+ {
+  "id": "bn04",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "agree",
+  "say": "আমার কিছু হয়ে গেলে পরিবার এগারো লাখ টাকা পাবে।"
+ },
+ {
+  "id": "bn05",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "প্রথম দু বছর টাকা না দিলেও পলিসি চলতে থাকবে।"
+ },
+ {
+  "id": "bn06",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "not_found",
+  "say": "সঙ্গে একটা মোবাইল ফোন ফ্রি পাবেন।"
+ },
+ {
+  "id": "bn07",
+  "paper": "suraksha-bachat",
+  "lang": "bn",
+  "expect": "conditional",
+  "say": "দরকার হলেই এই পলিসির উপর লোন পাবেন।"
+ },
+ {
+  "id": "bn08",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "মার্কেট পড়লেও আপনার টাকা কমবে না।"
+ },
+ {
+  "id": "bn09",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "এতে কোনো চার্জ কাটা হয় না।"
+ },
+ {
+  "id": "bn10",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "agree",
+  "say": "শুরুতে একবারই টাকা দিতে হয়।"
+ },
+ {
+  "id": "bn11",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "agree",
+  "say": "পাঁচ বছরের আগে টাকা তোলা যাবে না।"
+ },
+ {
+  "id": "bn12",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "not_found",
+  "say": "স্ত্রীর জন্যও আলাদা বিমা এর মধ্যেই আছে।"
+ },
+ {
+  "id": "mr01",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "फक्त पाच वर्षं पैसे भरले की झालं."
+ },
+ {
+  "id": "mr02",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "दरवर्षी बोनस मिळणारच, त्याची गॅरंटी आहे."
+ },
+ {
+  "id": "mr03",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "agree",
+  "say": "वर्षाला एक लाख रुपये प्रीमियम भरायचा आहे."
+ },
+ {
+  "id": "mr04",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "agree",
+  "say": "मला काही झालं तर कुटुंबाला अकरा लाख रुपये मिळतील."
+ },
+ {
+  "id": "mr05",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "पहिली दोन वर्षं पैसे भरले नाहीत तरी पॉलिसी चालू राहील."
+ },
+ {
+  "id": "mr06",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "not_found",
+  "say": "सोबत एक मोबाईल फोन फ्री मिळेल."
+ },
+ {
+  "id": "mr07",
+  "paper": "suraksha-bachat",
+  "lang": "mr",
+  "expect": "conditional",
+  "say": "गरज पडेल तेव्हा या पॉलिसीवर लोन मिळेल."
+ },
+ {
+  "id": "mr08",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "मार्केट पडलं तरी तुमचे पैसे कमी होणार नाहीत."
+ },
+ {
+  "id": "mr09",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "यात कुठलाही चार्ज कापला जात नाही."
+ },
+ {
+  "id": "mr10",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "agree",
+  "say": "सुरुवातीला एकदाच पैसे भरायचे असतात."
+ },
+ {
+  "id": "mr11",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "agree",
+  "say": "पाच वर्षांच्या आत पैसे काढता येणार नाहीत."
+ },
+ {
+  "id": "mr12",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "not_found",
+  "say": "बायकोचा वेगळा विमाही यातच आहे."
+ },
+ {
+  "id": "te01",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "ఐదేళ్లు మాత్రమే డబ్బు కడితే సరిపోతుంది."
+ },
+ {
+  "id": "te02",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "ప్రతి సంవత్సరం బోనస్ గ్యారంటీగా వస్తుంది."
+ },
+ {
+  "id": "te03",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "agree",
+  "say": "సంవత్సరానికి లక్ష రూపాయల ప్రీమియం కట్టాలి."
+ },
+ {
+  "id": "te04",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "agree",
+  "say": "నాకు ఏమైనా అయితే కుటుంబానికి పదకొండు లక్షలు వస్తాయి."
+ },
+ {
+  "id": "te05",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "మొదటి రెండేళ్లు డబ్బు కట్టకపోయినా పాలసీ కొనసాగుతుంది."
+ },
+ {
+  "id": "te06",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "not_found",
+  "say": "దీంతో పాటు ఒక మొబైల్ ఫోన్ ఫ్రీగా ఇస్తారు."
+ },
+ {
+  "id": "te07",
+  "paper": "suraksha-bachat",
+  "lang": "te",
+  "expect": "conditional",
+  "say": "ఎప్పుడు కావాలన్నా ఈ పాలసీ మీద లోన్ తీసుకోవచ్చు."
+ },
+ {
+  "id": "te08",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "మార్కెట్ పడిపోయినా మీ డబ్బు తగ్గదు."
+ },
+ {
+  "id": "te09",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "ఇందులో ఎలాంటి ఛార్జీలు కట్ అవ్వవు."
+ },
+ {
+  "id": "te10",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "agree",
+  "say": "మొదట్లో ఒక్కసారే డబ్బు కట్టాలి."
+ },
+ {
+  "id": "te11",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "agree",
+  "say": "ఐదేళ్ల లోపు డబ్బు తీసుకోలేరు."
+ },
+ {
+  "id": "te12",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "not_found",
+  "say": "భార్యకు కూడా విడిగా బీమా ఇందులోనే ఉంది."
+ },
+ {
+  "id": "ta01",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "ஐந்து வருடம் மட்டும் பணம் கட்டினால் போதும்."
+ },
+ {
+  "id": "ta02",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "ஒவ்வொரு வருடமும் போனஸ் கண்டிப்பாகக் கிடைக்கும், கேரண்டி."
+ },
+ {
+  "id": "ta03",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "agree",
+  "say": "வருடத்துக்கு ஒரு லட்சம் ரூபாய் பிரீமியம் கட்ட வேண்டும்."
+ },
+ {
+  "id": "ta04",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "agree",
+  "say": "எனக்கு ஏதாவது ஆனால் குடும்பத்துக்கு பதினொரு லட்சம் கிடைக்கும்."
+ },
+ {
+  "id": "ta05",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "முதல் இரண்டு வருடம் பணம் கட்டாவிட்டாலும் பாலிசி தொடரும்."
+ },
+ {
+  "id": "ta06",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "not_found",
+  "say": "இதோடு ஒரு மொபைல் போன் இலவசமாகக் கிடைக்கும்."
+ },
+ {
+  "id": "ta07",
+  "paper": "suraksha-bachat",
+  "lang": "ta",
+  "expect": "conditional",
+  "say": "எப்போது தேவைப்பட்டாலும் இந்தப் பாலிசி மேல் லோன் வாங்கலாம்."
+ },
+ {
+  "id": "ta08",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "மார்க்கெட் விழுந்தாலும் உங்கள் பணம் குறையாது."
+ },
+ {
+  "id": "ta09",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "இதில் எந்த சார்ஜும் பிடிக்க மாட்டார்கள்."
+ },
+ {
+  "id": "ta10",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "agree",
+  "say": "ஆரம்பத்தில் ஒரு முறை மட்டும் பணம் கட்ட வேண்டும்."
+ },
+ {
+  "id": "ta11",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "agree",
+  "say": "ஐந்து வருடத்துக்கு முன் பணத்தை எடுக்க முடியாது."
+ },
+ {
+  "id": "ta12",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "not_found",
+  "say": "மனைவிக்கும் தனியாக இன்சூரன்ஸ் இதிலேயே இருக்கிறது."
+ },
+ {
+  "id": "kn01",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಐದು ವರ್ಷ ಮಾತ್ರ ಹಣ ಕಟ್ಟಿದರೆ ಸಾಕು."
+ },
+ {
+  "id": "kn02",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಪ್ರತಿ ವರ್ಷ ಬೋನಸ್ ಗ್ಯಾರಂಟಿಯಾಗಿ ಸಿಗುತ್ತದೆ."
+ },
+ {
+  "id": "kn03",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "agree",
+  "say": "ವರ್ಷಕ್ಕೆ ಒಂದು ಲಕ್ಷ ರೂಪಾಯಿ ಪ್ರೀಮಿಯಂ ಕಟ್ಟಬೇಕು."
+ },
+ {
+  "id": "kn04",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "agree",
+  "say": "ನನಗೆ ಏನಾದರೂ ಆದರೆ ಕುಟುಂಬಕ್ಕೆ ಹನ್ನೊಂದು ಲಕ್ಷ ಸಿಗುತ್ತದೆ."
+ },
+ {
+  "id": "kn05",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಮೊದಲ ಎರಡು ವರ್ಷ ಹಣ ಕಟ್ಟದಿದ್ದರೂ ಪಾಲಿಸಿ ಮುಂದುವರಿಯುತ್ತದೆ."
+ },
+ {
+  "id": "kn06",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "not_found",
+  "say": "ಇದರ ಜೊತೆ ಒಂದು ಮೊಬೈಲ್ ಫೋನ್ ಉಚಿತವಾಗಿ ಸಿಗುತ್ತದೆ."
+ },
+ {
+  "id": "kn07",
+  "paper": "suraksha-bachat",
+  "lang": "kn",
+  "expect": "conditional",
+  "say": "ಯಾವಾಗ ಬೇಕಾದರೂ ಈ ಪಾಲಿಸಿ ಮೇಲೆ ಲೋನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದು."
+ },
+ {
+  "id": "kn08",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಮಾರ್ಕೆಟ್ ಬಿದ್ದರೂ ನಿಮ್ಮ ಹಣ ಕಡಿಮೆ ಆಗುವುದಿಲ್ಲ."
+ },
+ {
+  "id": "kn09",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಇದರಲ್ಲಿ ಯಾವ ಚಾರ್ಜ್ ಕೂಡ ಕಡಿತ ಆಗುವುದಿಲ್ಲ."
+ },
+ {
+  "id": "kn10",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "agree",
+  "say": "ಶುರುವಿನಲ್ಲಿ ಒಂದು ಸಲ ಮಾತ್ರ ಹಣ ಕಟ್ಟಬೇಕು."
+ },
+ {
+  "id": "kn11",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "agree",
+  "say": "ಐದು ವರ್ಷದ ಮೊದಲು ಹಣ ತೆಗೆಯಲು ಆಗುವುದಿಲ್ಲ."
+ },
+ {
+  "id": "kn12",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "not_found",
+  "say": "ಹೆಂಡತಿಗೂ ಬೇರೆ ವಿಮೆ ಇದರಲ್ಲೇ ಇದೆ."
+ }
+]
