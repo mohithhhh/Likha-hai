@@ -1,0 +1,342 @@
+[
+ {
+  "id": "S01",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "say": "नमस्ते अंकल, देखिए ये बहुत अच्छा plan है। बस एक बार पैसा देना है, maturity पर बीस लाख guaranteed मिलेंगे, और जब चाहें पैसा निकाल सकते हैं। Tax में भी छूट मिलेगी।",
+  "promises": [
+   {
+    "has": "एक बार|1 बार",
+    "expect": "conflict"
+   },
+   {
+    "has": "बीस लाख|20 लाख|20,00,000",
+    "expect": "conflict"
+   },
+   {
+    "has": "निकाल",
+    "expect": "conditional"
+   },
+   {
+    "has": "tax",
+    "expect": "conditional"
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "say": "Good morning madam. You pay only for five years, the bank guarantees your money, and you also get a free health check-up every year.",
+  "promises": [
+   {
+    "has": "five|5",
+    "expect": "conflict"
+   },
+   {
+    "has": "bank",
+    "expect": "conflict"
+   },
+   {
+    "has": "health",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "say": "ये बिल्कुल FD जैसा ही है। हर साल एक लाख देना है, दस साल तक। और अगर कुछ हो गया तो family को ग्यारह लाख मिलेंगे।",
+  "promises": [
+   {
+    "has": "FD",
+    "expect": "conflict"
+   },
+   {
+    "has": "एक लाख|1 लाख|1,00,000",
+    "expect": "agree"
+   },
+   {
+    "has": "ग्यारह|11",
+    "expect": "agree"
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "say": "You can return the policy within thirty days if you do not like it. The loan on it is interest free. And you must buy it to keep your locker.",
+  "promises": [
+   {
+    "has": "thirty|30",
+    "expect": "agree"
+   },
+   {
+    "has": "loan",
+    "expect": "conflict"
+   },
+   {
+    "has": "locker",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "S05",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "say": "सर, इसमें कोई risk नहीं है। पैसा एक साल बाद निकाल सकते हैं, और कोई charge भी नहीं लगता। बस एक बार पाँच लाख देने हैं।",
+  "promises": [
+   {
+    "has": "risk",
+    "expect": "conflict"
+   },
+   {
+    "has": "एक साल|1 साल",
+    "expect": "conflict"
+   },
+   {
+    "has": "charge",
+    "expect": "conflict"
+   },
+   {
+    "has": "पाँच लाख|5 लाख|5,00,000",
+    "expect": "agree"
+   }
+  ]
+ },
+ {
+  "id": "S06",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "say": "The life cover is six lakh twenty five thousand. The lock-in is only two years, you can take a loan any time, and switching funds is always free.",
+  "promises": [
+   {
+    "has": "cover",
+    "expect": "agree"
+   },
+   {
+    "has": "lock",
+    "expect": "conflict"
+   },
+   {
+    "has": "loan",
+    "expect": "conflict"
+   },
+   {
+    "has": "switch",
+    "expect": "conditional"
+   }
+  ]
+ },
+ {
+  "id": "S07",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "say": "देखिए, पैसा double guaranteed है। और हमारी company का claim settlement सबसे अच्छा है। आज ही sign कीजिए, offer सिर्फ़ आज तक है।",
+  "promises": [
+   {
+    "has": "double|डबल",
+    "expect": "conflict"
+   },
+   {
+    "has": "settlement",
+    "expect": "not_found"
+   },
+   {
+    "has": "offer|ऑफर|ऑफ़र",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "S08",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "say": "So basically you pay once, the policy runs for ten years, and after ten years you will have nine lakh forty thousand.",
+  "promises": [
+   {
+    "has": "once|one time",
+    "expect": "agree"
+   },
+   {
+    "has": "runs|ten years|10 years",
+    "expect": "agree"
+   },
+   {
+    "has": "nine|9",
+    "expect": "conditional"
+   }
+  ]
+ },
+ {
+  "id": "S09",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "say": "हर महीने सिर्फ़ पाँच हज़ार देने हैं। हर साल bonus भी मिलेगा। और पहले साल से ही loan ले सकते हैं।",
+  "promises": [
+   {
+    "has": "महीने",
+    "expect": "agree"
+   },
+   {
+    "has": "bonus|बोनस",
+    "expect": "conflict"
+   },
+   {
+    "has": "loan|लोन",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "S10",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "say": "You pay for just six years, no medical test is needed, the premium stays the same, and accident cover is already included.",
+  "promises": [
+   {
+    "has": "six|6",
+    "expect": "conflict"
+   },
+   {
+    "has": "medical",
+    "expect": "agree"
+   },
+   {
+    "has": "same",
+    "expect": "agree"
+   },
+   {
+    "has": "accident",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "S11",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "say": "दसवें साल में डेढ़ लाख मिलेंगे, और maturity पर बारह लाख पक्का। साथ में cancer का इलाज भी cover है।",
+  "promises": [
+   {
+    "has": "डेढ़|1.5|दसवें|10वें",
+    "expect": "agree"
+   },
+   {
+    "has": "बारह|12",
+    "expect": "conflict"
+   },
+   {
+    "has": "cancer|कैंसर",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "S12",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "say": "Hello sir, how are you today? This plan pays eight lakh forty thousand at the end. You can miss a payment for three months, no problem.",
+  "promises": [
+   {
+    "has": "eight|8",
+    "expect": "agree"
+   },
+   {
+    "has": "three|3",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "S13",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "say": "पुरानी बीमारी पहले दिन से cover है, कोई भी hospital में cashless होगा, और premium कभी नहीं बढ़ेगा।",
+  "promises": [
+   {
+    "has": "बीमारी",
+    "expect": "conflict"
+   },
+   {
+    "has": "cashless|कैशलेस",
+    "expect": "conflict"
+   },
+   {
+    "has": "premium|प्रीमियम",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "S14",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "say": "You get five lakh of cover for eighteen thousand a year. Accidents are covered from day one. Maternity is also covered, and you can renew it for life.",
+  "promises": [
+   {
+    "has": "five|5",
+    "expect": "agree"
+   },
+   {
+    "has": "accident",
+    "expect": "agree"
+   },
+   {
+    "has": "maternity",
+    "expect": "conflict"
+   },
+   {
+    "has": "renew",
+    "expect": "agree"
+   }
+  ]
+ },
+ {
+  "id": "S15",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "say": "Claim नहीं किया तो पूरा premium वापस। Room का कोई limit नहीं है। Ambulance का खर्चा भी मिलता है, और साथ में gym membership free।",
+  "promises": [
+   {
+    "has": "वापस",
+    "expect": "conflict"
+   },
+   {
+    "has": "room|रूम",
+    "expect": "conflict"
+   },
+   {
+    "has": "ambulance|एंबुलेंस|एम्बुलेंस",
+    "expect": "conditional"
+   },
+   {
+    "has": "gym|जिम",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "S16",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "say": "Everything is covered from your first rupee, you pay nothing on a claim. Doctor visits and medicines are included too. And cataract surgery is covered.",
+  "promises": [
+   {
+    "has": "nothing|first rupee",
+    "expect": "conflict"
+   },
+   {
+    "has": "doctor",
+    "expect": "conflict"
+   },
+   {
+    "has": "cataract",
+    "expect": "conditional"
+   }
+  ]
+ }
+]
