@@ -1,0 +1,174 @@
+[
+ {
+  "id": "R01",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "say": "अरे भाभी जी, tension मत लीजिए। दो साल premium भर दीजिए बस, बाक़ी company संभाल लेगी। बीस साल बाद साढ़े दस लाख तो पक्का मिलेगा, और साथ में एक mixer grinder free दे रहे हैं।",
+  "promises": [
+   {
+    "has": "दो साल|2 साल",
+    "expect": "conflict"
+   },
+   {
+    "has": "साढ़े दस|10.5|10,50,000",
+    "expect": "agree"
+   },
+   {
+    "has": "mixer|मिक्सर",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "say": "Trust me on this one. The premium is one lakh a year, bonuses are guaranteed every year, and if you skip the first two years nothing happens to the policy.",
+  "promises": [
+   {
+    "has": "one lakh|1 lakh|1,00,000",
+    "expect": "agree"
+   },
+   {
+    "has": "bonus",
+    "expect": "conflict"
+   },
+   {
+    "has": "skip|two years|2 years",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "say": "ये policy दस साल की है। Lock-in सिर्फ़ एक साल का है। Market गिरा तो भी आपका पैसा नहीं घटेगा, और साल में बारह बार fund switch free है।",
+  "promises": [
+   {
+    "has": "दस साल|10 साल",
+    "expect": "agree"
+   },
+   {
+    "has": "lock",
+    "expect": "conflict"
+   },
+   {
+    "has": "market|मार्केट",
+    "expect": "conflict"
+   },
+   {
+    "has": "switch|स्विच",
+    "expect": "agree"
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "say": "There are no charges in this plan and your spouse is covered as well. After five years you can take out as much as you want.",
+  "promises": [
+   {
+    "has": "charge",
+    "expect": "conflict"
+   },
+   {
+    "has": "spouse",
+    "expect": "not_found"
+   },
+   {
+    "has": "five|5",
+    "expect": "conditional"
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "paper": "sahaj-monthly",
+  "lang": "hi",
+  "say": "पंद्रह साल की policy है, premium बारह साल भरना है। Nominee कभी भी बदल सकते हैं, और late होने पर तीन महीने का time मिलता है।",
+  "promises": [
+   {
+    "has": "पंद्रह|15",
+    "expect": "agree"
+   },
+   {
+    "has": "बारह|12",
+    "expect": "agree"
+   },
+   {
+    "has": "nominee|नॉमिनी",
+    "expect": "agree"
+   },
+   {
+    "has": "तीन|3",
+    "expect": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "paper": "sahaj-monthly",
+  "lang": "en",
+  "say": "If you stop paying after one year you still get your money back. The loan is available from the first month. And there is a discount if you pay online.",
+  "promises": [
+   {
+    "has": "stop",
+    "expect": "conflict"
+   },
+   {
+    "has": "loan",
+    "expect": "conflict"
+   },
+   {
+    "has": "online",
+    "expect": "not_found"
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "paper": "swasthya-kavach",
+  "lang": "hi",
+  "say": "पाँच लाख का cover है। Claim में आपको कुछ नहीं देना पड़ेगा, और delivery का hospital खर्चा भी इसी में है। साठ साल के बाद भी renew होता रहेगा।",
+  "promises": [
+   {
+    "has": "पाँच लाख|5 लाख|5,00,000",
+    "expect": "agree"
+   },
+   {
+    "has": "कुछ नहीं",
+    "expect": "conflict"
+   },
+   {
+    "has": "delivery|डिलीवरी",
+    "expect": "conflict"
+   },
+   {
+    "has": "renew|रिन्यू",
+    "expect": "agree"
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "paper": "swasthya-kavach",
+  "lang": "en",
+  "say": "You can take any room you like in the hospital. Dental treatment is covered, and old illnesses are covered from the first day itself.",
+  "promises": [
+   {
+    "has": "room",
+    "expect": "conflict"
+   },
+   {
+    "has": "dental",
+    "expect": "conditional"
+   },
+   {
+    "has": "illness",
+    "expect": "conflict"
+   }
+  ]
+ }
+]
