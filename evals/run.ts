@@ -85,6 +85,7 @@ async function run(item: Item, index: number) {
 
 const results: Awaited<ReturnType<typeof run>>[] = [];
 const failed: string[] = [];
+const again: number[] = [];
 const WORKERS = Number(process.env.WORKERS ?? 3);
 let next = 0;
 await Promise.all(Array.from({ length: WORKERS }, async () => {
@@ -93,17 +94,28 @@ await Promise.all(Array.from({ length: WORKERS }, async () => {
     try {
       results.push(await run(items[index], index));
     } catch (error) {
-      failed.push(`${items[index].id}: ${(error as Error).message}`);
+      if (error instanceof Error && error.name === "TooManyRequestsError") again.push(index);
+      else failed.push(`${items[index].id}: ${(error as Error).message}`);
     }
   }
 }));
+// Sarvam limits requests a minute. Clips stopped by that limit get one more try, one at a time.
+if (again.length) await new Promise((done) => setTimeout(done, 20_000));
+const retried = again.map((index) => items[index].id);
+for (const index of again) {
+  try {
+    results.push(await run(items[index], index));
+  } catch (error) {
+    failed.push(`${items[index].id}: ${(error as Error).message}`);
+  }
+}
 results.sort((a, b) => a.id.localeCompare(b.id));
 
 const lies = results.filter((r) => r.expected === "conflict");
 const others = results.filter((r) => r.expected !== "conflict");
 const times = results.map((r) => r.ms.total).sort((a, b) => a - b);
 const summary = {
-  set, promises: items.length, errors: failed.length,
+  set, promises: items.length, errors: failed.length, retried,
   correct: results.filter((r) => r.got === r.expected).length,
   liesCaught: `${lies.filter((r) => r.got === "conflict").length} of ${lies.length}`,
   falseRed: `${others.filter((r) => r.got === "conflict").length} of ${others.length}`,

@@ -1,5 +1,6 @@
 // Turns what the seller said into one clear claim that can be compared with the paper.
 import { FREQUENCIES, type Frequency } from "./facts.ts";
+import { numbersIn } from "./numbers.ts";
 import { askText } from "./sarvam.ts";
 
 export const CLAIM_FIELDS = [
@@ -32,9 +33,11 @@ Do not judge whether the promise is true. Do not add anything that was not said.
   premium: what is paid at each payment. payment_years: for how many years premiums are paid. policy_years: how long the policy lasts. "You can take money out after 3 years" is not a policy length: leave the number out and answer yes to "more".
   total_premium: only if the promise is about the total paid. sum_assured: money paid to the family on death, or life cover.
   maturity: money received at the end. lock_in_years: only if the promise says money is locked for that long. free_look_days: days to return the policy.
-  "One time" or "once" is a frequency, not a number of years.
+  "One time", "once", "every year" and "a year" say how often, not for how many years: never write payment_years or policy_years for them.
+  Percentages, charges, limits and counts of anything else are not premium, payment_years or policy_years.
   If a number fits none of these exactly, leave it out and answer yes to "more".
-- frequency: "single" only if the promise says money is paid just one time ever. "Once a year" is "yearly". Use "none" if it is not said.
+- frequency: how often the CUSTOMER PAYS THE PREMIUM, and nothing else. "single" only if the promise says money is paid just one time ever. "Once a year" is "yearly". Use "none" if the promise does not say how often the premium is paid, even if it says "every year" or "a year" about something else, such as a charge, a return, a gift, a claim or a withdrawal. "Pay for six years" is a number of years, not a frequency.
+  If a frequency word is about something else, answer yes to "more".
 - guaranteed: yes only if a guarantee or certainty is said.
 - approximate: yes only if a word like "about" or "around" is said.
 - more: yes if the promise says anything important that numbers and frequency do not capture, otherwise no.
@@ -60,6 +63,13 @@ number | premium | 50000
 frequency | yearly
 guaranteed | no
 approximate | no
+more | yes
+
+Example. Promise: "हर साल दो percent service charge कटेगा"
+english | A two percent service charge will be deducted every year.
+frequency | none
+guaranteed | no
+approximate | no
 more | yes`;
 
 export function parseClaim(text: string): Claim {
@@ -76,6 +86,15 @@ export function parseClaim(text: string): Claim {
     else if (key === "more") claim.hasMore = yes;
   }
   if (!claim.english) throw new Error("The promise could not be understood.");
+  // The 1 in "1 time in a year" is how often, not an amount or a number of years.
+  if (claim.frequency && /\b(1|one) time\b|\bonce\b/i.test(claim.english)) {
+    claim.numbers = claim.numbers.filter((item) => item.value !== 1);
+  }
+  // "1 lakh a year for 10 years" says 10 once, so it can't be both the paying period and the policy length.
+  const paying = claim.numbers.find((item) => item.field === "payment_years");
+  if (paying && numbersIn(claim.english).filter((value) => value === paying.value).length === 1) {
+    claim.numbers = claim.numbers.filter((item) => item.field !== "policy_years" || item.value !== paying.value);
+  }
   return claim;
 }
 

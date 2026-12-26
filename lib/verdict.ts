@@ -36,6 +36,13 @@ export const LIMITS = { conflict: 0.9, agree: 0.7, conditional: 0.6, line: 0.3, 
 
 const APPROXIMATE = 0.05;
 
+const WORDS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+/** Numbers on a line, including small ones written as words: "the first two full years". */
+const numbersOn = (text: string) => [
+  ...numbersIn(text),
+  ...(text.toLowerCase().match(/[a-z]+/g) ?? []).map((word) => WORDS.indexOf(word) + 1).filter((value) => value > 0),
+];
+
 const SAME_FIELD: Partial<Record<ClaimField, NumberField>> = {
   premium: "premium",
   payment_years: "payment_years",
@@ -114,10 +121,15 @@ export function decide(claim: Claim, facts: Facts, opinion: Opinion, lines: Line
 
   // If the number that was said is printed on the line Prism picked, the promise is about that line.
   // Comparing it with a different fact would accuse the seller of something they never said.
-  const printed = numbersIn(lineOf(opinion.line)?.text ?? "");
-  const comparisons = compare(claim, facts).filter(
-    (item) => !(item.kind === "conflict" && item.line !== opinion.line && typeof item.said === "number" && printed.includes(item.said)),
-  );
+  const printed = numbersOn(lineOf(opinion.line)?.text ?? "");
+  // "Every year" can be about a charge, a bonus or a withdrawal. If Prism is very sure that another line
+  // decides it, the words were not about how often the premium is paid. "Pay only once" always is.
+  const elsewhere = opinion.lineProbability >= LIMITS.betterLine;
+  const comparisons = compare(claim, facts).filter((item) => {
+    if (item.line === opinion.line) return true;
+    if (item.about === "frequency") return item.said === "single" || !elsewhere;
+    return !(item.kind === "conflict" && typeof item.said === "number" && printed.includes(item.said));
+  });
   const kind = (["conflict", "conditional", "agree"] as const).find((k) => comparisons.some((item) => item.kind === k));
   const candidates = comparisons.filter((item) => item.kind === kind);
   // When several facts fit, show the one on the line Prism picked.

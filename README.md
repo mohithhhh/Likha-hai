@@ -70,12 +70,21 @@ These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
 
 None of the four missed lies got a green answer: three got "there's a catch" and one got "I can't confirm this".
 
-What the score doesn't show:
+What the score didn't show: **four answers had the right colour but highlighted the wrong line** (B013, B054, B056 and B058). The app took words like "yearly" to be about how often the premium is paid. One promise (B097) hit the API's rate limit, was run again alone, and is counted in the 89. Every answer is in [`evals/results/test100-first-run.json`](evals/results/test100-first-run.json).
 
-- **Four answers had the right colour but highlighted the wrong line** (B013, B054, B056 and B058). The app took words like "yearly" to be about how often the premium is paid.
-- One promise (B097) hit the API's rate limit, because the test sends six at a time. It was run again alone and was correct. It is counted in the 89.
+**The fix, checked on 40 more promises.** They were [committed before the fix](https://github.com/mohithhhh/Likha-hai/commit/487f73e), and each one also says which line should be highlighted:
 
-Every answer is in [`evals/results/test100-first-run.json`](evals/results/test100-first-run.json).
+| 40 promises | [Before](evals/results/test40-before-fix.json) | [First run after](evals/results/test40-first-run-after-fix.json) | [Now](evals/results/test40-latest.json) |
+|---|---|---|---|
+| Right line highlighted | 25 of 33 | 33 of 33 | 35 of 35 |
+| All answers correct | 34 of 40 | 35 of 40 | 37 of 40 |
+| False promises caught | 18 of 20 | 18 of 20 | 18 of 20 |
+| Wrongly red | 0 of 20 | 0 of 20 | 0 of 20 |
+| Wrongly green | 1 | 0 | 0 |
+
+"Now" includes two small fixes made after seeing the first run, so only the middle column is a test on unseen promises.
+
+**The 100 promises again, after the fix:** still 89 correct and 0 wrongly red, with the four wrong lines corrected, but [33 of 40 lies caught](evals/results/test100-latest.json) instead of 36. We compared the old and new code on those 40 lies, twice each. The old code caught 63 of 72 and the new code 61 of 70 (the rest hit the rate limit), so this is mostly variation between runs: some lies sit right at the 90% bar for red. We left the bar where it is, because lowering it risks accusing honest sellers.
 
 **An earlier set of 30 promises**, written before the rules were built and run on 25 December: 9 of 10 false promises caught, 0 of 20 wrongly red, 27 of 30 correct ([every answer](evals/results/test-first-run.json)).
 
@@ -109,6 +118,7 @@ On a phone, the microphone only works over HTTPS.
 | `npm test` | Tests the rules. No key needed |
 | `npm run eval -- test` | Runs the 30 promises as audio |
 | `npm run eval -- test100` | Runs the 100 promises as audio |
+| `npm run eval -- test40` | Runs the 40 promises, and checks the highlighted line |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
 | `npm run save-answers` | Refreshes the saved answers |
 | `npm run hear -- clip.wav` | Only turns a clip into text |

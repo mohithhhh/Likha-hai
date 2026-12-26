@@ -91,6 +91,28 @@ test("the code cannot turn an answer green when Prism sees a conflict", () => {
   assert.notEqual(ask(yearly, { frequency: "yearly" }, { conflict: 0.8, not_found: 0.2 }).kind, "agree");
 });
 
+test("\"every year\" about something else never picks the payment line", () => {
+  const bonus = ask(yearly, { frequency: "monthly", hasMore: true }, { conflict: 0.95, line: "L23", lineProbability: 0.9 });
+  assert.deepEqual([bonus.kind, bonus.line!.id], ["conflict", "L23"]);
+  const charge = ask(single, { frequency: "yearly" }, { agree: 0.96, line: "L22", lineProbability: 0.92 });
+  assert.deepEqual([charge.kind, charge.line!.id], ["agree", "L22"]);
+  // Still a payment promise when Prism is not sure of the line, or when the promise is "only once".
+  assert.equal(ask(single, { frequency: "yearly" }, { conflict: 0.95 }).line!.id, "L8");
+  assert.equal(ask(yearly, { frequency: "single" }, { conflict: 0.95, lineProbability: 0.95 }).line!.id, "L11");
+});
+
+test("one number is not used twice, and spelled-out numbers count as printed", () => {
+  const rows = "number | premium | 100000\nnumber | payment_years | 10\nnumber | policy_years | 10\nfrequency | yearly";
+  const fields = (english: string) => parseClaim(`english | ${english}\n${rows}`).numbers.map((item) => item.field);
+  assert.deepEqual(fields("You pay 1 lakh a year for 10 years."), ["premium", "payment_years"]);
+  assert.deepEqual(fields("Pay for 10 years and the policy ends after 10 years."), ["premium", "payment_years", "policy_years"]);
+  const once = parseClaim("english | The premium has to be paid 1 time in a year.\nnumber | payment_years | 1\nfrequency | yearly");
+  assert.deepEqual(once.numbers, []);
+  // L26 says "the first two full years", so the 2 is not about how long the policy lasts.
+  const misread = { numbers: [{ field: "policy_years" as const, value: 2 }], hasMore: true };
+  assert.equal(ask(yearly, misread, { agree: 0.85, line: "L26" }).kind, "agree");
+});
+
 test("Prism alone needs to be at least 90% sure for red, and needs a line", () => {
   assert.equal(ask(yearly, {}, { conflict: 0.95 }).kind, "conflict");
   assert.equal(ask(yearly, {}, { conflict: 0.8, not_found: 0.2 }).kind, "not_found");
