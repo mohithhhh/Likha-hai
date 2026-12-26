@@ -8,10 +8,14 @@ import saved from "../lib/saved.json" with { type: "json" };
 
 process.env.SARVAM_API_KEY = "test-only";
 const { makeTicket, readTicket } = await import("../lib/ticket.ts");
+const { settled, spend, spentToday, today } = await import("../lib/budget.ts");
+const { fingerprint, recall, remember } = await import("../lib/remember.ts");
+const { patientFetch } = await import("../lib/sarvam.ts");
 
 test("only signed answers can be spoken", () => {
   const ticket = makeTicket("पेज 1 पर लिखा है", "hi");
-  assert.deepEqual(readTicket(ticket), { answer: "पेज 1 पर लिखा है", language: "hi" });
+  assert.deepEqual(readTicket(ticket), { answer: "पेज 1 पर लिखा है", language: "hi", sample: false });
+  assert.equal(readTicket(makeTicket("Page 1", "en", true))!.sample, true);
   const other = makeTicket("something else", "en");
   assert.equal(readTicket(`${ticket.split(".")[0]}.${other.split(".")[1]}`), null);
   assert.equal(readTicket(""), null);
@@ -22,6 +26,60 @@ test("one visitor cannot use up the credits", () => {
   assert.equal(tooMany("a", "check", 1100), true);
   assert.equal(tooMany("b", "check", 1100), false);
   assert.equal(tooMany("a", "check", 62_000), false);
+});
+
+test("spending stops at the daily limits and starts again the next day", async () => {
+  process.env.DAILY_RUPEES = "10"; // 1,000 paise: 600 for reading papers, 350 for each visitor.
+  const noon = Date.UTC(2030, 0, 1, 6);
+  assert.equal(today(Date.UTC(2030, 0, 1, 18, 29)), "2030-01-01");
+  assert.equal(today(Date.UTC(2030, 0, 1, 18, 31)), "2030-01-02");
+  const pay = async (visitor: string, cost: number, what?: "paper") => {
+    const allowed = await spend(visitor, cost, what, noon);
+    await settled();
+    return allowed;
+  };
+  assert.equal(await pay("a", 300, "paper"), true);
+  assert.equal(await pay("a", 100), false, "one visitor is over their share");
+  assert.equal(await pay("b", 300, "paper"), true);
+  assert.equal(await pay("c", 50, "paper"), false, "reading papers stops first");
+  assert.equal(await pay("c", 300), true, "checks still work");
+  assert.equal(await pay("d", 200), false, "the whole day is used up");
+  assert.equal(await spentToday(noon), 900);
+  assert.equal(await spend("a", 100, "check", noon + 24 * 3600_000), true);
+  await settled();
+  process.env.DAILY_RUPEES = "0";
+  assert.equal(await spend("e", 1, "check", noon + 48 * 3600_000), false, "0 turns live checking off");
+  delete process.env.DAILY_RUPEES;
+});
+
+test("requests made together are all counted", async () => {
+  const day = Date.UTC(2031, 0, 1, 6);
+  await Promise.all(Array.from({ length: 20 }, (_, i) => spend(`v${i}`, 10, "check", day)));
+  await settled();
+  assert.equal(await spentToday(day), 200);
+});
+
+test("remembers answers without the words that were said", async () => {
+  assert.equal(fingerprint("p", "en", "You only pay once."), fingerprint("p", "en", " you only pay ONCE "));
+  assert.notEqual(fingerprint("p", "en", "8% is guaranteed"), fingerprint("p", "en", "4% is guaranteed"));
+  assert.notEqual(fingerprint("p", "en", "x"), fingerprint("p", "hi", "x"));
+  const reply = { said: "my secret words", audio: "/a", kind: "agree", unsure: false, answer: "Yes", line: null, stamp: null } as const;
+  remember("k1", { ...reply });
+  remember("k2", { ...reply, unsure: true });
+  await new Promise((done) => setTimeout(done, 5));
+  assert.deepEqual(await recall("k1"), { kind: "agree", unsure: false, answer: "Yes", line: null, stamp: null });
+  assert.equal(await recall("k2"), null);
+});
+
+test("a busy answer from Sarvam never asks for a long wait", async () => {
+  const real = globalThis.fetch;
+  const waits: (string | null)[] = [];
+  for (const asked of ["60", "1", null]) {
+    globalThis.fetch = async () => new Response("{}", { status: 429, headers: asked ? { "Retry-After": asked } : {} });
+    waits.push((await patientFetch("https://example.com")).headers.get("Retry-After"));
+  }
+  globalThis.fetch = real;
+  assert.deepEqual(waits, ["4", "1", "2"]);
 });
 
 test("a table row is highlighted as a slice of its table", () => {

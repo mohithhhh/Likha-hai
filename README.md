@@ -110,7 +110,19 @@ On a phone, the microphone only works over HTTPS.
 
 - The app doesn't store recordings or policies. A policy stays in your browser tab, and its text is sent along with each check.
 - Pages and recordings go to Sarvam AI to be processed. Its documentation says Document AI keeps files for 8 days.
+- For answers about the two sample policies only, the server remembers a one-way fingerprint of the promise and the answer for a day. It never keeps the words themselves, or anything about your own policy.
+- Visitors are counted by a scrambled version of their network address, kept for up to 36 hours, so that one person can't use up the credits.
 - Up to 20 pages at a time. English papers work best for now.
+
+## Keeping costs down
+
+A spoken check costs about 30 paise at Sarvam's pay-as-you-go prices, and reading a page costs 50 paise. The live app has these limits:
+
+- **₹100 a day**, by its own estimate. Change it with the `DAILY_RUPEES` environment variable; `0` turns live checking off. Reading new policies stops at 60% of the limit, so the samples keep working. One visitor can use at most 35%.
+- **The same promise isn't paid for twice.** Answers and audio about the sample policies are reused for a day.
+- **When Sarvam is busy**, the app waits and tries again by itself before showing an error.
+
+The daily total is kept in Vercel's Runtime Cache. It is a close estimate, not exact accounting: Vercel can clear that cache, and requests at the same moment on different servers can be undercounted.
 
 | Command | What it does |
 |---|---|

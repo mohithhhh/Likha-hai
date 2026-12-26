@@ -25,6 +25,7 @@
   },
   "dependencies": {
     "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "@vercel/functions": "^4.0.8",
     "next": "^16.5.3",
     "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",

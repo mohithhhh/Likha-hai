@@ -1,4 +1,5 @@
 import { readLines } from "@/lib/paper.ts";
+import { costOf, spend } from "@/lib/budget.ts";
 import { tooMany, visitorOf } from "@/lib/limit.ts";
 
 export const runtime = "nodejs";
@@ -19,6 +20,7 @@ export async function POST(request: Request) {
   if (!(image instanceof File) || image.size > MAX_IMAGE) return problem("bad_request", 400);
   const start = new Uint8Array(await image.slice(0, 3).arrayBuffer());
   if (start[0] !== 0xff || start[1] !== 0xd8 || start[2] !== 0xff) return problem("bad_request", 400);
+  if (!(await spend(visitorOf(request), costOf.page(), "paper"))) return problem("used_up", 429);
   try {
     return Response.json({ lines: await readLines(new File([image], "page.jpg", { type: "image/jpeg" }), 50_000) });
   } catch (error) {

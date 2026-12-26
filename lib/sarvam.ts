@@ -2,13 +2,25 @@ import { SarvamAIClient } from "sarvamai";
 
 let client: SarvamAIClient | undefined;
 
+const LONGEST_WAIT = 4; // seconds
+
+/** When Sarvam is busy the client tries again by itself. This keeps each wait short, as someone is watching the screen. */
+export const patientFetch: typeof fetch = async (...request) => {
+  const response = await fetch(...request);
+  if (response.status !== 429) return response;
+  const headers = new Headers(response.headers);
+  const asked = Number(headers.get("Retry-After"));
+  headers.set("Retry-After", String(Math.min(LONGEST_WAIT, asked > 0 ? Math.ceil(asked) : 2)));
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+};
+
 export function sarvam(): SarvamAIClient {
   if (client) return client;
   const apiSubscriptionKey = process.env.SARVAM_API_KEY;
   if (!apiSubscriptionKey) {
     throw new Error("SARVAM_API_KEY is missing. Copy .env.example to .env and add your key.");
   }
-  client = new SarvamAIClient({ apiSubscriptionKey });
+  client = new SarvamAIClient({ apiSubscriptionKey, fetch: patientFetch });
   return client;
 }
 

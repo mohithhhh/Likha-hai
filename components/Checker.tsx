@@ -13,7 +13,8 @@ import { useVoice } from "./useVoice.ts";
 import { PROBLEMS, UI, verdictOf } from "./words.ts";
 
 const SAVED = savedAnswers as unknown as Record<string, Reply>;
-const TIMEOUT = 25_000;
+const TIMEOUT = 40_000;
+const BUSY_WAIT = 5_000;
 const REMEMBER = "likha-hai-language";
 
 type Input = { text: string } | { clip: Blob };
@@ -36,6 +37,7 @@ export function Checker() {
   const [history, setHistory] = useState<Entry[]>([]);
   const [paperOpen, setPaperOpen] = useState(false);
   const [checking, setChecking] = useState(false);
+  const [waiting, setWaiting] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
   const [typed, setTyped] = useState("");
   const voice = useVoice();
@@ -54,6 +56,7 @@ export function Checker() {
     request.current?.abort();
     request.current = null;
     setChecking(false);
+    setWaiting(false);
   }, []);
   useEffect(() => cancel, [cancel]);
 
@@ -97,8 +100,19 @@ export function Checker() {
     if ("text" in input) form.set("text", input.text);
     else form.set("audio", input.clip, `promise.${input.clip.type.includes("mp4") ? "m4a" : input.clip.type.includes("ogg") ? "ogg" : "webm"}`);
     try {
-      const response = await fetch("/api/check", { method: "POST", body: form, signal: mine.signal });
-      const body = await response.json();
+      const ask = async () => {
+        const response = await fetch("/api/check", { method: "POST", body: form, signal: mine.signal });
+        // Vercel's own limit answers without JSON.
+        return { response, body: await response.json().catch(() => ({ error: response.status === 429 ? "slow_down" : "failed" })) };
+      };
+      let { response, body } = await ask();
+      if (body.error === "busy" && request.current === mine) {
+        // Sarvam is getting too many requests at once. Wait a little and try once more before giving up.
+        setWaiting(true);
+        await new Promise((done) => setTimeout(done, BUSY_WAIT));
+        if (request.current !== mine) return;
+        ({ response, body } = await ask());
+      }
       if (request.current !== mine) return;
       if (response.ok) show({ reply: body as Reply, language: answerIn });
       else setProblem(body.error in PROBLEMS ? body.error : "failed");
@@ -207,7 +221,7 @@ export function Checker() {
         {!ready ? <AddPaper own={own} language={language} /> : (
           <div className="talkback">
             {problem && <p className="problem" role="alert">{PROBLEMS[problem][language]}</p>}
-            {checking && <p className="checking" role="status"><span>{ui.checking}</span></p>}
+            {checking && <p className="checking" role="status"><span>{waiting ? ui.waiting : ui.checking}</span></p>}
             {reply && (
               <Answer
                 key={reply.audio + reply.said} reply={reply} language={language} picture={reply.line ? pictures[reply.line.page - 1] : undefined}
