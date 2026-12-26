@@ -6,7 +6,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 **Try it: [likha-hai-delta.vercel.app](https://likha-hai-delta.vercel.app)**
 
-**Watch it: [79-second demo video](https://likha-hai-delta.vercel.app/demo.mp4)** (sound on)
+**Watch it: [89-second demo video](https://likha-hai-delta.vercel.app/demo.mp4)** (sound on)
 
 ![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
 
