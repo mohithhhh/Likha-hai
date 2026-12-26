@@ -10,7 +10,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 ![The app shows the line in the policy that contradicts a spoken promise](docs/screenshot.png)
 
-> **Status: day 1.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in Hindi and English.
+> **Status: working and live.** The app checks your own policy (photos or a PDF) or two samples, by voice or typing, in Hindi and English.
 
 ## The problem
 
@@ -57,21 +57,31 @@ These rules are in [`lib/verdict.ts`](lib/verdict.ts), which makes no AI calls.
 
 ## Results so far
 
-30 spoken promises that were written and set aside before the rules were built, checked on 25 December 2026:
+**100 new spoken promises**, run once on 26 December 2026. They cover four policies: the two samples in the app, plus a monthly savings plan and a health policy the app had never seen. Ten new voices, 52 promises in Hindi and 48 in English, and a third of the clips have room noise added. The promises and expected answers were [committed before the run](https://github.com/mohithhhh/Likha-hai/commit/f5961d2).
 
 | Measure | First run |
 |---|---|
-| False promises caught | 9 of 10 |
-| Red answers that should not have been red | 0 of 20 |
+| False promises caught | 36 of 40 |
+| Red answers that should not have been red | 0 of 60 |
 | Green answers that should not have been green | 0 |
-| All answers correct | 27 of 30 |
-| Time until the answer starts playing | 1.9 s median, 3.4 s worst |
+| All answers correct | 89 of 100 |
+| Correct with room noise added | 29 of 33 |
+| Time until the answer starts playing | 1.8 s median, 11.5 s worst (next slowest 3.3 s) |
 
-All three misses said "I can't confirm this". Every answer is in [`evals/results/test-first-run.json`](evals/results/test-first-run.json).
+None of the four missed lies got a green answer: three got "there's a catch" and one got "I can't confirm this".
+
+What the score doesn't show:
+
+- **Four answers had the right colour but highlighted the wrong line** (B013, B054, B056 and B058). The app took words like "yearly" to be about how often the premium is paid.
+- One promise (B097) hit the API's rate limit, because the test sends six at a time. It was run again alone and was correct. It is counted in the 89.
+
+Every answer is in [`evals/results/test100-first-run.json`](evals/results/test100-first-run.json).
+
+**An earlier set of 30 promises**, written before the rules were built and run on 25 December: 9 of 10 false promises caught, 0 of 20 wrongly red, 27 of 30 correct ([every answer](evals/results/test-first-run.json)).
 
 We also read three public documents from LIC and HDFC Life (32 pages) and tried 17 promises on them. None got a red answer that we judged wrong, but several got "I can't confirm this". Brochures are harder than a benefit illustration made for one customer.
 
-**Limits of this test:** the voices are computer-generated and clean, both policies in the 30-promise test are fictional samples made for this project, and 30 promises is a small set. Real voices, noisy rooms and real customers' illustrations still need testing. A borderline promise can get a different answer on another run.
+**Limits of these tests:** the voices and the noise are computer-made, all four policies are fictional and were made for this project, and we wrote the promises and decided the right answers ourselves. Real voices, real rooms and real customers' illustrations still need testing. A borderline promise can get a different answer on another run.
 
 ## Try it
 
@@ -98,6 +108,7 @@ On a phone, the microphone only works over HTTPS.
 | `npm run check -- ek-nivesh "You can take the money out after one year"` | Checks one promise in the terminal and saves `answer.mp3` |
 | `npm test` | Tests the rules. No key needed |
 | `npm run eval -- test` | Runs the 30 promises as audio |
+| `npm run eval -- test100` | Runs the 100 promises as audio |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
 | `npm run save-answers` | Refreshes the saved answers |
 | `npm run hear -- clip.wav` | Only turns a clip into text |
