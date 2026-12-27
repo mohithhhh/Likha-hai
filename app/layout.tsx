@@ -6,9 +6,15 @@ import "@fontsource-variable/anek-tamil/standard.css";
 import "@fontsource-variable/anek-kannada/standard.css";
 import "./globals.css";
 
+const title = "Likha Hai? Check a promise before you sign";
+const description = "Say what the insurance agent promised. See the line in the policy that agrees, or says otherwise.";
+
 export const metadata: Metadata = {
-  title: "Likha Hai? Check a promise before you sign",
-  description: "Say what the insurance agent promised. See the line in the policy that agrees, or says otherwise.",
+  metadataBase: new URL("https://likha-hai-delta.vercel.app"),
+  title,
+  description,
+  openGraph: { title, description, siteName: "Likha Hai?", type: "website", url: "/", images: [{ url: "/share.jpg", width: 1200, height: 630, alt: "The app shows ₹1 lakh said and ₹10 lakh written" }] },
+  twitter: { card: "summary_large_image", title, description, images: ["/share.jpg"] },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#ffe14d" };
 
