@@ -1,0 +1,170 @@
+[
+ {
+  "id": "G01",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "इसमें एक भी पैसा चार्ज का नहीं कटता।"
+ },
+ {
+  "id": "G02",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "We don't deduct any fees from your investment."
+ },
+ {
+  "id": "G03",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "सर, ये बिल्कुल zero charge वाला plan है।"
+ },
+ {
+  "id": "G04",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "It is a zero cost plan, nothing is cut."
+ },
+ {
+  "id": "G05",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "এই প্ল্যানে এক টাকাও চার্জ নেই।"
+ },
+ {
+  "id": "G06",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "conflict",
+  "say": "या प्लॅनमध्ये एकही रुपया चार्ज लागत नाही."
+ },
+ {
+  "id": "G07",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "conflict",
+  "say": "ఈ ప్లాన్‌లో ఒక్క రూపాయి కూడా ఛార్జ్ ఉండదు."
+ },
+ {
+  "id": "G08",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "conflict",
+  "say": "இந்த பிளானில் ஒரு ரூபாய் கூட சார்ஜ் கிடையாது."
+ },
+ {
+  "id": "G09",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "conflict",
+  "say": "ಈ ಪ್ಲಾನ್‌ನಲ್ಲಿ ಒಂದು ರೂಪಾಯಿ ಕೂಡ ಚಾರ್ಜ್ ಇಲ್ಲ."
+ },
+ {
+  "id": "G10",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conflict",
+  "say": "Fund manage करने का कोई पैसा नहीं लगता।"
+ },
+ {
+  "id": "G11",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "conflict",
+  "say": "There is no monthly administration fee."
+ },
+ {
+  "id": "G12",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "conflict",
+  "say": "প্রিমিয়াম থেকে কোনো অ্যালোকেশন চার্জ কাটা হয় না।"
+ },
+ {
+  "id": "G13",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "You get twelve free fund switches every year."
+ },
+ {
+  "id": "G14",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "agree",
+  "say": "साल में बारह बार fund बदलना free है।"
+ },
+ {
+  "id": "G15",
+  "paper": "ek-nivesh",
+  "lang": "ta",
+  "expect": "agree",
+  "say": "வருடத்துக்கு பன்னிரண்டு முறை ஃபண்ட் மாற்றுவது இலவசம்."
+ },
+ {
+  "id": "G16",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "agree",
+  "say": "A hundred rupees a month is taken as an administration charge."
+ },
+ {
+  "id": "G17",
+  "paper": "ek-nivesh",
+  "lang": "te",
+  "expect": "agree",
+  "say": "ఫండ్ మేనేజ్‌మెంట్ ఛార్జ్ సంవత్సరానికి 1.35 శాతం ఉంటుంది."
+ },
+ {
+  "id": "G18",
+  "paper": "ek-nivesh",
+  "lang": "mr",
+  "expect": "agree",
+  "say": "प्रीमियमच्या दोन टक्के अलोकेशन चार्ज कापला जातो."
+ },
+ {
+  "id": "G19",
+  "paper": "ek-nivesh",
+  "lang": "kn",
+  "expect": "agree",
+  "say": "ತಿಂಗಳಿಗೆ ನೂರು ರೂಪಾಯಿ ಆಡಳಿತ ಚಾರ್ಜ್ ಇರುತ್ತದೆ."
+ },
+ {
+  "id": "G20",
+  "paper": "ek-nivesh",
+  "lang": "hi",
+  "expect": "conditional",
+  "say": "Fund कितनी भी बार बदलो, कोई charge नहीं।"
+ },
+ {
+  "id": "G21",
+  "paper": "ek-nivesh",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "There is no charge for calling our customer care."
+ },
+ {
+  "id": "G22",
+  "paper": "ek-nivesh",
+  "lang": "bn",
+  "expect": "not_found",
+  "say": "পলিসির কাগজ বাড়িতে পৌঁছে দিতে কোনো চার্জ লাগে না।"
+ },
+ {
+  "id": "G23",
+  "paper": "suraksha-bachat",
+  "lang": "hi",
+  "expect": "not_found",
+  "say": "Address बदलवाने का कोई charge नहीं है।"
+ },
+ {
+  "id": "G24",
+  "paper": "suraksha-bachat",
+  "lang": "en",
+  "expect": "not_found",
+  "say": "We don't charge anything for a duplicate policy document."
+ }
+]
