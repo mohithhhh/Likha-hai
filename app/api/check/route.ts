@@ -65,7 +65,11 @@ export async function POST(request: Request) {
     if (!(audio instanceof File) && !(await spend(visitor, costOf.check(0, papersize)))) return problem("used_up", 429);
     // A whole pitch goes back as a list, and the browser checks each promise by itself. One promise is
     // checked right away. Both start together, so a single long promise doesn't get slower.
-    const split = form.get("one") ? null : splitPitch(said).catch(() => [said]);
+    const split = form.get("one") ? null : splitPitch(said).catch((error) => {
+      // When Sarvam is busy the browser tries again. Checking a whole pitch as one promise would give a poor answer.
+      if ((error as { statusCode?: number }).statusCode === 429) throw error;
+      return [said];
+    });
     const checking = checkPromise(said, paper, language);
     if (split) {
       checking.catch(() => {}); // Reported below if it's still needed.
