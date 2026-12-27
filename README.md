@@ -17,7 +17,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 - Answers out loud in **seven languages**: हिन्दी, English, বাংলা, मराठी, తెలుగు, தமிழ், ಕನ್ನಡ
 - Writes a **message asking the seller** to show where the promise is written, ready for WhatsApp
 
-**How well it works:** in the first runs of four sets of spoken promises (230 in all), it caught **84 of 95 false promises** and called **0 of the other 135** false. [All results and their limits](#results-so-far) are below.
+**How well it works:** in the first runs of five sets of spoken promises (254 in all), it caught **96 of 107 false promises** and called **0 of the other 147** false. [All results and their limits](#results-so-far) are below.
 
 ## The problem
 
@@ -89,17 +89,17 @@ What the score didn't show: **four answers had the right colour but highlighted 
 
 | 40 promises | [Before](evals/results/test40-before-fix.json) | [First run after](evals/results/test40-first-run-after-fix.json) | [Now](evals/results/test40-latest.json) |
 |---|---|---|---|
-| Right line highlighted | 25 of 33 | 33 of 33 | 34 of 34 |
-| All answers correct | 34 of 40 | 35 of 40 | 36 of 40 |
+| Right line highlighted | 25 of 33 | 33 of 33 | 35 of 35 |
+| All answers correct | 34 of 40 | 35 of 40 | 37 of 40 |
 | False promises caught | 18 of 20 | 18 of 20 | 18 of 20 |
 | Wrongly red | 0 of 20 | 0 of 20 | 0 of 20 |
 | Wrongly green | 1 | 0 | 0 |
 
-"Now" includes two small fixes made after seeing the first run, so only the middle column is a test on unseen promises.
+"Now" includes small fixes made after seeing the first run, so only the middle column is a test on unseen promises.
 
 **The 100 promises again, after the fix:** still 89 correct and 0 wrongly red, with the four wrong lines corrected, but 33 of 40 lies caught instead of 36. We compared the old and new code on those 40 lies, twice each. The old code caught 63 of 72 and the new code 61 of 70 (the rest hit the rate limit), so this is mostly variation between runs: some lies sit right at the 90% bar for red. We left the bar where it is, because lowering it risks accusing honest sellers.
 
-**A later fix:** "20 lakh guaranteed" was sometimes compared with the death benefit instead of the maturity amount, because the promise names neither. Plain code now treats money as life cover only if the promise mentions death, family or cover. After that, the 100 promises give [91 correct, 35 of 40 lies caught and 0 wrongly red](evals/results/test100-latest.json).
+**A later fix:** "20 lakh guaranteed" was sometimes compared with the death benefit instead of the maturity amount, because the promise names neither. Plain code now treats money as life cover only if the promise mentions death, family or cover. After that and the charges fix below, the 100 promises give [93 correct, 35 of 40 lies caught and 0 wrongly red](evals/results/test100-latest.json).
 
 **An earlier set of 30 promises**, written before the rules were built and run on 25 December: 9 of 10 false promises caught, 0 of 20 wrongly red, 27 of 30 correct ([every answer](evals/results/test-first-run.json)).
 
@@ -112,18 +112,22 @@ What the score didn't show: **four answers had the right colour but highlighted 
 | False promises caught | 10 of 13 |
 | Wrongly red, or wrongly green | 0 |
 
-We built the splitting using [16 earlier pitches](evals/results/pitches-latest.json), where it now finds 52 of 53 promises and answers 45 correctly. Of 190 single promises, it splits one, which does hold two claims.
+We built the splitting using [16 earlier pitches](evals/results/pitches-latest.json), where it now finds 52 of 53 promises and answers 47 correctly. Of 190 single promises, it splits one, which does hold two claims.
 
 **Five more languages.** 12 promises in each of Bengali, Marathi, Telugu, Tamil and Kannada, spoken by computer voices the app doesn't answer with, and [set aside before the run](https://github.com/mohithhhh/Likha-hai/commit/b69a6e8):
 
 | 60 promises | [First run](evals/results/languages-first-run.json) | [Now](evals/results/languages-latest.json) |
 |---|---|---|
-| All answers correct | 56 of 60 | 56 of 60 |
-| False promises caught | 21 of 25 | 22 of 25 |
+| All answers correct | 56 of 60 | 60 of 60 |
+| False promises caught | 21 of 25 | 25 of 25 |
 | Wrongly red | 0 of 35 | 0 of 35 |
 | Wrongly green | 0 | 0 |
 
-"No charges are cut" is the promise it misses most: it answers "I can't confirm this" or "there's a catch" instead of red. It can also get a different answer in different languages, because each spoken promise is understood on its own. The ten ready-made promises do get the same answer, from the same line, in all seven languages.
+All four misses were the same promise, "no charges are cut", in four languages. The policy lists three charges, so Prism's votes were split between three lines, and a loose translation ("cut *in this*") made it less sure. "Now" is after fixing that, so only the first column is a test on unseen promises.
+
+**The fix, checked on 24 new promises about charges**, [set aside before it was written](https://github.com/mohithhhh/Likha-hai/commit/9d3914f). Half are false. The other half are there to trap it, such as "twelve fund switches a year are free", which is true. [First run](evals/results/charges-first-run.json): **12 of 12 false promises caught, 0 of 12 wrongly red, 23 of 24 correct.** Red still needs Prism to be 90% sure.
+
+A spoken promise can also get a different answer in different languages, because each one is understood on its own. The ten ready-made promises do get the same answer, from the same line, in all seven languages.
 
 **No native speaker has checked the wording in these five languages yet.** We had every phrase and every translated policy line turned back into English by a model to look for wrong meanings, and fixed what that found.
 
@@ -173,6 +177,7 @@ The daily total is kept in Vercel's Runtime Cache. It is a close estimate, not e
 | `npm run eval -- test100` | Runs the 100 promises as audio |
 | `npm run eval -- test40` | Runs the 40 promises, and checks the highlighted line |
 | `npm run eval -- languages` | Runs 60 promises in the five newer languages |
+| `npm run eval -- charges` | Runs 24 promises about charges |
 | `npm run eval-pitch -- pitches2` | Runs 8 whole sales pitches as audio |
 | `npm run prepare-paper -- file.pdf` | Reads a new policy |
 | `npm run add-languages -- samples/policies/ek-nivesh.json` | Adds missing translations to a policy that is already read |
