@@ -10,6 +10,9 @@ const MOST_CHARACTERS = 24_000;
 const FINALISTS = 8;
 
 const LINE_QUESTION = "Which single line of the policy document most directly confirms, contradicts or limits the seller's promise?";
+/** A line that names a charge and its amount: "Fund management charge: 1.35% a year". */
+export const isCharge = (text: string) => /\b(charges?|fees?)\b[^.]*:.*(%|\bRs\b|₹)/i.test(text);
+
 const optionsOf = (lines: Line[]) => Object.fromEntries(lines.filter((line) => !line.heading).map((line) => [line.id, line.text]));
 const stateOf = (claim: string, lines: Line[]) => ({ policy_document: lines.map((line) => `${line.id}: ${line.text}`), sellers_promise: claim });
 
@@ -66,7 +69,12 @@ export async function askPrism(claim: string, paper: Line[], always: string[] = 
   });
   const relation = response.answers.relation as { probabilities: Record<string, number> };
   const line = response.answers.line as { choice: string; probabilities: Record<string, number> };
+  const charges = lines.filter((item) => isCharge(item.text));
+  const together = charges.some((item) => item.id === line.choice)
+    ? { chargesTogether: charges.reduce((sum, item) => sum + (line.probabilities[item.id] ?? 0), 0) }
+    : {};
   return {
+    ...together,
     agree: relation.probabilities.agree ?? 0,
     conflict: relation.probabilities.conflict ?? 0,
     conditional: relation.probabilities.conditional ?? 0,

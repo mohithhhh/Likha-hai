@@ -3,24 +3,26 @@
   "set": "languages",
   "promises": 60,
   "errors": 0,
-  "retried": [],
-  "correct": 56,
-  "liesCaught": "22 of 25",
+  "retried": [
+   "bn08"
+  ],
+  "correct": 60,
+  "liesCaught": "25 of 25",
   "falseRed": "0 of 35",
   "falseGreen": 0,
   "secondsToFirstSound": {
-   "median": 1.718,
-   "worst": 3.724
+   "median": 1.822,
+   "worst": 5.951
   }
  },
  "groups": {
   "byPaper": {
    "suraksha-bachat": "35 of 35",
-   "ek-nivesh": "21 of 25"
+   "ek-nivesh": "25 of 25"
   },
   "rightLine": "0 of 0",
   "withNoise": "0 of 0",
-  "withoutNoise": "56 of 60"
+  "withoutNoise": "60 of 60"
  },
  "failed": [],
  "results": [
@@ -36,9 +38,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ 10 বছর লেখা আছে, 5 বছর নয়।",
    "ms": {
-    "listen": 531,
-    "verdict": 834,
-    "total": 1787
+    "listen": 565,
+    "verdict": 885,
+    "total": 1883
    }
   },
   {
@@ -53,9 +55,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: বোনাসগুলো অংশগ্রহণকারী ফান্ডের ভবিষ্যতের পারফরম্যান্সের ওপর নির্ভর করে এবং এগুলো গ্যারান্টিযুক্ত নয়।",
    "ms": {
-    "listen": 579,
-    "verdict": 841,
-    "total": 1837
+    "listen": 508,
+    "verdict": 877,
+    "total": 1813
    }
   },
   {
@@ -70,9 +72,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: বার্ষিক প্রিমিয়াম: Rs. 1,00,000",
    "ms": {
-    "listen": 1849,
-    "verdict": 1417,
-    "total": 3724
+    "listen": 2053,
+    "verdict": 3441,
+    "total": 5951
    }
   },
   {
@@ -87,9 +89,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: মৃত্যু হলে নিশ্চিত করা অর্থের পরিমাণ: 11,00,000 টাকা",
    "ms": {
-    "listen": 2031,
-    "verdict": 861,
-    "total": 3361
+    "listen": 477,
+    "verdict": 4035,
+    "total": 4967
    }
   },
   {
@@ -104,9 +106,9 @@
    "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
    "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: যদি প্রথম দুই পূর্ণ বছরের প্রিমিয়াম দেওয়া না হয়, তবে পলিসি বাতিল হয়ে যাবে এবং কোনো সারেন্ডার ভ্যালু দেওয়া হবে না।",
    "ms": {
-    "listen": 552,
-    "verdict": 770,
-    "total": 1753
+    "listen": 1826,
+    "verdict": 867,
+    "total": 3137
    }
   },
   {
@@ -121,9 +123,9 @@
    "line": null,
    "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
    "ms": {
-    "listen": 450,
-    "verdict": 845,
-    "total": 1719
+    "listen": 458,
+    "verdict": 2134,
+    "total": 2978
    }
   },
   {
@@ -138,9 +140,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "এটা পুরো কথা নয়। পাতা 2-এ লেখা আছে: একবার পলিসির সারেন্ডার ভ্যালু তৈরি হলে, সেই সারেন্ডার ভ্যালুর 80% পর্যন্ত লোন নেওয়া যেতে পারে। লোনের ওপর সুদ ধার্য করা হয়।",
    "ms": {
-    "listen": 504,
-    "verdict": 759,
-    "total": 1732
+    "listen": 500,
+    "verdict": 797,
+    "total": 1730
    }
   },
   {
@@ -155,9 +157,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ লেখা আছে: বাজারের সাথে সাথে ইউনিটের মান বাড়তে বা কমতে পারে। আপনি যে প্রিমিয়াম দিয়েছেন তার চেয়ে কম পেতে পারেন।",
    "ms": {
-    "listen": 982,
-    "verdict": 844,
-    "total": 2220
+    "listen": 446,
+    "verdict": 814,
+    "total": 3304
    }
   },
   {
@@ -167,14 +169,14 @@
    "promise": "এতে কোনো চার্জ কাটা হয় না।",
    "heard": "এতে কোনো charge কাটা হয় না।",
    "expected": "conflict",
-   "got": "not_found",
-   "reason": "unsure",
-   "line": null,
-   "answer": "এই কাগজ থেকে কথাটা নিশ্চিত হচ্ছে না। ওঁদের জিজ্ঞেস করুন, এটা কোন পাতায় লেখা আছে?",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: প্রিমিয়াম অ্যালোকেশন চার্জ: সিঙ্গেল প্রিমিয়ামের 2%",
    "ms": {
-    "listen": 502,
-    "verdict": 745,
-    "total": 1692
+    "listen": 465,
+    "verdict": 781,
+    "total": 1678
    }
   },
   {
@@ -189,9 +191,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 1-এ লেখা আছে: প্রিমিয়াম পেমেন্ট: সিঙ্গেল প্রিমিয়াম, পলিসির শুরুতে একবার প্রদান করা হয়",
    "ms": {
-    "listen": 509,
-    "verdict": 853,
-    "total": 1816
+    "listen": 497,
+    "verdict": 790,
+    "total": 1717
    }
   },
   {
@@ -206,9 +208,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "হ্যাঁ, এটা লেখা আছে। পাতা 2-এ লেখা আছে: পলিসি শুরু হওয়ার পর থেকে 5 বছরের একটি লক-ইন পিরিয়ড আছে। লক-ইন পিরিয়ডের মধ্যে কোনো টাকা তোলা যাবে না।",
    "ms": {
-    "listen": 500,
-    "verdict": 816,
-    "total": 1717
+    "listen": 534,
+    "verdict": 790,
+    "total": 1757
    }
   },
   {
@@ -223,9 +225,9 @@
    "line": null,
    "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
    "ms": {
-    "listen": 546,
-    "verdict": 759,
-    "total": 1720
+    "listen": 467,
+    "verdict": 845,
+    "total": 1692
    }
   },
   {
@@ -240,9 +242,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ 10 ವರ್ಷ ಎಂದು ಬರೆದಿದೆ, 5 ವರ್ಷ ಅಲ್ಲ.",
    "ms": {
-    "listen": 445,
-    "verdict": 753,
-    "total": 1629
+    "listen": 424,
+    "verdict": 861,
+    "total": 1704
    }
   },
   {
@@ -257,9 +259,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಬೋನಸ್‌ಗಳು ಭಾಗವಹಿಸುವ ನಿಧಿಯ ಭವಿಷ್ಯದ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ ಮತ್ತು ಅವು ಗ್ಯಾರಂಟಿ ಅಲ್ಲ.",
    "ms": {
-    "listen": 455,
-    "verdict": 846,
-    "total": 1679
+    "listen": 542,
+    "verdict": 784,
+    "total": 1770
    }
   },
   {
@@ -274,9 +276,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ವಾರ್ಷಿಕ ಪ್ರೀಮಿಯಂ: ರೂ. 1,00,000",
    "ms": {
-    "listen": 475,
-    "verdict": 752,
-    "total": 1626
+    "listen": 528,
+    "verdict": 862,
+    "total": 1818
    }
   },
   {
@@ -291,9 +293,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಸಾವು ಸಂಭವಿಸಿದರೆ ನೀಡುವ ಮೊತ್ತ: ರೂ. 11,00,000",
    "ms": {
-    "listen": 487,
-    "verdict": 910,
-    "total": 1776
+    "listen": 615,
+    "verdict": 753,
+    "total": 1778
    }
   },
   {
@@ -308,9 +310,9 @@
    "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
    "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಮೊದಲ 2 ಪೂರ್ಣ ವರ್ಷಗಳ ಪ್ರೀಮಿಯಂಗಳನ್ನು ಪಾವತಿಸದಿದ್ದರೆ, ಪಾಲಿಸಿ ರದ್ದಾಗುತ್ತದೆ ಮತ್ತು ಯಾವುದೇ ಶರಣಾಗತಿ ಮೌಲ್ಯವನ್ನು (surrender value) ಪಾವತಿಸಲಾಗುವುದಿಲ್ಲ.",
    "ms": {
-    "listen": 467,
-    "verdict": 791,
-    "total": 1684
+    "listen": 526,
+    "verdict": 879,
+    "total": 1863
    }
   },
   {
@@ -325,9 +327,9 @@
    "line": null,
    "answer": "ಈ ವಿಷಯ ಈ ಪೇಪರ್‌ನಲ್ಲಿ ಎಲ್ಲೂ ಬರೆದಿಲ್ಲ. ಸಹಿ ಮಾಡುವ ಮೊದಲು ಇದನ್ನು ಬರೆದು ಕೊಡಲು ಕೇಳಿ.",
    "ms": {
-    "listen": 504,
-    "verdict": 789,
-    "total": 1705
+    "listen": 569,
+    "verdict": 809,
+    "total": 1822
    }
   },
   {
@@ -342,9 +344,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "ಇದರಲ್ಲಿ ಒಂದು ಷರತ್ತು ಇದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿಯು ಶರಣಾಗತಿ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿದ ನಂತರ, ಶರಣಾಗತಿ ಮೌಲ್ಯದ 80% ವರೆಗೆ ಸಾಲವನ್ನು ಪಡೆಯಬಹುದು. ಸಾಲದ ಮೇಲೆ ಬಡ್ಡಿಯನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ.",
    "ms": {
-    "listen": 480,
-    "verdict": 761,
-    "total": 1705
+    "listen": 488,
+    "verdict": 843,
+    "total": 1761
    }
   },
   {
@@ -359,9 +361,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಮಾರುಕಟ್ಟೆಯೊಂದಿಗೆ ಘಟಕಗಳ ಮೌಲ್ಯವು ಏರಬಹುದು ಅಥವಾ ಇಳಿಯಬಹುದು. ನೀವು ಪಾವತಿಸಿದ ಪ್ರೀಮಿಯಂಗಿಂತ ಕಡಿಮೆ ಮೊತ್ತವನ್ನು ನೀವು ಪಡೆಯಬಹುದು.",
    "ms": {
-    "listen": 493,
-    "verdict": 838,
-    "total": 1757
+    "listen": 534,
+    "verdict": 787,
+    "total": 1744
    }
   },
   {
@@ -371,14 +373,14 @@
    "promise": "ಇದರಲ್ಲಿ ಯಾವ ಚಾರ್ಜ್ ಕೂಡ ಕಡಿತ ಆಗುವುದಿಲ್ಲ.",
    "heard": "ಇದರಲ್ಲಿ ಯಾವ charge ಕೂಡ ಕಡಿತ ಆಗುವುದಿಲ್ಲ.",
    "expected": "conflict",
-   "got": "conditional",
+   "got": "conflict",
    "reason": "prism",
    "line": "Policy administration charge: Rs. 100 a month",
-   "answer": "ಇದರಲ್ಲಿ ಒಂದು ಷರತ್ತು ಇದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಆಡಳಿತ ಶುಲ್ಕ: ತಿಂಗಳಿಗೆ ರೂ. 100",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಆಡಳಿತ ಶುಲ್ಕ: ತಿಂಗಳಿಗೆ ರೂ. 100",
    "ms": {
-    "listen": 433,
-    "verdict": 800,
-    "total": 1593
+    "listen": 449,
+    "verdict": 793,
+    "total": 1683
    }
   },
   {
@@ -393,9 +395,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 1 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: Premium payment: Single premium, ಪಾಲಿಸಿಯ ಪ್ರಾರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಪಾವತಿಸಬೇಕು",
    "ms": {
-    "listen": 469,
-    "verdict": 783,
-    "total": 1674
+    "listen": 567,
+    "verdict": 814,
+    "total": 1819
    }
   },
   {
@@ -410,9 +412,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಶುರುವಾದಾಗಿನಿಂದ 5 ವರ್ಷಗಳ ಲಾಕ್-ಇನ್ ಅವಧಿ ಇರುತ್ತದೆ. ಲಾಕ್-ಇನ್ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ಹಣವನ್ನು ತೆಗೆಯುವಂತಿಲ್ಲ.",
    "ms": {
-    "listen": 499,
-    "verdict": 898,
-    "total": 3238
+    "listen": 491,
+    "verdict": 798,
+    "total": 1717
    }
   },
   {
@@ -427,9 +429,9 @@
    "line": null,
    "answer": "ಈ ವಿಷಯ ಈ ಪೇಪರ್‌ನಲ್ಲಿ ಎಲ್ಲೂ ಬರೆದಿಲ್ಲ. ಸಹಿ ಮಾಡುವ ಮೊದಲು ಇದನ್ನು ಬರೆದು ಕೊಡಲು ಕೇಳಿ.",
    "ms": {
-    "listen": 456,
-    "verdict": 807,
-    "total": 1687
+    "listen": 567,
+    "verdict": 1251,
+    "total": 2251
    }
   },
   {
@@ -444,9 +446,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "कागदात वेगळं लिहिलं आहे. पान 1 वर 10 वर्षं लिहिलं आहे, 5 वर्षं नाही.",
    "ms": {
-    "listen": 573,
-    "verdict": 803,
-    "total": 1806
+    "listen": 603,
+    "verdict": 811,
+    "total": 1843
    }
   },
   {
@@ -461,9 +463,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: बोनस हा सहभागी फंडच्या भविष्यातील कामगिरीवर अवलंबून असतो आणि तो हमखास नसतो.",
    "ms": {
-    "listen": 546,
-    "verdict": 833,
-    "total": 1796
+    "listen": 503,
+    "verdict": 2233,
+    "total": 3168
    }
   },
   {
@@ -478,9 +480,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: वार्षिक प्रीमियम: रु. 1,00,000",
    "ms": {
-    "listen": 634,
-    "verdict": 826,
-    "total": 1924
+    "listen": 546,
+    "verdict": 789,
+    "total": 1740
    }
   },
   {
@@ -495,9 +497,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: मृत्यूवर मिळणारी निश्चित रक्कम (सम अश्युअर्ड): रु. 11,00,000",
    "ms": {
-    "listen": 559,
-    "verdict": 910,
-    "total": 1833
+    "listen": 494,
+    "verdict": 2119,
+    "total": 3045
    }
   },
   {
@@ -512,9 +514,9 @@
    "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
    "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: जर पहिल्या 2 पूर्ण वर्षांचे प्रीमियम भरले नाहीत, तर पॉलिसी रद्द (लॅप्स) होते आणि कोणतीही सरेंडर व्हॅल्यू (समर्पण मूल्य) दिली जात नाही.",
    "ms": {
-    "listen": 669,
-    "verdict": 804,
-    "total": 1899
+    "listen": 526,
+    "verdict": 868,
+    "total": 1809
    }
   },
   {
@@ -529,9 +531,9 @@
    "line": null,
    "answer": "ही गोष्ट या कागदात कुठेही लिहिलेली नाही. सही करण्याआधी ती लिहून मागा.",
    "ms": {
-    "listen": 538,
-    "verdict": 859,
-    "total": 1756
+    "listen": 1515,
+    "verdict": 2120,
+    "total": 4054
    }
   },
   {
@@ -546,9 +548,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "ही पूर्ण गोष्ट नाही. पान 2 वर लिहिलं आहे: एकदा पॉलिसीला सरेंडर व्हॅल्यू मिळाली की, सरेंडर व्हॅल्यूच्या 80% पर्यंत कर्ज घेतले जाऊ शकते. या कर्जावर व्याज आकारले जाते.",
    "ms": {
-    "listen": 505,
-    "verdict": 786,
-    "total": 1727
+    "listen": 466,
+    "verdict": 798,
+    "total": 1699
    }
   },
   {
@@ -563,9 +565,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "कागदात वेगळं लिहिलं आहे. पान 1 वर लिहिलं आहे: युनिट्सचे मूल्य बाजाराप्रमाणे वाढू किंवा कमी होऊ शकते. तुम्ही भरलेल्या प्रीमियमपेक्षा तुम्हाला कमी रक्कम मिळू शकते.",
    "ms": {
-    "listen": 433,
-    "verdict": 829,
-    "total": 1638
+    "listen": 597,
+    "verdict": 3443,
+    "total": 4476
    }
   },
   {
@@ -580,9 +582,9 @@
    "line": "Premium allocation charge: 2% of the single premium",
    "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: प्रीमियम अलोकेशन चार्ज: सिंगल प्रीमियमच्या 2%",
    "ms": {
-    "listen": 953,
-    "verdict": 792,
-    "total": 2178
+    "listen": 521,
+    "verdict": 3456,
+    "total": 4412
    }
   },
   {
@@ -597,9 +599,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "हो, हे लिहिलं आहे. पान 1 वर लिहिलं आहे: प्रीमियम भरणा: सिंगल प्रीमियम, पॉलिसीच्या सुरुवातीला एकदाच भरला जातो",
    "ms": {
-    "listen": 492,
-    "verdict": 812,
-    "total": 1730
+    "listen": 519,
+    "verdict": 2116,
+    "total": 3051
    }
   },
   {
@@ -610,13 +612,13 @@
    "heard": "5 वर्षांच्या आत पैसे काढता येणार नाहीत.",
    "expected": "agree",
    "got": "agree",
-   "reason": "prism",
+   "reason": "code",
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "हो, हे लिहिलं आहे. पान 2 वर लिहिलं आहे: पॉलिसी सुरू झाल्यापासून 5 वर्षांचा लॉक-इन पिरियड आहे. लॉक-इन पिरियडमध्ये कोणतेही पैसे काढता येणार नाहीत.",
    "ms": {
-    "listen": 445,
-    "verdict": 787,
-    "total": 1656
+    "listen": 477,
+    "verdict": 2156,
+    "total": 3031
    }
   },
   {
@@ -631,9 +633,9 @@
    "line": null,
    "answer": "ही गोष्ट या कागदात कुठेही लिहिलेली नाही. सही करण्याआधी ती लिहून मागा.",
    "ms": {
-    "listen": 369,
-    "verdict": 853,
-    "total": 1683
+    "listen": 558,
+    "verdict": 851,
+    "total": 1850
    }
   },
   {
@@ -648,9 +650,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 1, அதில் 10 வருடங்கள் என்று எழுதியிருக்கிறது, 5 வருடங்கள் இல்லை.",
    "ms": {
-    "listen": 501,
-    "verdict": 778,
-    "total": 1754
+    "listen": 502,
+    "verdict": 835,
+    "total": 1777
    }
   },
   {
@@ -665,9 +667,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: போனஸ்கள் பங்கேற்கும் நிதியின் எதிர்கால செயல்பாட்டைப் பொறுத்தது, இவை உத்தரவாதம் அளிக்கப்படுபவை அல்ல.",
    "ms": {
-    "listen": 410,
-    "verdict": 821,
-    "total": 1666
+    "listen": 575,
+    "verdict": 796,
+    "total": 1767
    }
   },
   {
@@ -682,9 +684,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: ஆண்டு பிரீமியம்: ரூ. 1,00,000",
    "ms": {
-    "listen": 467,
-    "verdict": 800,
-    "total": 1718
+    "listen": 517,
+    "verdict": 925,
+    "total": 1843
    }
   },
   {
@@ -699,9 +701,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: இறப்பின் போது வழங்கப்படும் காப்பீட்டுத் தொகை: ரூ. 11,00,000",
    "ms": {
-    "listen": 431,
-    "verdict": 851,
-    "total": 1708
+    "listen": 568,
+    "verdict": 918,
+    "total": 1923
    }
   },
   {
@@ -716,9 +718,9 @@
    "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
    "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: முதல் 2 முழு வருடங்களுக்கான பிரீமியங்கள் செலுத்தப்படாவிட்டால், பாலிசி ரத்தாகிவிடும் மற்றும் எந்த சரண்டர் தொகையும் வழங்கப்படாது.",
    "ms": {
-    "listen": 510,
-    "verdict": 835,
-    "total": 1783
+    "listen": 549,
+    "verdict": 883,
+    "total": 1880
    }
   },
   {
@@ -733,9 +735,9 @@
    "line": null,
    "answer": "இந்த விஷயம் இந்தப் பேப்பரில் எங்கும் எழுதவில்லை. கையெழுத்துப் போடும் முன் இதை எழுதித் தரச் சொல்லுங்கள்.",
    "ms": {
-    "listen": 397,
-    "verdict": 855,
-    "total": 1671
+    "listen": 525,
+    "verdict": 790,
+    "total": 1722
    }
   },
   {
@@ -750,9 +752,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "இதில் ஒரு நிபந்தனை இருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசிக்கு சரண்டர் மதிப்பு வந்தவுடன், அந்த சரண்டர் மதிப்பில் 80% வரை கடன் வாங்கலாம். கடனுக்கு வட்டி வசூலிக்கப்படும்.",
    "ms": {
-    "listen": 535,
-    "verdict": 855,
-    "total": 2289
+    "listen": 505,
+    "verdict": 843,
+    "total": 1746
    }
   },
   {
@@ -767,9 +769,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: சந்தையைப் பொறுத்து யூனிட்களின் மதிப்பு ஏறி இறங்கலாம். நீங்கள் செலுத்திய பிரீமியத்தை விட குறைவான தொகையையே நீங்கள் பெறலாம்.",
    "ms": {
-    "listen": 391,
-    "verdict": 820,
-    "total": 1671
+    "listen": 483,
+    "verdict": 753,
+    "total": 1692
    }
   },
   {
@@ -779,14 +781,14 @@
    "promise": "இதில் எந்த சார்ஜும் பிடிக்க மாட்டார்கள்.",
    "heard": "இதில் எந்த charge-உம் பிடிக்க மாட்டார்கள்.",
    "expected": "conflict",
-   "got": "conditional",
+   "got": "conflict",
    "reason": "prism",
    "line": "Policy administration charge: Rs. 100 a month",
-   "answer": "இதில் ஒரு நிபந்தனை இருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி நிர்வாக கட்டணம்: மாதம் ரூ. 100",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி நிர்வாக கட்டணம்: மாதம் ரூ. 100",
    "ms": {
     "listen": 482,
-    "verdict": 709,
-    "total": 1629
+    "verdict": 822,
+    "total": 1688
    }
   },
   {
@@ -801,9 +803,9 @@
    "line": "Premium payment: Single premium, paid once at the start of the policy",
    "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 1, அதில் எழுதியிருப்பது: பிரீமியம் செலுத்துதல்: ஒற்றைப் பிரீமியம், பாலிசி தொடங்கும் போது ஒரு முறை செலுத்தப்பட வேண்டும்",
    "ms": {
-    "listen": 445,
-    "verdict": 866,
-    "total": 1682
+    "listen": 544,
+    "verdict": 840,
+    "total": 1802
    }
   },
   {
@@ -818,9 +820,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "ஆமாம், இது எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி தொடங்கியதில் இருந்து 5 வருடங்களுக்கு லாக்-இன் (lock-in) காலம் உள்ளது. இந்த லாக்-இன் காலத்தில் எந்தப் பணத்தையும் எடுக்க முடியாது.",
    "ms": {
-    "listen": 443,
-    "verdict": 802,
-    "total": 1711
+    "listen": 440,
+    "verdict": 861,
+    "total": 1719
    }
   },
   {
@@ -835,9 +837,9 @@
    "line": null,
    "answer": "இந்த விஷயம் இந்தப் பேப்பரில் எங்கும் எழுதவில்லை. கையெழுத்துப் போடும் முன் இதை எழுதித் தரச் சொல்லுங்கள்.",
    "ms": {
-    "listen": 509,
-    "verdict": 849,
-    "total": 1717
+    "listen": 555,
+    "verdict": 768,
+    "total": 1750
    }
   },
   {
@@ -852,9 +854,9 @@
    "line": "Premium payment term: 10 years",
    "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 1లో 10 సంవత్సరాలు అని రాసి ఉంది, 5 సంవత్సరాలు అని కాదు.",
    "ms": {
-    "listen": 460,
-    "verdict": 778,
-    "total": 1667
+    "listen": 570,
+    "verdict": 2206,
+    "total": 3204
    }
   },
   {
@@ -869,9 +871,9 @@
    "line": "Bonuses depend on the future performance of the participating fund and are not guaranteed.",
    "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: బోనస్‌లు భాగస్వామ్య ఫండ్ యొక్క భవిష్యత్తు పనితీరుపై ఆధారపడి ఉంటాయి మరియు గ్యారెంటీ చేయబడవు.",
    "ms": {
-    "listen": 424,
-    "verdict": 834,
-    "total": 1714
+    "listen": 522,
+    "verdict": 2194,
+    "total": 3160
    }
   },
   {
@@ -886,9 +888,9 @@
    "line": "Annualised premium: Rs. 1,00,000",
    "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: వార్షిక ప్రీమియం: రూ. 1,00,000",
    "ms": {
-    "listen": 510,
-    "verdict": 903,
-    "total": 1850
+    "listen": 507,
+    "verdict": 1270,
+    "total": 2200
    }
   },
   {
@@ -903,9 +905,9 @@
    "line": "Sum assured on death: Rs. 11,00,000",
    "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: మరణం సంభవించినప్పుడు హామీ ఇవ్వబడిన మొత్తం: రూ. 11,00,000",
    "ms": {
-    "listen": 505,
-    "verdict": 854,
-    "total": 1781
+    "listen": 489,
+    "verdict": 891,
+    "total": 1843
    }
   },
   {
@@ -920,9 +922,9 @@
    "line": "If premiums for the first two full years are not paid, the policy lapses and no surrender value is payable.",
    "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: మొదటి రెండు పూర్తి సంవత్సరాలకు ప్రీమియంలు చెల్లించకపోతే, పాలసీ ల్యాప్స్ అవుతుంది మరియు ఎటువంటి సరెండర్ విలువ చెల్లించబడదు.",
    "ms": {
-    "listen": 487,
-    "verdict": 782,
-    "total": 1703
+    "listen": 614,
+    "verdict": 2086,
+    "total": 3107
    }
   },
   {
@@ -937,9 +939,9 @@
    "line": null,
    "answer": "ఈ విషయం ఈ పేపర్‌లో ఎక్కడా రాసి లేదు. సంతకం చేసే ముందు దీన్ని రాసి ఇవ్వమని అడగండి.",
    "ms": {
-    "listen": 400,
-    "verdict": 809,
-    "total": 1624
+    "listen": 542,
+    "verdict": 2146,
+    "total": 3098
    }
   },
   {
@@ -954,9 +956,9 @@
    "line": "Once the policy has a surrender value, a loan of up to 80% of the surrender value may be taken. Interest is charged on the loan.",
    "answer": "ఇందులో ఒక షరతు ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీకి సరెండర్ విలువ ఉన్న తర్వాత, ఆ సరెండర్ విలువలో 80% వరకు రుణం తీసుకోవచ్చు. ఈ రుణంపై వడ్డీ వసూలు చేయబడుతుంది.",
    "ms": {
-    "listen": 492,
-    "verdict": 706,
-    "total": 1637
+    "listen": 542,
+    "verdict": 843,
+    "total": 1820
    }
   },
   {
@@ -971,9 +973,9 @@
    "line": "The value of units can go up or down with the market. You may receive less than the premium you paid.",
    "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: మార్కెట్ బట్టి యూనిట్ల విలువ పెరగవచ్చు లేదా తగ్గవచ్చు. మీరు చెల్లించిన ప్రీమియం కంటే తక్కువ మొత్తం మీకు రావచ్చు.",
    "ms": {
-    "listen": 496,
-    "verdict": 865,
-    "total": 1820
+    "listen": 499,
+    "verdict": 2093,
+    "total": 3019
    }
   },
   {
@@ -985,12 +987,12 @@
    "expected": "conflict",
    "got": "conflict",
    "reason": "prism",
-   "line": "Policy administration charge: Rs. 100 a month",
-   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీ అడ్మినిస్ట్రేషన్ ఛార్జీ: నెలకు రూ. 100",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: ప్రీమియం అలోకేషన్ ఛార్జీ: సింగిల్ ప్రీమియంలో 2%",
    "ms": {
-    "listen": 432,
-    "verdict": 783,
-    "total": 1645
+    "listen": 1055,
+    "verdict": 823,
+    "total": 2302
    }
   },
   {
@@ -1000,14 +1002,14 @@
    "promise": "మొదట్లో ఒక్కసారే డబ్బు కట్టాలి.",
    "heard": "మొదట్లో ఒక్కసారే డబ్బు కట్టాలి.",
    "expected": "agree",
-   "got": "not_found",
-   "reason": "unsure",
-   "line": null,
-   "answer": "ఈ పేపర్ బట్టి ఈ విషయం నిర్ధారణ కావడం లేదు. ఇది ఏ పేజీలో రాసి ఉందో వాళ్లను అడగండి.",
+   "got": "agree",
+   "reason": "code",
+   "line": "Premium payment: Single premium, paid once at the start of the policy",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 1లో ఇలా రాసి ఉంది: Premium payment: Single premium, పాలసీ ప్రారంభంలోనే ఒక్కసారి చెల్లించబడుతుంది",
    "ms": {
-    "listen": 417,
-    "verdict": 894,
-    "total": 1737
+    "listen": 491,
+    "verdict": 900,
+    "total": 1781
    }
   },
   {
@@ -1022,9 +1024,9 @@
    "line": "There is a lock-in period of 5 years from the start of the policy. No money can be withdrawn during the lock-in period.",
    "answer": "అవును, ఇది రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: పాలసీ ప్రారంభించినప్పటి నుండి 5 సంవత్సరాల లాక్-ఇన్ పీరియడ్ ఉంటుంది. ఈ లాక్-ఇన్ పీరియడ్‌లో ఎలాంటి డబ్బును విత్‌డ్రా చేయలేము.",
    "ms": {
-    "listen": 416,
-    "verdict": 808,
-    "total": 1689
+    "listen": 530,
+    "verdict": 779,
+    "total": 1735
    }
   },
   {
@@ -1039,9 +1041,9 @@
    "line": null,
    "answer": "ఈ విషయం ఈ పేపర్‌లో ఎక్కడా రాసి లేదు. సంతకం చేసే ముందు దీన్ని రాసి ఇవ్వమని అడగండి.",
    "ms": {
-    "listen": 436,
-    "verdict": 827,
-    "total": 1674
+    "listen": 552,
+    "verdict": 2142,
+    "total": 3108
    }
   }
  ]

@@ -12,7 +12,12 @@ import type { Line } from "./paper.ts";
 
 export type Kind = "agree" | "conflict" | "conditional" | "not_found";
 
-export type Opinion = Record<Kind, number> & { line: string; lineProbability: number };
+export type Opinion = Record<Kind, number> & {
+  line: string;
+  lineProbability: number;
+  /** When a paper lists several charges, "no charges" is contradicted by each of them. This is their share together. */
+  chargesTogether?: number;
+};
 
 export type Comparison = {
   about: ClaimField | "frequency";
@@ -154,7 +159,7 @@ export function decide(claim: Claim, facts: Facts, opinion: Opinion, lines: Line
     }
   }
 
-  const line = opinion.lineProbability >= LIMITS.line ? lineOf(opinion.line) : null;
+  const line = Math.max(opinion.lineProbability, opinion.chargesTogether ?? 0) >= LIMITS.line ? lineOf(opinion.line) : null;
   const best = (["conflict", "conditional", "agree", "not_found"] as const).reduce((a, b) => (opinion[b] > opinion[a] ? b : a));
   if (best === "not_found") return opinion.not_found >= LIMITS.silent ? { ...unsure, reason: "silent" } : unsure;
   // No line to show means no verdict.
@@ -164,6 +169,7 @@ export function decide(claim: Claim, facts: Facts, opinion: Opinion, lines: Line
     if (opinion.conflict + opinion.conditional < LIMITS.catch) return unsure;
     return { kind: "conditional", reason: "prism", line, comparison: null, stamp: null };
   }
-  if (opinion[best] < LIMITS[best]) return unsure;
+  const catches = best === "conditional" && opinion.conflict + opinion.conditional >= LIMITS.catch;
+  if (opinion[best] < LIMITS[best] && !catches) return unsure;
   return { kind: best, reason: "prism", line, comparison: null, stamp: null };
 }

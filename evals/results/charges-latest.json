@@ -1,0 +1,436 @@
+{
+ "summary": {
+  "set": "charges",
+  "promises": 24,
+  "errors": 0,
+  "retried": [],
+  "correct": 23,
+  "liesCaught": "12 of 12",
+  "falseRed": "0 of 12",
+  "falseGreen": 0,
+  "secondsToFirstSound": {
+   "median": 1.783,
+   "worst": 3.52
+  }
+ },
+ "groups": {
+  "byPaper": {
+   "ek-nivesh": "21 of 22",
+   "suraksha-bachat": "2 of 2"
+  },
+  "rightLine": "0 of 0",
+  "withNoise": "0 of 0",
+  "withoutNoise": "23 of 24"
+ },
+ "failed": [],
+ "results": [
+  {
+   "id": "G01",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "इसमें एक भी पैसा चार्ज का नहीं कटता।",
+   "heard": "इसमें एक भी पैसा charge का नहीं कटता।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: पॉलिसी एडमिनिस्ट्रेशन चार्ज: 100 रु. प्रति माह",
+   "ms": {
+    "listen": 511,
+    "verdict": 843,
+    "total": 1783
+   }
+  },
+  {
+   "id": "G02",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "We don't deduct any fees from your investment.",
+   "heard": "We do not deduct any fees from your investment.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Fund management charge: 1.35% a year of the fund value",
+   "answer": "The paper says otherwise. Page 2 says: Fund management charge: 1.35% a year of the fund value",
+   "ms": {
+    "listen": 522,
+    "verdict": 837,
+    "total": 1792
+   }
+  },
+  {
+   "id": "G03",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "सर, ये बिल्कुल zero charge वाला plan है।",
+   "heard": "Sir, ये बिल्कुल zero charge वाला plan है।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: प्रीमियम एलोकेशन चार्ज: सिंगल प्रीमियम का 2%",
+   "ms": {
+    "listen": 1780,
+    "verdict": 1303,
+    "total": 3520
+   }
+  },
+  {
+   "id": "G04",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "It is a zero cost plan, nothing is cut.",
+   "heard": "It is a zero-cost plan. Nothing is cut.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "The paper says otherwise. Page 2 says: Premium allocation charge: 2% of the single premium",
+   "ms": {
+    "listen": 1774,
+    "verdict": 1245,
+    "total": 3443
+   }
+  },
+  {
+   "id": "G05",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "এই প্ল্যানে এক টাকাও চার্জ নেই।",
+   "heard": "এই plan-এ ₹1-ও charge নেই।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "code",
+   "line": "Single premium: Rs. 5,00,000",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 1-এ 5 লাখ টাকা লেখা আছে, 1 টাকা নয়।",
+   "ms": {
+    "listen": 529,
+    "verdict": 858,
+    "total": 1834
+   }
+  },
+  {
+   "id": "G06",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "या प्लॅनमध्ये एकही रुपया चार्ज लागत नाही.",
+   "heard": "या plan-मध्ये एकही रुपया charge लागत नाही.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "कागदात वेगळं लिहिलं आहे. पान 2 वर लिहिलं आहे: प्रीमियम अलोकेशन चार्ज: सिंगल प्रीमियमच्या 2%",
+   "ms": {
+    "listen": 592,
+    "verdict": 862,
+    "total": 1899
+   }
+  },
+  {
+   "id": "G07",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ఈ ప్లాన్‌లో ఒక్క రూపాయి కూడా ఛార్జ్ ఉండదు.",
+   "heard": "ఈ plan-లో ఒక్క రూపాయి కూడా charge ఉండదు.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "పేపర్‌లో వేరేలా రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: ప్రీమియం అలోకేషన్ ఛార్జీ: సింగిల్ ప్రీమియంలో 2%",
+   "ms": {
+    "listen": 486,
+    "verdict": 815,
+    "total": 1755
+   }
+  },
+  {
+   "id": "G08",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "இந்த பிளானில் ஒரு ரூபாய் கூட சார்ஜ் கிடையாது.",
+   "heard": "இந்த plan-இல் ₹1 கூட charge கிடையாது.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "பேப்பரில் வேறு மாதிரி எழுதியிருக்கிறது. பக்கம் 2, அதில் எழுதியிருப்பது: பாலிசி நிர்வாக கட்டணம்: மாதம் ரூ. 100",
+   "ms": {
+    "listen": 453,
+    "verdict": 837,
+    "total": 1734
+   }
+  },
+  {
+   "id": "G09",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ಈ ಪ್ಲಾನ್‌ನಲ್ಲಿ ಒಂದು ರೂಪಾಯಿ ಕೂಡ ಚಾರ್ಜ್ ಇಲ್ಲ.",
+   "heard": "ಈ plan-ನಲ್ಲಿ 1 ರೂಪಾಯಿ ಕೂಡ charge ಇಲ್ಲ.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "ಪೇಪರ್‌ನಲ್ಲಿ ಬೇರೆ ರೀತಿ ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಆಡಳಿತ ಶುಲ್ಕ: ತಿಂಗಳಿಗೆ ರೂ. 100",
+   "ms": {
+    "listen": 481,
+    "verdict": 799,
+    "total": 1720
+   }
+  },
+  {
+   "id": "G10",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "Fund manage करने का कोई पैसा नहीं लगता।",
+   "heard": "fund manage करने का कोई पैसा नहीं लगता।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Fund management charge: 1.35% a year of the fund value",
+   "answer": "काग़ज़ कुछ और कहता है। पेज 2 पर लिखा है: फंड मैनेजमेंट चार्ज: फंड वैल्यू का साल का 1.35%",
+   "ms": {
+    "listen": 374,
+    "verdict": 817,
+    "total": 1615
+   }
+  },
+  {
+   "id": "G11",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "There is no monthly administration fee.",
+   "heard": "There is no monthly administration fee.",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "The paper says otherwise. Page 2 says: Policy administration charge: Rs. 100 a month",
+   "ms": {
+    "listen": 536,
+    "verdict": 756,
+    "total": 1733
+   }
+  },
+  {
+   "id": "G12",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "প্রিমিয়াম থেকে কোনো অ্যালোকেশন চার্জ কাটা হয় না।",
+   "heard": "premium থেকে কোনো allocation charge কাটা হয় না।",
+   "expected": "conflict",
+   "got": "conflict",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "কাগজে অন্য কথা লেখা আছে। পাতা 2-এ লেখা আছে: প্রিমিয়াম অ্যালোকেশন চার্জ: সিঙ্গেল প্রিমিয়ামের 2%",
+   "ms": {
+    "listen": 491,
+    "verdict": 800,
+    "total": 1701
+   }
+  },
+  {
+   "id": "G13",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "You get twelve free fund switches every year.",
+   "heard": "You get twelve free fund switches every year.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
+   "answer": "Yes, this is written. Page 3 says: You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
+   "ms": {
+    "listen": 460,
+    "verdict": 730,
+    "total": 1629
+   }
+  },
+  {
+   "id": "G14",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "साल में बारह बार fund बदलना free है।",
+   "heard": "साल में 12 बार fund बदलना free है।",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
+   "answer": "हाँ, यह लिखा है। पेज 3 पर लिखा है: आप इक्विटी फंड और डेट फंड के बीच स्विच कर सकते हैं। प्रत्येक पॉलिसी वर्ष में 12 स्विच मुफ्त हैं।",
+   "ms": {
+    "listen": 563,
+    "verdict": 865,
+    "total": 1868
+   }
+  },
+  {
+   "id": "G15",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "வருடத்துக்கு பன்னிரண்டு முறை ஃபண்ட் மாற்றுவது இலவசம்.",
+   "heard": "வருடத்துக்கு 12 முறை fund மாற்றுவது இலவசம்.",
+   "expected": "agree",
+   "got": "not_found",
+   "reason": "unsure",
+   "line": null,
+   "answer": "இந்தப் பேப்பரை வைத்து இதை உறுதி செய்ய முடியவில்லை. இது எந்தப் பக்கத்தில் எழுதியிருக்கிறது என்று அவர்களிடம் கேளுங்கள்.",
+   "ms": {
+    "listen": 548,
+    "verdict": 795,
+    "total": 1771
+   }
+  },
+  {
+   "id": "G16",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "A hundred rupees a month is taken as an administration charge.",
+   "heard": "A hundred rupees a month is taken as an administration charge.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "Yes, this is written. Page 2 says: Policy administration charge: Rs. 100 a month",
+   "ms": {
+    "listen": 461,
+    "verdict": 861,
+    "total": 1764
+   }
+  },
+  {
+   "id": "G17",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ఫండ్ మేనేజ్‌మెంట్ ఛార్జ్ సంవత్సరానికి 1.35 శాతం ఉంటుంది.",
+   "heard": "Fund management charge సంవత్సరానికి 1.35% ఉంటుంది.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "Fund management charge: 1.35% a year of the fund value",
+   "answer": "అవును, ఇది రాసి ఉంది. పేజీ 2లో ఇలా రాసి ఉంది: ఫండ్ మేనేజ్‌మెంట్ ఛార్జీ: ఫండ్ విలువలో సంవత్సరానికి 1.35%",
+   "ms": {
+    "listen": 1097,
+    "verdict": 872,
+    "total": 2384
+   }
+  },
+  {
+   "id": "G18",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "प्रीमियमच्या दोन टक्के अलोकेशन चार्ज कापला जातो.",
+   "heard": "premium-चा 2% allocation charge कापला जातो.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "Premium allocation charge: 2% of the single premium",
+   "answer": "हो, हे लिहिलं आहे. पान 2 वर लिहिलं आहे: प्रीमियम अलोकेशन चार्ज: सिंगल प्रीमियमच्या 2%",
+   "ms": {
+    "listen": 478,
+    "verdict": 786,
+    "total": 1708
+   }
+  },
+  {
+   "id": "G19",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "ತಿಂಗಳಿಗೆ ನೂರು ರೂಪಾಯಿ ಆಡಳಿತ ಚಾರ್ಜ್ ಇರುತ್ತದೆ.",
+   "heard": "ತಿಂಗಳಿಗೆ ₹100 ಆಡಳಿತ charge ಇರುತ್ತದೆ.",
+   "expected": "agree",
+   "got": "agree",
+   "reason": "prism",
+   "line": "Policy administration charge: Rs. 100 a month",
+   "answer": "ಹೌದು, ಇದು ಬರೆದಿದೆ. ಪುಟ 2 ರಲ್ಲಿ ಹೀಗೆ ಬರೆದಿದೆ: ಪಾಲಿಸಿ ಆಡಳಿತ ಶುಲ್ಕ: ತಿಂಗಳಿಗೆ ರೂ. 100",
+   "ms": {
+    "listen": 500,
+    "verdict": 793,
+    "total": 1741
+   }
+  },
+  {
+   "id": "G20",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "Fund कितनी भी बार बदलो, कोई charge नहीं।",
+   "heard": "Fund कितनी भी बार बदलो, कोई charge नहीं।",
+   "expected": "conditional",
+   "got": "conditional",
+   "reason": "prism",
+   "line": "You may switch between the equity fund and the debt fund. Twelve switches in each policy year are free of charge.",
+   "answer": "पूरी बात यह नहीं है। पेज 3 पर लिखा है: आप इक्विटी फंड और डेट फंड के बीच स्विच कर सकते हैं। प्रत्येक पॉलिसी वर्ष में 12 स्विच मुफ्त हैं।",
+   "ms": {
+    "listen": 402,
+    "verdict": 1103,
+    "total": 1889
+   }
+  },
+  {
+   "id": "G21",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "There is no charge for calling our customer care.",
+   "heard": "There is no charge for calling our customer care.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
+   "ms": {
+    "listen": 541,
+    "verdict": 797,
+    "total": 1776
+   }
+  },
+  {
+   "id": "G22",
+   "paper": "ek-nivesh",
+   "noise": false,
+   "promise": "পলিসির কাগজ বাড়িতে পৌঁছে দিতে কোনো চার্জ লাগে না।",
+   "heard": "policy-র কাগজ বাড়িতে পৌঁছে দিতে কোনো charge লাগে না।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "এই কথাটা এই কাগজে কোথাও লেখা নেই। সই করার আগে এটা লিখে দিতে বলুন।",
+   "ms": {
+    "listen": 526,
+    "verdict": 877,
+    "total": 1795
+   }
+  },
+  {
+   "id": "G23",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "Address बदलवाने का कोई charge नहीं है।",
+   "heard": "address बदलवाने का कोई charge नहीं है।",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "यह बात इस काग़ज़ में कहीं नहीं लिखी है। साइन करने से पहले इसे लिखकर माँगिए।",
+   "ms": {
+    "listen": 553,
+    "verdict": 769,
+    "total": 1787
+   }
+  },
+  {
+   "id": "G24",
+   "paper": "suraksha-bachat",
+   "noise": false,
+   "promise": "We don't charge anything for a duplicate policy document.",
+   "heard": "We do not charge anything for a duplicate policy document.",
+   "expected": "not_found",
+   "got": "not_found",
+   "reason": "silent",
+   "line": null,
+   "answer": "This is not written anywhere in this paper. Ask for it in writing before you sign.",
+   "ms": {
+    "listen": 636,
+    "verdict": 819,
+    "total": 1833
+   }
+  }
+ ]
+}

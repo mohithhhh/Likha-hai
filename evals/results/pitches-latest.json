@@ -2,7 +2,7 @@
  "total": {
   "promises": 53,
   "found": 52,
-  "correct": 45,
+  "correct": 47,
   "extra": 1,
   "wronglyRed": 0,
   "wronglyGreen": 0,
@@ -94,9 +94,9 @@
     {
      "has": "ग्यारह|11",
      "expect": "agree",
-     "got": "not_found",
-     "said": "अगर कुछ हो गया, family को 11,00,000 मिलेंगे",
-     "line": null
+     "got": "agree",
+     "said": "अगर कुछ हो गया, तो family को 11,00,000 मिलेंगे",
+     "line": "Sum assured on death: Rs. 11,00,000"
     }
    ],
    "extra": []
@@ -157,9 +157,9 @@
     {
      "has": "पाँच लाख|5 लाख|5,00,000",
      "expect": "agree",
-     "got": "not_found",
+     "got": "agree",
      "said": "बस एक बार 5,00,000 देने हैं",
-     "line": null
+     "line": "Premium payment: Single premium, paid once at the start of the policy"
     }
    ],
    "extra": []
@@ -494,7 +494,7 @@
    "extra": [
     {
      "said": "You pay nothing on a claim",
-     "kind": "conflict",
+     "kind": "conditional",
      "line": "Co-payment: You pay 20% of every claim"
     }
    ]

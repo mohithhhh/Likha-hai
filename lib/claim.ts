@@ -76,12 +76,15 @@ more | yes`;
 // "Twenty lakh guaranteed" is money at the end. It's only life cover if the promise says so.
 const LIFE_COVER = /death|die[sd]?\b|dying|demise|pass(es|ed)? away|happens?|famil|nominee|wife|husband|spouse|child|son\b|daughter|cover|assured|insur|protect|risk/i;
 
+// "इसमें" becomes "in this", which leaves the judge guessing what "this" is.
+const LOOSE_END = /( \S+) (?:in (?:this|it)|here)(?=[.!]?$)/i;
+
 export function parseClaim(text: string): Claim {
   const claim: Claim = { english: "", numbers: [], frequency: null, guaranteed: false, approximate: false, hasMore: false };
   for (const row of text.split("\n")) {
     const [key, first = "", second = ""] = row.split("|").map((part) => part.trim());
     const yes = first.toLowerCase() === "yes";
-    if (key === "english") claim.english = first;
+    if (key === "english") claim.english = first.replace(LOOSE_END, "$1 in this plan");
     else if (key === "number" && CLAIM_FIELDS.includes(first as ClaimField) && second !== "" && Number.isFinite(Number(second))) {
       claim.numbers.push({ field: first as ClaimField, value: Number(second) });
     } else if (key === "frequency" && FREQUENCIES.includes(first as Frequency)) claim.frequency = first as Frequency;
@@ -92,6 +95,10 @@ export function parseClaim(text: string): Claim {
   if (!claim.english) throw new Error("The promise could not be understood.");
   if (!LIFE_COVER.test(claim.english)) {
     claim.numbers = claim.numbers.map((item) => (item.field === "sum_assured" ? { ...item, field: "maturity" } : item));
+  }
+  // "After the lock-in ends" gives no number, and the model may fill in 0. Zero only counts if something is denied.
+  if (!/\b(no|not|never|nothing|without|zero|any ?time|whenever|immediately)\b|n't\b/i.test(claim.english)) {
+    claim.numbers = claim.numbers.filter((item) => item.value !== 0);
   }
   // The 1 in "1 time in a year" is how often, not an amount or a number of years.
   if (claim.frequency && /\b(1|one) time\b|\bonce\b/i.test(claim.english)) {

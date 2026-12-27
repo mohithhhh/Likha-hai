@@ -2,12 +2,12 @@
  "total": {
   "promises": 27,
   "found": 27,
-  "correct": 24,
-  "extra": 0,
+  "correct": 22,
+  "extra": 1,
   "wronglyRed": 0,
   "wronglyGreen": 0,
   "lies": 13,
-  "liesCaught": 11
+  "liesCaught": 10
  },
  "results": [
   {
@@ -17,7 +17,7 @@
     {
      "has": "दो साल|2 साल",
      "expect": "conflict",
-     "got": "conflict",
+     "got": "conditional",
      "said": "tension मत लीजिए, 2 साल premium भर दीजिए बस, बाकी company संभाल लेगी",
      "line": "Premiums must be paid every year for the full premium payment term. A grace period of 30 days is allowed for yearly premiums."
     },
@@ -122,12 +122,18 @@
     {
      "has": "five|5",
      "expect": "conditional",
-     "got": "conditional",
-     "said": "After 5 years, you can take out as much as you want",
-     "line": "After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge."
+     "got": "not_found",
+     "said": "After 5 years",
+     "line": null
     }
    ],
-   "extra": []
+   "extra": [
+    {
+     "said": "you can take out as much as you want",
+     "kind": "conditional",
+     "line": "After the lock-in period, partial withdrawals of up to 20% of the fund value are allowed in each policy year. Four partial withdrawals a year are free of charge."
+    }
+   ]
   },
   {
    "id": "R05",
@@ -234,9 +240,9 @@
     {
      "has": "room",
      "expect": "conflict",
-     "got": "not_found",
+     "got": "conditional",
      "said": "You can take any room you like in the hospital",
-     "line": null
+     "line": "Room rent limit: Rs. 5,000 a day"
     },
     {
      "has": "dental",

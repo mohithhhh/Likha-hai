@@ -9,6 +9,7 @@ import { rowsOf } from "../lib/table.ts";
 import { sentences } from "../lib/text.ts";
 import { loadPaper } from "../lib/load.ts";
 import { keepsNumbers } from "../lib/translate.ts";
+import { isCharge } from "../lib/judge.ts";
 import { decide, type Opinion } from "../lib/verdict.ts";
 
 const yearly = loadPaper("suraksha-bachat");
@@ -203,4 +204,39 @@ test("a guaranteed amount is money at the end, unless the promise is about life 
   assert.equal(field("You will definitely get twenty lakh."), "maturity");
   assert.equal(field("Your family will get twenty lakh."), "sum_assured");
   assert.equal(field("There is a life cover of twenty lakh."), "sum_assured");
+});
+
+test("'no charges' shows one of the listed charges, even when they share the blame", () => {
+  const split = { conflict: 0.95, line: "L21", lineProbability: 0.25 };
+  assert.equal(ask(single, {}, split).kind, "not_found");
+  assert.deepEqual([ask(single, {}, { ...split, chargesTogether: 0.95 }).kind, ask(single, {}, { ...split, chargesTogether: 0.95 }).line?.id], ["conflict", "L21"]);
+  // Sharing the blame never lowers the bar for red.
+  assert.equal(ask(single, {}, { ...split, conflict: 0.85, chargesTogether: 0.95 }).kind, "not_found");
+});
+
+test("only a line with a charge and its amount counts as a charge", () => {
+  assert.ok(isCharge("Fund management charge: 1.35% a year of the fund value"));
+  assert.ok(isCharge("Policy administration charge: Rs. 100 a month"));
+  assert.ok(!isCharge("Twelve switches in each policy year are free of charge."));
+  assert.ok(!isCharge("Charge: Rate"));
+});
+
+test("a promise never ends in a loose 'this'", () => {
+  const english = (text: string) => parseClaim(`english | ${text}`).english;
+  assert.equal(english("No charge is deducted in this."), "No charge is deducted in this plan.");
+  assert.equal(english("There is no risk here."), "There is no risk in this plan.");
+  assert.equal(english("There is no charge in this plan."), "There is no charge in this plan.");
+});
+
+test("a zero nobody said is ignored", () => {
+  const numbers = (english: string) => parseClaim(`english | ${english}\nnumber | lock_in_years | 0`).numbers.length;
+  assert.equal(numbers("You can make 4 free withdrawals a year after the lock-in ends."), 0);
+  assert.equal(numbers("There is no lock-in."), 1);
+});
+
+test("sure it is not the whole truth means a catch, whichever side is ahead", () => {
+  const at = (conflict: number, conditional: number) => ask(yearly, {}, { conflict, conditional, line: "L27", lineProbability: 0.9 }).kind;
+  assert.equal(at(0.62, 0.33), "conditional");
+  assert.equal(at(0.46, 0.5), "conditional");
+  assert.equal(at(0.3, 0.5), "not_found");
 });
